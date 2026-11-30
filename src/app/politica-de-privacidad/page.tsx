@@ -3,7 +3,7 @@ import { LegalDocument } from '@/components/legal/LegalDocument';
 import { site } from '@/content/site';
 import { createPageMetadata } from '@/lib/metadata';
 
-const lastUpdated = '26 de noviembre de 2026';
+const lastUpdated = '30 de noviembre de 2026';
 const linkClass =
   'font-medium text-ink underline decoration-ink/30 underline-offset-4 transition-colors duration-200 hover:decoration-ink';
 
@@ -233,6 +233,17 @@ const sections = [
           dirección IP, y puede usar cookies para asociar la visita con un
           anuncio. Podés cambiar tu elección en «Cookies publicitarias», al pie
           de la página.
+        </p>
+        <p>
+          También medimos nuestros anuncios de Google con la etiqueta de Google
+          Ads, que se carga en todas las páginas. Si aceptás las cookies
+          publicitarias, puede guardar cookies para asociar tu visita con un
+          anuncio, y le avisamos cuando enviás el formulario de demo o empezás
+          a crear tu cuenta. Si no aceptás, no guarda cookies publicitarias ni
+          le avisamos de esos pasos, aunque Google puede recibir tus visitas sin
+          cookies. En los dos casos recibe la dirección de la página,
+          información del navegador y tu dirección IP. No le enviamos lo que
+          escribís en los formularios.
         </p>
         <p>
           Podés configurar tu navegador para bloquear o eliminar cookies, aunque

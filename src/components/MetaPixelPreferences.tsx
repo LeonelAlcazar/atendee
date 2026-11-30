@@ -6,8 +6,14 @@ import Link from 'next/link';
 import { site } from '@/content/site';
 import { loadMetaPixel } from '@/lib/meta-pixel';
 import type { Conversion } from '@/lib/conversions';
+import {
+  adsConsentKey as storageKey,
+  isGoogleAdsLead,
+  sendGoogleAdsLead,
+  updateGoogleConsent,
+} from '@/lib/google-ads';
 
-const storageKey = 'atende:meta-pixel-consent';
+// One card for advertising measurement: Meta's pixel and Google Ads.
 type Choice = 'granted' | 'denied';
 
 function readChoice(): Choice | null {
@@ -131,7 +137,10 @@ export function MetaPixelPreferences() {
   }, [choice, pathname]);
 
   useEffect(() => {
-    if (choice !== undefined) shareRegistrationChoice(choice);
+    if (choice !== undefined) {
+      shareRegistrationChoice(choice);
+      updateGoogleConsent(choice === 'granted');
+    }
     if (choice !== 'granted') return;
     const onConversion = (event: Event) => {
       const { detail } = event as CustomEvent<Conversion>;
@@ -139,6 +148,7 @@ export function MetaPixelPreferences() {
         window.fbq?.('trackSingle', site.metaPixelId, 'Contact');
         window.fbq?.('trackSingle', site.metaPixelId, 'Lead');
       }
+      if (isGoogleAdsLead(detail)) sendGoogleAdsLead();
     };
     window.addEventListener('atende:conversion', onConversion);
     return () => window.removeEventListener('atende:conversion', onConversion);
@@ -178,8 +188,9 @@ export function MetaPixelPreferences() {
           }`}
         >
           <p>
-            ¿Aceptás que compartamos con Meta tus visitas, los clics en WhatsApp
-            y el registro de tu cuenta para medir nuestros anuncios?{' '}
+            ¿Aceptás que compartamos con Meta y Google tus visitas y los pasos
+            para escribirnos, pedir una demo o crear tu cuenta, para medir
+            nuestros anuncios?{' '}
             <Link href="/politica-de-privacidad#cookies" className="underline">
               Ver política de privacidad
             </Link>

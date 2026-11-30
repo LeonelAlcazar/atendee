@@ -7,6 +7,7 @@ import { ArrowRight } from 'lucide-react';
 import { landing } from '@/content/landing';
 import { browserFirstTouch } from '@/lib/attribution';
 import { trackConversion } from '@/lib/conversions';
+import { afterGoogleAds } from '@/lib/google-ads';
 import { recordSignupStart } from '@/lib/metrics';
 import {
   buildSignupStartUrl,
@@ -21,7 +22,8 @@ const ref = 'home-hero';
 // The first step of the funnel: one field and one button. Without JavaScript
 // it is a plain GET form to the app's sign-up door; with it, the field grows
 // with the text, Enter submits, and the visit's first utm_* travel along.
-// No Meta event: the app records the Lead when the account exists.
+// No Meta event: the app records the Lead when the account exists. Google Ads
+// counts the start as a lead, after the visitor accepted advertising cookies.
 export function HeroStart() {
   const copy = landing.hero.start;
   const pathname = usePathname();
@@ -79,7 +81,7 @@ export function HeroStart() {
     });
     recordSignupStart(pathname);
     setSending(true);
-    window.location.assign(href);
+    afterGoogleAds(() => window.location.assign(href));
   }
 
   return (

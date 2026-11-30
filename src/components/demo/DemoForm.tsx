@@ -13,6 +13,7 @@ import {
 } from '@/lib/leads';
 import { buildWaLink, waRef } from '@/lib/wa';
 import { trackConversion } from '@/lib/conversions';
+import { afterGoogleAds } from '@/lib/google-ads';
 import { recordDemoStarted, recordPreparedDemo } from '@/lib/metrics';
 import { Button } from '@/components/ui/Button';
 
@@ -92,11 +93,11 @@ export function DemoForm() {
       destination,
       placement: `demo-${destination}`,
     });
-    window.location.assign(
+    const href =
       destination === 'whatsapp'
         ? buildWaLink(draft)
-        : `mailto:${site.email}?subject=${encodeURIComponent('Demo de Atende para mi negocio')}&body=${encodeURIComponent(draft)}`,
-    );
+        : `mailto:${site.email}?subject=${encodeURIComponent('Demo de Atende para mi negocio')}&body=${encodeURIComponent(draft)}`;
+    afterGoogleAds(() => window.location.assign(href));
   }
 
   return (

@@ -8,6 +8,7 @@ import { JsonLd } from '@/components/jsonld';
 import { pages } from '@/content/pages';
 import { ConversionEvents } from '@/components/ConversionEvents';
 import { SignupAttribution } from '@/components/SignupAttribution';
+import { googleConsentDefaultScript } from '@/lib/google-ads';
 import './globals.css';
 
 // The only typeface. A variable font, so every weight from 400 to 700 is one file.
@@ -68,13 +69,10 @@ export default function RootLayout({
     <html lang="es-AR" className={instrument.variable}>
       <body>
         <Script id="google-tag-init" strategy="beforeInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-          `}
+          {googleConsentDefaultScript}
         </Script>
-        {/* This container supplies the site's existing Google Analytics measurement. */}
+        {/* This container supplies Google Analytics and the Google Ads tag
+            (AW-18594488483). Its ad cookies wait for the cookie card. */}
         <Script
           async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-TR42C4SG"
