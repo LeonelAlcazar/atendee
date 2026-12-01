@@ -3,7 +3,7 @@ import { LegalDocument } from '@/components/legal/LegalDocument';
 import { site } from '@/content/site';
 import { createPageMetadata } from '@/lib/metadata';
 
-const lastUpdated = '30 de noviembre de 2026';
+const lastUpdated = '1 de diciembre de 2026';
 const linkClass =
   'font-medium text-ink underline decoration-ink/30 underline-offset-4 transition-colors duration-200 hover:decoration-ink';
 
@@ -205,8 +205,56 @@ const sections = [
     ),
   },
   {
+    id: 'eliminacion-de-datos',
+    title: '9. Eliminación de datos',
+    body: (
+      <>
+        <p>
+          <strong>Si tenés un espacio en atende.</strong> Escribinos a{' '}
+          <a className={linkClass} href={`mailto:${site.email}`}>
+            {site.email}
+          </a>{' '}
+          desde el email de una persona administradora del espacio, con el
+          asunto "Eliminación de datos", e indicá el nombre del espacio. Dentro
+          de los 30 días borramos todos los datos de mensajes del espacio
+          (conversaciones, mensajes, audios, transcripciones, fotos, videos y
+          archivos) y toda la información de usuarios y contactos (cuentas,
+          contactos, etiquetas, notas, configuración del asistente y datos de la
+          conexión con WhatsApp y Meta), y te confirmamos por email cuando
+          terminamos. Sólo conservamos lo que una ley nos obligue a guardar, como
+          los comprobantes de facturación, y te avisamos cuáles son.
+        </p>
+        <p>
+          <strong>Si conectaste WhatsApp con Meta.</strong> Podés cortar el
+          acceso de atende cuando quieras: desde la página de WhatsApp de tu
+          espacio, con la opción para desconectar, o quitando a atende de las
+          apps conectadas en la configuración de tu negocio en Meta. Al
+          desconectar, atende borra el acceso que Meta le dio a tu cuenta de
+          WhatsApp Business y deja de enviar y recibir mensajes por esa vía. Los
+          mensajes y contactos se borran como se explica arriba, dentro de los
+          30 días desde tu pedido.
+        </p>
+        <p>
+          <strong>Si le escribiste por WhatsApp a un negocio que usa atende.</strong>{' '}
+          Escribinos a{' '}
+          <a className={linkClass} href={`mailto:${site.email}`}>
+            {site.email}
+          </a>{' '}
+          con el asunto "Eliminación de datos", el número desde el que
+          escribiste y el nombre del negocio. Dentro de los 30 días borramos tus
+          mensajes y tus datos de contacto, le avisamos al negocio y te
+          confirmamos por email.
+        </p>
+        <p>
+          Podemos pedirte información razonable para verificar que la solicitud
+          es tuya. Los pedidos se atienden conforme a la Ley 25.326.
+        </p>
+      </>
+    ),
+  },
+  {
     id: 'cookies',
-    title: '9. Cookies y tecnologías similares',
+    title: '10. Cookies y tecnologías similares',
     body: (
       <>
         <p>
@@ -254,7 +302,7 @@ const sections = [
   },
   {
     id: 'menores',
-    title: '10. Menores de edad',
+    title: '11. Menores de edad',
     body: (
       <p>
         Atende está dirigido a negocios y no busca recopilar datos de niñas,
@@ -266,7 +314,7 @@ const sections = [
   },
   {
     id: 'cambios',
-    title: '11. Cambios en esta política',
+    title: '12. Cambios en esta política',
     body: (
       <>
         <p>
