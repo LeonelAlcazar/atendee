@@ -16,13 +16,20 @@ export const googleAdsLead = {
   currency: 'ARS',
 } as const;
 
-// A lead is a prepared demo or any sign-up start: the home form or a
-// "Crear mi espacio" link. WhatsApp clicks are not leads here; they fire on
-// every page's footer and would turn this action into a click counter.
+// A lead is a demo request, from the demo form or the demo page's direct
+// WhatsApp link, or any sign-up start: the home form or a "Crear mi espacio"
+// link. Other WhatsApp clicks are not leads here; they fire on every page's
+// footer and would turn this action into a click counter. The form's own
+// WhatsApp click and its "Volver a abrir WhatsApp" link already count as the
+// prepared demo, so only the direct link's placement is matched.
 export function isGoogleAdsLead(detail: Conversion | null | undefined) {
   return (
     detail?.event === 'atende_demo_prepared' ||
-    detail?.event === 'atende_signup_start'
+    detail?.event === 'atende_signup_start' ||
+    (detail?.event === 'atende_cta_click' &&
+      detail.page === '/demo' &&
+      detail.destination === 'whatsapp' &&
+      detail.placement === 'demo-direct-whatsapp')
   );
 }
 

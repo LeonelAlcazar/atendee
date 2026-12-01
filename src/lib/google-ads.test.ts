@@ -27,6 +27,34 @@ describe('isGoogleAdsLead', () => {
     }
     expect(isGoogleAdsLead(undefined)).toBe(false);
   });
+
+  it('counts the demo page direct WhatsApp link as a demo request', () => {
+    expect(
+      isGoogleAdsLead({
+        event: 'atende_cta_click',
+        page: '/demo',
+        destination: 'whatsapp',
+        placement: 'demo-direct-whatsapp',
+      }),
+    ).toBe(true);
+  });
+
+  it('ignores the other WhatsApp clicks on the demo page', () => {
+    // The form's own click and its reopen link count once, as the prepared demo.
+    for (const placement of ['demo-whatsapp', 'footer-whatsapp', 'mobile-whatsapp', 'inline']) {
+      expect(
+        isGoogleAdsLead({ event: 'atende_cta_click', page: '/demo', destination: 'whatsapp', placement }),
+      ).toBe(false);
+    }
+    expect(
+      isGoogleAdsLead({
+        event: 'atende_cta_click',
+        page: '/demo',
+        destination: 'email',
+        placement: 'demo-direct-email',
+      }),
+    ).toBe(false);
+  });
 });
 
 describe('Google consent', () => {

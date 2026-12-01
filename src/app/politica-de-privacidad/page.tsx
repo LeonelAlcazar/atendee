@@ -238,10 +238,10 @@ const sections = [
           También medimos nuestros anuncios de Google con la etiqueta de Google
           Ads, que se carga en todas las páginas. Si aceptás las cookies
           publicitarias, puede guardar cookies para asociar tu visita con un
-          anuncio, y le avisamos cuando enviás el formulario de demo o empezás
-          a crear tu cuenta. Si no aceptás, no guarda cookies publicitarias ni
-          le avisamos de esos pasos, aunque Google puede recibir tus visitas sin
-          cookies. En los dos casos recibe la dirección de la página,
+          anuncio, y le avisamos cuando pedís una demo, con el formulario o
+          desde el WhatsApp de esa página, o empezás a crear tu cuenta. Si no
+          aceptás, no guarda cookies publicitarias ni le avisamos de esos pasos,
+          aunque Google puede recibir tus visitas sin cookies. En los dos casos recibe la dirección de la página,
           información del navegador y tu dirección IP. No le enviamos lo que
           escribís en los formularios.
         </p>
