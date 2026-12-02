@@ -66,7 +66,7 @@ export const claimRules: ClaimRule[] = [
     id: 'aval-de-meta',
     pattern:
       /\b(verificad|aprobad|certificad|autorizad|avalad|homologad)[oa]s? por (meta|whatsapp|facebook)\b/,
-    fix: 'Usar la API oficial no es un estatus. Decí "Elegís cómo conectar tu número: con la API oficial de Meta o con un QR."',
+    fix: 'Usar la API oficial no es un estatus. Decí "Conectás tu número con la API oficial de Meta."',
   },
   {
     id: 'partner-de-meta',
@@ -94,14 +94,14 @@ export const claimRules: ClaimRule[] = [
     id: 'niega-la-api',
     pattern:
       /\batende\b.{0,40}\bno (es|usa|tiene|ofrece|pasa por|trabaja con)( la)? api\b|^\s*no (es|usa|tiene)( la)? api oficial\b|\bcomo no (es|usa|tiene)( la)? api\b|\bapi oficial\b.{0,60}\bno (conviene|es para vos|es la opcion)\b|\bno (conviene|es para vos|es la opcion)\b.{0,50}\bapi oficial\b/,
-    fix: 'Decí "Elegís cómo conectar tu número: con la API oficial de Meta o con un QR."',
+    fix: 'Decí "Conectás tu número con la API oficial de Meta."',
   },
   {
     id: 'solo-qr',
     pattern:
       /\batende\b.{0,20}\bse conecta (solo |solamente |unicamente )?(por|con) (un )?qr\b|^\s*se conecta (solo |solamente |unicamente )?(por|con) (un )?qr\b/,
     except: /\bapi\b|\beleg|\belig/,
-    fix: 'Decí "Elegís cómo conectar tu número: con la API oficial de Meta o con un QR."',
+    fix: 'Decí "Conectás tu número con la API oficial de Meta."',
   },
   {
     id: 'tiempo-de-instalacion',

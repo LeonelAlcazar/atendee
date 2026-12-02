@@ -122,14 +122,14 @@ export default function IntegracionesPage() {
             })}
           </div>
           <p className="mt-8 max-w-3xl leading-relaxed text-muted">
-            Vincular tu número desde el panel, con QR o con un código, habilita
-            el canal de WhatsApp.
+            Conectar tu número desde el panel, con la API oficial de Meta,
+            habilita el canal de WhatsApp.
             Para registrar un pedido también hace falta conectar tu sistema.{' '}
             <Link
               href="/que-es-atende#conexion"
               className={inlineLink}
             >
-              Cómo se vincula el número
+              Cómo se conecta el número
             </Link>
             .
           </p>

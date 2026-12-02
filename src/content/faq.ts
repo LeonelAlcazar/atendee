@@ -8,7 +8,7 @@ export type FaqItem = {
 export const faq: FaqItem[] = [
   {
     q: '¿Tengo que cambiar de número?',
-    a: 'No. Seguís con el número que ya usa tu negocio y tus clientes te escriben al mismo WhatsApp. Elegís cómo conectar tu número: con la API oficial de Meta o con un QR.',
+    a: 'No. Seguís con el número que ya usa tu negocio y tus clientes te escriben al mismo WhatsApp. Lo conectás con la API oficial de Meta.',
   },
   {
     q: '¿Cómo hace Atende para reservar un turno o tomar un pedido?',

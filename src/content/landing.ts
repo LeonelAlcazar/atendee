@@ -225,7 +225,7 @@ export const landing = {
     steps: [
       {
         title: 'Conectás tu número',
-        text: 'Elegís cómo conectar tu número: con la API oficial de Meta o con un QR.',
+        text: 'Con la API oficial de Meta, en el número de WhatsApp Business que ya usás.',
       },
       {
         title: 'Le contás cómo trabajás',

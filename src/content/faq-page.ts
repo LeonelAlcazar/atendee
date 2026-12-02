@@ -37,16 +37,16 @@ export const faqGroups: FaqGroup[] = [
         a: 'Sí. Conectás el número que ya usás y tus clientes te siguen escribiendo al mismo WhatsApp. Cada espacio conecta un número.',
       },
       {
-        q: '¿Atende usa la API oficial de Meta o un QR?',
-        a: 'Para vincular tu número desde el panel, escaneás un QR o escribís un código en tu mismo teléfono, desde Dispositivos vinculados. Si tu negocio necesita la API oficial de Meta, pedí una demo para revisar con el equipo el alta y las condiciones de esa ruta.',
+        q: '¿Atende usa la API oficial de Meta?',
+        a: 'Sí. Desde el panel conectás tu número de WhatsApp Business con la API oficial de Meta. Meta le cobra sus mensajes directo a tu negocio: las plantillas, como los mensajes recurrentes, y las respuestas que pasan un cupo gratis por mes.',
       },
       {
         q: '¿Qué pasos hay que seguir para empezar?',
-        a: 'Creás tu espacio, le contás qué hace tu negocio y probás el asistente gratis en el chat de prueba. Cuando te convence, elegís un plan y vinculás tu WhatsApp con un QR o con un código en tu mismo teléfono.',
+        a: 'Creás tu espacio, le contás qué hace tu negocio y probás el asistente gratis en el chat de prueba. Cuando te convence, elegís un plan y conectás tu WhatsApp Business con la API oficial de Meta.',
       },
       {
-        q: '¿Qué necesito para vincular mi número?',
-        a: 'El teléfono del negocio y un plan elegido. Con QR, abrís el código en otra pantalla y lo escaneás desde Dispositivos vinculados. Con un código, alcanza con el mismo teléfono: lo pedís en la pantalla WhatsApp del panel y lo escribís en WhatsApp.',
+        q: '¿Qué necesito para conectar mi número?',
+        a: 'Un plan elegido y tu número en la app WhatsApp Business, actualizada y con un tiempo de uso: Meta no acepta números nuevos o con poca actividad. En la pantalla WhatsApp del panel tocás Conectar con Meta y seguís sus pasos. Para que Meta entregue lo que cobra, agregás un medio de pago en WhatsApp Manager.',
       },
       {
         q: '¿Apenas conecto ya les responde a mis clientes?',

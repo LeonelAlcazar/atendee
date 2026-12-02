@@ -201,17 +201,17 @@ export default function QueEsAtendePage() {
           <div>
             <h2 className="text-balance text-headline">Cómo se conecta</h2>
             <p className="mt-5 text-pretty text-lead font-medium">
-              Desde el panel, vinculás el WhatsApp que ya usa tu negocio.
+              Desde el panel, conectás el WhatsApp Business que ya usa tu
+              negocio.
             </p>
             <p className="mt-4 max-w-xl leading-relaxed text-muted">
-              Lo vinculás desde Dispositivos vinculados, con QR o con un código
-              en tu mismo teléfono. Tus clientes siguen escribiendo al mismo
-              número.
+              Se conecta con la API oficial de Meta. Tus clientes siguen
+              escribiendo al mismo número.
             </p>
             <p className="mt-3 max-w-xl leading-relaxed text-muted">
-              Si necesitás la API oficial de Meta, consultá el alta y las
-              condiciones de esa ruta en la demo. Vincular un dispositivo con QR
-              o con un código es una conexión distinta.
+              Meta le cobra sus mensajes directo a tu negocio: las plantillas,
+              como los mensajes recurrentes, y las respuestas que pasan un cupo
+              gratis por mes.
             </p>
           </div>
           <div className={sheet}>
@@ -222,7 +222,7 @@ export default function QueEsAtendePage() {
                 'Creás tu espacio y Atende arma tu asistente.',
                 'Lo probás gratis en el chat de prueba.',
                 'Elegís un plan.',
-                'Vinculás tu número con QR o con un código.',
+                'Conectás tu número con la API oficial de Meta.',
               ].map((step, index) => (
                 <li
                   key={step}

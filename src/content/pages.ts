@@ -44,7 +44,7 @@ export const pages = {
   },
   faq: {
     path: '/preguntas-frecuentes',
-    title: 'Preguntas frecuentes sobre Atende: número, API o QR, planes y límites',
+    title: 'Preguntas frecuentes sobre Atende: número, API oficial, planes y límites',
     description:
       'Cómo reservar con tu agenda, recibir pedidos por audio, programar mensajes y pasar un chat a una persona. Consultá los planes y las opciones para tu número.',
     updated: '2026-11-18',
