@@ -10,8 +10,8 @@ summary: >-
   vende reservas y agentes de IA. Mirá alternativas si te sobra el CRM y lo que
   querés es cotizar y registrar al interesado en el WhatsApp que ya usás, sin
   mínimos de seis meses por usuario. Atende hace eso conectado a tu sistema, con
-  la conexión armada a pedido, solo en WhatsApp. Cómo conectar el número lo decidís
-  vos: API oficial de Meta o QR.
+  la conexión armada a pedido, solo en WhatsApp. El número se conecta con la API
+  oficial de Meta.
 publishedAt: '2026-09-10'
 updatedAt: '2026-11-26'
 category: alternativas
@@ -104,7 +104,7 @@ Los planes vigentes están en la [página de precios](/precios), sin crear una c
 | Reservas | Página, calendario y agente propios | Conectado a tu agenda, la que ya usás |
 | Quién lo configura | Tu equipo, con sus bots y agentes | Vos cargás el contexto y nosotros armamos la conexión |
 | Canales | WhatsApp, Instagram, TikTok, Messenger y más | Solo WhatsApp, un número por espacio |
-| Conexión con WhatsApp | Flujo con cuenta de Meta | API oficial de Meta o QR, a elección |
+| Conexión con WhatsApp | Flujo con cuenta de Meta | API oficial de Meta |
 | Contrato | Mínimo 6 meses, en dólares | Planes en la [página de precios](/precios). Las condiciones se ven al pagar |
 
 ## Cuándo Kommo es mejor elección

@@ -38,8 +38,8 @@ faq:
   - q: ¿Puedo avisar por WhatsApp cuando un envío sale a reparto?
     a: >-
       Atende no manda mensajes por su cuenta. Ese aviso se arma a pedido. Mandar
-      mensajes no pedidos desde un número vinculado por QR tiene riesgo de
-      restricción, así que conviene limitarlo a quienes lo solicitaron.
+      mensajes no pedidos tiene riesgo de restricción, así que conviene limitarlo
+      a quienes lo solicitaron.
   - q: ¿Los choferes pueden usar el mismo número que los clientes?
     a: >-
       Si la flota escribe por chat individual al mismo número comercial, el
@@ -110,12 +110,12 @@ Los grupos de WhatsApp no llegan a Atende, así que la coordinación con fletero
 
 "Tu envío salió a reparto" parece el mensaje más natural del rubro, pero Atende no escribe primero por su cuenta. Esos avisos se arman a pedido para tu empresa, leyendo los estados de tu sistema.
 
-Pensá el volumen antes de pedirlo, porque pesa en cómo conectás la línea: con un QR o con la API oficial de Meta. Por QR, un aviso por cada guía a personas que no lo pidieron es justo el tipo de envío que puede terminar en una restricción del número. Si lo armás, que sea para quienes lo solicitaron y con pocos envíos por tanda. Qué conexión te sirve a ese volumen lo vemos con vos en la [demo](/demo). Mientras tanto, el destinatario que pregunta recibe el estado, y eso ya le saca consultas a operaciones.
+Pensá el volumen antes de pedirlo. La línea va por la API oficial de Meta, así que cada aviso fuera de las 24 horas sale como plantilla y Meta se lo cobra a tu empresa. Y un aviso por cada guía a personas que no lo pidieron es justo el tipo de envío que puede terminar en una restricción del número. Si lo armás, que sea para quienes lo solicitaron y con pocos envíos por tanda. Cómo armarlo a ese volumen lo vemos con vos en la [demo](/demo). Mientras tanto, el destinatario que pregunta recibe el estado, y eso ya le saca consultas a operaciones.
 
 ## Por dónde arrancar en una empresa de transporte
 
 Elegí un frente. Si tu problema es el seguimiento, la conexión con el sistema de envíos es lo primero. Si son las cotizaciones, empezá sin conexión: cargá zonas, tipos de carga y modalidades, y dejá que el asistente junte los datos para operaciones.
 
-Desde que vinculás el número atiende a todos, choferes incluidos. Antes, ensayalo en el chat de prueba con una guía que no exista y un “¿me llega hoy?”.
+Desde que conectás el número atiende a todos, choferes incluidos. Antes, ensayalo en el chat de prueba con una guía que no exista y un “¿me llega hoy?”.
 
 Pensá también el consumo. El seguimiento mueve mucho volumen y cada respuesta del asistente descuenta de tu plan. Si se agotan las respuestas y los créditos, deja de contestar y no hay aviso, y la pantalla Plan muestra los créditos disponibles, no lo que te queda del mes.

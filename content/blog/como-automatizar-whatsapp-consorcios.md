@@ -46,7 +46,7 @@ faq:
 ---
 Antes de conectar el WhatsApp de la administración, decidí qué pasa con una filtración a las once de la noche. Atende puede tomar ese mensaje a cualquier hora, mientras el servicio y tu WhatsApp estén conectados, pedir edificio y unidad y, conectado a tu sistema de reclamos, devolverle al vecino el número de reclamo en el mismo chat. Esa conexión [se arma a pedido](/integraciones) para tu administración. Sin ella, el asistente junta los datos y tu equipo registra el reclamo.
 
-Lo que no hace nunca es llamar al plomero, despertar al encargado ni resolver quién paga. En un consorcio esa línea tiene que estar escrita antes de escanear el QR. Si además alquilás, la [guía para inmobiliarias](/blog/como-automatizar-whatsapp-inmobiliarias) cubre esa parte, y [atención automática por WhatsApp](/servicios/atencion-automatica-whatsapp) y los [casos de uso](/casos-de-uso) muestran el resto.
+Lo que no hace nunca es llamar al plomero, despertar al encargado ni resolver quién paga. En un consorcio esa línea tiene que estar escrita antes de conectar el número. Si además alquilás, la [guía para inmobiliarias](/blog/como-automatizar-whatsapp-inmobiliarias) cubre esa parte, y [atención automática por WhatsApp](/servicios/atencion-automatica-whatsapp) y los [casos de uso](/casos-de-uso) muestran el resto.
 
 ## La filtración de las once de la noche
 

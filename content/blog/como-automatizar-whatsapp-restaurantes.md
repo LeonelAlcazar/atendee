@@ -114,6 +114,6 @@ Cuando el asistente deriva, el chat pasa a Necesita humano y él se calla ahí, 
 
 Mientras el servicio y la línea estén conectados, el asistente atiende a cualquier hora, también los días que no abrís. Escribí tus horarios y días cerrados para que no tome pedidos con la cocina apagada. Si cerrás por vacaciones y preferís contestar a mano, pasá el espacio a Modo CRM. Para pensar qué responder fuera de horario, seguí con [atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
 
-Confirmar la reserva el día anterior es un mensaje que sale del negocio, y eso Atende no lo hace por su cuenta. Lo armamos a pedido. Si la línea está vinculada por QR, un mensaje inesperado suma riesgo de restricción, así que usalo solo con quien reservó y aceptó recibirlo.
+Confirmar la reserva el día anterior es un mensaje que sale del negocio, y eso Atende no lo hace por su cuenta. Lo armamos a pedido. Un mensaje inesperado suma riesgo de restricción, así que usalo solo con quien reservó y aceptó recibirlo.
 
 Si combinás salón y habitaciones, mirá el caso de [restaurantes y hoteles](/casos-de-uso/restaurantes-y-hoteles).

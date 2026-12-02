@@ -10,7 +10,7 @@ summary: >-
   alternativas si casi todo entra por WhatsApp y lo que falta es tomar la reserva
   sin que alguien la cargue. Atende hace eso conectado a tu sistema, con la conexión
   armada a pedido, pero tiene un solo canal y un número por espacio, que conectás
-  con la API oficial de Meta o con un QR. Si necesitás multicanal, ruteo automático
+  con la API oficial de Meta. Si necesitás multicanal, ruteo automático
   o llamadas en el mismo hilo, Atende no es la opción.
 publishedAt: '2026-09-10'
 updatedAt: '2026-11-26'
@@ -34,9 +34,8 @@ faq:
   - q: ¿respond.io usa la API oficial de WhatsApp?
     a: >-
       Sí. Se presenta como proveedor oficial de WhatsApp Business y soporta
-      Coexistence, para usar la API y la app en el mismo número. En Atende elegís el
-      camino, API oficial de Meta o QR, y si querés sumar la app a la API lo vemos con
-      vos en la demo.
+      Coexistence, para usar la API y la app en el mismo número. Atende conecta
+      tu número con la API oficial de Meta.
   - q: ¿Atende atiende Instagram o email?
     a: >-
       No. Atende trabaja solo en WhatsApp, con un número por espacio. Si esos canales
@@ -99,7 +98,7 @@ Por el lado de Meta, [desde el 1 de octubre de 2026](https://developers.facebook
 | Criterio | respond.io | Atende |
 | --- | --- | --- |
 | Canales | WhatsApp, Instagram, TikTok, Messenger, email, VoIP | Solo WhatsApp, un número por espacio |
-| Tipo de conexión | Proveedor oficial de la API, con Coexistence | API oficial de Meta o QR, a elección |
+| Tipo de conexión | Proveedor oficial de la API, con Coexistence | API oficial de Meta |
 | Llamadas | Sí, en el mismo hilo | No |
 | Acciones en la conversación | Agentes con reservas y CRM, con lo que configures | Conectado a tu sistema, a pedido |
 | Quién arma | Tu equipo, desde plantillas o a medida | Vos cargás el contexto y nosotros armamos la conexión |
@@ -133,6 +132,6 @@ Fijate que la seña queda en manos del equipo: cobrar es otra conexión, y hay q
 
 ## Por qué un canal también tiene costo
 
-Elegir Atende es renunciar a Instagram y al email dentro de la misma herramienta, y eso tiene un precio: esas consultas siguen en otro lado. También renunciás al ruteo automático, porque en Atende la asignación es manual. La conexión de WhatsApp queda afuera de esa cuenta: ahí elegís vos, API oficial de Meta o QR.
+Elegir Atende es renunciar a Instagram y al email dentro de la misma herramienta, y eso tiene un precio: esas consultas siguen en otro lado. También renunciás al ruteo automático, porque en Atende la asignación es manual. La conexión de WhatsApp queda afuera de esa cuenta: Atende usa la API oficial de Meta.
 
 Si tus consultas suelen incluir comprobantes o grabaciones, probá ambos recorridos en WhatsApp. La foto la revisa alguien de tu equipo desde la bandeja. Para la nota de voz, el asistente activo puede responder a partir de la transcripción. Llevá un ejemplo de tu operación a la [demo](/demo).

@@ -10,8 +10,8 @@ summary: >-
   como registrar una solicitud de alquiler. Definí qué datos pide, qué sistema
   tiene que confirmar el resultado y cuándo deriva a una persona. En Atende
   configurás el espacio y el asistente, y lo probás gratis en el chat de prueba
-  antes de elegir un plan. El número se vincula desde la app, con un QR o con
-  un código en el mismo teléfono, y la API oficial se coordina en la demo.
+  antes de elegir un plan. El número se conecta desde el panel, con la API
+  oficial de Meta.
 publishedAt: '2026-11-04'
 updatedAt: '2026-11-26'
 category: bot-de-whatsapp
@@ -34,10 +34,11 @@ faq:
       pedidos hace falta una conexión con tu sistema, que se arma a pedido.
   - q: ¿Necesito contratar la API de WhatsApp para configurar Atende?
     a: >-
-      No es obligatorio. Elegís cómo conectar tu número: con la API oficial de
-      Meta o con un QR. Por QR, se vincula desde dispositivos vinculados del
-      teléfono del negocio, sin programar. Si tu empresa necesita WhatsApp
-      Business Platform, lo vemos con vos en la demo.
+      No hace falta que la contrates por tu cuenta ni que programes. Atende
+      conecta tu número con la API oficial de Meta: en la pantalla WhatsApp del
+      panel tocás Conectar con Meta y seguís sus pasos. Meta le cobra sus
+      mensajes directo a tu negocio, con un medio de pago que cargás en WhatsApp
+      Manager.
   - q: ¿Puedo probar el bot sin que le conteste a mis clientes?
     a: >-
       Sí, en el chat de prueba de tu espacio, gratis y antes de elegir un plan:
@@ -122,10 +123,10 @@ En [la app de Atende](https://app.atende.com.ar/empezar?ref=blog-como-crear-un-b
 1. **Creá tu espacio.** Creás tu cuenta y le ponés el nombre de tu negocio.
 2. **Contale qué hace tu negocio.** Pegá la plantilla y cargá tus preguntas frecuentes. El asistente sin contexto no sirve.
 3. **Probalo en el chat de prueba.** Cada espacio lo tiene gratis, antes de elegir un plan. Ensayá primero las consultas habituales. Sus herramientas pueden modificar tu sistema real.
-4. **Elegí un plan.** Sin un plan no se puede vincular WhatsApp. Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta.
-5. **Conectá WhatsApp.** Para la API oficial de Meta, coordiná el alta en la [demo](/demo). Desde la app, vinculás tu número con un QR o con un código. El QR lo abrís en la pantalla WhatsApp y lo escaneás desde dispositivos vinculados, con el teléfono del negocio, así que necesitás otra pantalla para verlo. Si hacés todo desde ese celular, elegí el código: lo escribís en WhatsApp, en el mismo teléfono.
+4. **Elegí un plan.** Sin un plan no se puede conectar WhatsApp. Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta.
+5. **Conectá WhatsApp.** Tu número se conecta con la API oficial de Meta: en la pantalla WhatsApp del panel tocás Conectar con Meta y seguís sus pasos. Necesitás el número en la app WhatsApp Business, actualizada y con un tiempo de uso, porque Meta no acepta números nuevos o con poca actividad, y un medio de pago en WhatsApp Manager para los mensajes que cobra Meta.
 
-Tus clientes te siguen escribiendo al mismo número. Invitá a tu equipo cuando quieras: cada persona entra con su cuenta. Cuando vincules el número, el modo CRM te permite atender a mano hasta que elijas activar al asistente.
+Tus clientes te siguen escribiendo al mismo número. Invitá a tu equipo cuando quieras: cada persona entra con su cuenta. Cuando conectes el número, el modo CRM te permite atender a mano hasta que elijas activar al asistente.
 
 ## 5. Probá una conversación completa desde otro número
 

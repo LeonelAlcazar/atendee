@@ -49,9 +49,9 @@ faq:
   - q: ¿Un bot conectado por QR usa la API oficial de WhatsApp?
     a: >-
       El QR por sí solo no te dice qué tecnología hay detrás, así que preguntalo.
-      En Atende elegís cómo conectar tu número: con la API oficial de Meta o con
-      un QR, y por QR no se usa la API. Si tu empresa necesita WhatsApp Business
-      Platform, confirmá esa ruta con el proveedor antes de contratar.
+      Atende conecta tu número con la API oficial de Meta. Si tu empresa necesita
+      WhatsApp Business Platform, confirmá esa ruta con el proveedor antes de
+      contratar.
   - q: ¿Un bot puede atender sin intervención humana?
     a: >-
       Puede responder mensajes de texto dentro del alcance configurado, a
@@ -145,7 +145,7 @@ Meta también tiene **Meta Business Agent**, un agente con IA dentro de la app. 
 
 **WhatsApp Business Platform** ofrece APIs para conectar software con la mensajería comercial. Se implementa directamente o con un proveedor. Es una vía de integración: el alcance del bot y la atención del equipo dependen de lo que se construya o se contrate. Por esa vía Meta cobra por mensaje entregado, y los números están en [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp). [Descripción oficial de Business Platform](https://whatsappbusiness.com/products/business-platform/).
 
-**El QR es un mecanismo de vinculación.** Mirándolo no podés saber qué tecnología usa un proveedor, así que preguntalo. En Atende la respuesta depende de vos. Elegís cómo conectar tu número: con la API oficial de Meta o con un QR. Por la API corren las tarifas por mensaje y, fuera de la ventana de 24 horas, [las plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). Por QR, desde dispositivos vinculados, seguís con el número que ya usás y, según nuestra lectura, esas tarifas no corren. Por ninguna de las dos te pueden prometer que WhatsApp no va a restringir un número. Si tu empresa exige la API oficial, decilo en la [demo](/demo) y lo vemos con vos.
+**El QR es un mecanismo de vinculación.** Mirándolo no podés saber qué tecnología usa un proveedor, así que preguntalo. Atende conecta tu número con la API oficial de Meta: corren las tarifas por mensaje, que Meta le cobra directo a tu negocio, y fuera de la ventana de 24 horas van [las plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). Si otra herramienta vincula el número por QR, desde dispositivos vinculados, el número sigue como está y, según nuestra lectura, esas tarifas no corren. Por ninguna ruta te pueden prometer que WhatsApp no va a restringir un número.
 
 También conviene confirmar qué pasa con el número, con las herramientas que ya lo usan y con el historial previo. No des por hecha una migración completa porque se haya podido establecer la conexión.
 

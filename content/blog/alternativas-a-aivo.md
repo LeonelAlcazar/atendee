@@ -10,7 +10,7 @@ summary: >-
   reprogramar un turno o tomar un pedido por WhatsApp, conviene mirar otras
   opciones, porque su página ya no le habla a ese comprador y no publica precios.
   Atende apunta a ese segundo caso, conectado a tu agenda y con la conexión armada
-  a pedido. Podés conectar el número con la API oficial de Meta o con un QR, pero
+  a pedido. Conectás el número con la API oficial de Meta, pero
   tiene un solo canal y no tiene permisos por rol, así que no sirve para un entorno
   regulado.
 publishedAt: '2026-10-28'
@@ -45,7 +45,7 @@ faq:
   - q: ¿Atende sirve para un banco o una aseguradora?
     a: >-
       No. Tiene un solo canal, no tiene permisos por rol y apunta a PyMEs.
-      Poder elegir la API oficial de Meta no cambia eso. Para ese entorno, Aivo u otra
+      Conectar el número con la API oficial de Meta no cambia eso. Para ese entorno, Aivo u otra
       plataforma pensada para esas exigencias es mejor elección.
 sources:
   - title: 'aivo.co: redirección a Engageware'
@@ -99,7 +99,7 @@ Los planes vigentes están en la [página de precios](/precios), sin crear una c
 | A quién le habla | Bancos, aseguradoras y telcos | PyMEs argentinas con un número de WhatsApp |
 | Qué termina en la conversación | Transacciones y citas, conectado a sistemas centrales | Conectado a tu agenda o sistema: turnos, reservas, pedidos y cotizaciones |
 | Quién lo arma | Tiene Studio para diseñar experiencias. Cómo se implementa hay que pedirlo | Vos cargás el contexto y nosotros armamos la conexión |
-| Conexión con WhatsApp | Figura como canal. El tipo de conexión no aparece en lo que abrimos | API oficial de Meta o QR, a elección |
+| Conexión con WhatsApp | Figura como canal. El tipo de conexión no aparece en lo que abrimos | API oficial de Meta |
 | Canales | WhatsApp, SMS y voz, con agentes y atención en vivo | Solo WhatsApp, mensajes de texto |
 | Precio | Sin cifras públicas | Planes vigentes en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio |
 

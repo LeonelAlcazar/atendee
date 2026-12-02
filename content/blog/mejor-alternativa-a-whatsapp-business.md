@@ -10,8 +10,8 @@ summary: >-
   Si eso te alcanza, quedate. El acceso en Argentina depende de cada cuenta. Mirá
   otra opción si necesitás que el turno o el pedido queden registrados en tu
   sistema, o que todo tu equipo trabaje en una bandeja. Atende hace eso conectado a
-  tu sistema, con la conexión armada a pedido, y elegís cómo conectar tu número:
-  con la API oficial de Meta o con un QR.
+  tu sistema, con la conexión armada a pedido, y conectás tu número con la API
+  oficial de Meta.
 publishedAt: '2026-09-10'
 updatedAt: '2026-11-26'
 category: alternativas
@@ -127,7 +127,7 @@ Los planes vigentes están en la [página de precios](/precios), sin crear una c
 | Reservar el turno en tu agenda | No | Con calendario de Google, si la opción te aparece. No lo confirmamos para Argentina | Conectado a tu agenda, a pedido |
 | Registrar un pedido en tu sistema | No | No aparece en lo que abrimos | Conectado a tu sistema, a pedido |
 | Varias personas | [Teléfono y hasta 4 dispositivos](https://faq.whatsapp.com/647349420360876) | [Hasta 10 con suscripción](https://faq.whatsapp.com/395911122612120/?cms_platform=android), si está disponible | Bandeja compartida, cada uno con su cuenta |
-| Conexión | App oficial | App oficial | API oficial de Meta o QR, a elección |
+| Conexión | App oficial | App oficial | API oficial de Meta |
 
 ## Cuándo te alcanza con Meta
 
@@ -158,7 +158,7 @@ Para trabajar entre varios, [WhatsApp para varios usuarios](/blog/whatsapp-vario
 
 ## Qué tenés que aceptar con Atende
 
-Frente a la app, el punto más fuerte en contra es que sumás a un tercero entre tu negocio y WhatsApp, por cualquier camino. Elegís cómo conectar tu número: con la API oficial de Meta o con un QR. Por la API, [Meta cobra por mensaje](https://developers.facebook.com/docs/whatsapp/pricing) y [fuera de las 24 horas](https://whatsappbusiness.com/es-la/policy/) solo van plantillas. Por QR, Atende queda como un dispositivo vinculado a tu número, y según nuestra lectura esas tarifas no corren porque Meta las publica para la Plataforma. En ninguno de los dos podemos prometer que WhatsApp no restrinja un número.
+Frente a la app, el punto más fuerte en contra es que sumás a un tercero entre tu negocio y WhatsApp. Atende conecta tu número con la API oficial de Meta: por esa vía [Meta cobra por mensaje](https://developers.facebook.com/docs/whatsapp/pricing), directo a tu negocio, y [fuera de las 24 horas](https://whatsappbusiness.com/es-la/policy/) solo van plantillas. Tampoco podemos prometer que WhatsApp no restrinja un número.
 
 Cada espacio atiende un número. Tu equipo recibe audios, fotos y documentos de chats individuales en la bandeja. Con el asistente activo, una transcripción puede servir para entender el modelo o el horario que pide el cliente. Probá con un pedido incompleto y comprobá qué aclara antes de avanzar.
 

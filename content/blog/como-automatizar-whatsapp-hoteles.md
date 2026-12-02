@@ -41,8 +41,8 @@ faq:
   - q: ¿Se pueden enviar recordatorios antes del ingreso?
     a: >-
       Atende no arranca conversaciones por su cuenta. Se pueden armar a pedido para
-      tu hotel. Si el número está vinculado por QR, considerá que los mensajes que el
-      huésped no espera aumentan el riesgo de que WhatsApp lo restrinja.
+      tu hotel. Considerá que los mensajes que el huésped no espera aumentan el
+      riesgo de que WhatsApp restrinja el número.
   - q: ¿Qué pasa con una urgencia de un huésped a la noche?
     a: >-
       No debería resolverse por este canal. Escribí en el contexto del asistente que
@@ -109,6 +109,6 @@ El asistente contesta a cualquier hora, siempre que el servicio y la línea del 
 
 ## Mensajes antes de la llegada: a pedido y con cuidado
 
-Mandarle a cada huésped las instrucciones el día anterior suena simple, pero Atende no arranca conversaciones por su cuenta. Se puede armar a pedido. Antes de pedirlo, mirá cómo conectás la línea: por QR, un mensaje que el huésped no espera suma riesgo de restricción, y para avisos de todos los días conviene evaluar la API oficial de Meta.
+Mandarle a cada huésped las instrucciones el día anterior suena simple, pero Atende no arranca conversaciones por su cuenta. Se puede armar a pedido. Antes de pedirlo, sabé que la línea va por la API oficial de Meta, donde un aviso fuera de las 24 horas sale como plantilla y Meta se lo cobra al hotel. Un mensaje que el huésped no espera, además, suma riesgo de restricción.
 
 Hay una alternativa más simple: en la confirmación de la reserva, invitá al huésped a escribir antes de salir. Cuando lo haga, el asistente le responde cómo llegar, el horario y la cochera con lo que cargaste.

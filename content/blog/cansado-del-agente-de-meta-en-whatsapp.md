@@ -45,10 +45,8 @@ faq:
       supervisa cada conversación desde una bandeja compartida.
   - q: ¿Puedo usar Atende y el agente de Meta en el mismo número?
     a: >-
-      No te lo recomendamos. Activar el agente de Meta desconecta los
-      dispositivos vinculados, y Atende vinculado desde el panel, con un QR o con
-      un código, es uno de ellos. Además, tus clientes recibirían respuestas de
-      dos asistentes. Elegí uno por número.
+      No te lo recomendamos: tus clientes recibirían respuestas de dos
+      asistentes. Elegí uno por número.
   - q: ¿Atende reserva turnos sin conectar nada?
     a: >-
       No. Para reservar, Atende tiene que estar conectado a tu agenda, y esa
@@ -56,9 +54,8 @@ faq:
       pedido con los datos necesarios y tu equipo confirma el turno.
   - q: ¿Tengo que cambiar de número para pasar a Atende?
     a: >-
-      No, tu número sigue siendo el mismo. Elegís cómo conectarlo: con la API
-      oficial de Meta, que vemos con vos en la demo, o desde el panel, con un QR
-      o con un código en tu mismo teléfono.
+      No, tu número sigue siendo el mismo. Lo conectás con la API oficial de
+      Meta, desde el panel.
 sources:
   - title: 'WhatsApp, centro de ayuda: uso de Meta Business Agent para chatear con clientes'
     url: 'https://faq.whatsapp.com/291930066973116'
@@ -97,7 +94,7 @@ Para turnos, la [ayuda de WhatsApp](https://faq.whatsapp.com/1474886260686868) e
 
 Y cuando lo activás, la app cambia de maneras que no siempre se ven venir:
 
-- **Se cortan tus dispositivos.** La [ayuda](https://faq.whatsapp.com/291930066973116) avisa que "se desconectarán todos los dispositivos vinculados". Después podés volver a vincular la mayoría, menos WhatsApp para Windows, las tablets con Android y WearOS. Atende vinculado desde el panel también es un dispositivo vinculado, así que no conviene tener los dos en el mismo número.
+- **Se cortan tus dispositivos.** La [ayuda](https://faq.whatsapp.com/291930066973116) avisa que "se desconectarán todos los dispositivos vinculados". Después podés volver a vincular la mayoría, menos WhatsApp para Windows, las tablets con Android y WearOS.
 - **Se apagan la bienvenida y la ausencia.** Se [desactivan solas](https://faq.whatsapp.com/1060682242241308), y para recuperarlas tenés que eliminar el agente. También pueden verse afectadas las listas de difusión y los mensajes temporales.
 - **Tus clientes ven un aviso.** Dice que "La IA de Meta recibe chats para mejorar la calidad de la IA y generar mensajes para esta empresa", y lo que escribe el agente lleva la etiqueta IA, según la [ayuda para quien te escribe](https://faq.whatsapp.com/6485307734928964).
 - **Meta usa esos chats.** Puede usar tu información y los mensajes de los chats con IA para mejorar su IA.
@@ -156,7 +153,7 @@ Otras cosas vienen con los planes con IA, sin armar ninguna conexión. El asiste
 | Hasta dónde llega | Contesta y junta datos. Reservar depende de que la opción te aparezca | Reserva, registra el pedido o cotiza en tu sistema, con la conexión armada a pedido |
 | Dónde trabaja tu equipo | En la app, desde el teléfono y los dispositivos vinculados | En una bandeja compartida, todos sobre las mismas conversaciones |
 | Si contestás vos | Para en ese chat hasta que lo reactivás | Sigue. Para frenarlo, marcás **Necesita humano** |
-| Tu número | Ya está en la app | Sigue siendo el mismo. Lo vinculás desde el panel, con un QR o con un código en tu mismo teléfono, o por la API oficial de Meta |
+| Tu número | Ya está en la app | Sigue siendo el mismo. Lo conectás desde el panel, con la API oficial de Meta |
 | Cuánto cuesta | [Gratis cada mes hasta una cantidad permitida](https://whatsappbusiness.com/es-la/products/business-app-meta-one/), con más respuestas en los planes de Meta One | Planes vigentes en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio |
 
 Dos aclaraciones que hacemos siempre. El asistente contesta texto y notas de voz, desde su transcripción. Las fotos, los videos y los documentos le llegan a tu equipo en la bandeja: el asistente sabe que llegó un archivo y lee el texto que lo acompaña, pero no lo ve, y los mensajes de grupos quedan afuera. Y si lo que te pesa es qué pasa con tus chats, leé las condiciones de cualquier herramienta antes de elegirla; las nuestras están en la [política de privacidad](/politica-de-privacidad).
@@ -176,8 +173,8 @@ La página del producto dice que podés elegir a quién le contesta y qué temas
 
 1. **Contanos la tarea.** [Escribinos por WhatsApp](https://wa.me/543512901337?text=Hola%2C%20vengo%20de%20la%20nota%20del%20agente%20de%20Meta.%20Quiero%20que%20Atende%20reserve%20turnos%20o%20registre%20pedidos%20en%20mi%20WhatsApp.%20Mi%20negocio%20es%3A%20%28Ref%3A%20blog%2Fcansado-del-agente-de-meta-en-whatsapp%2C%20pasos%29) o [pedí una demo](/demo): qué se repite, qué tiene que quedar hecho y en qué sistema lo llevás.
 2. **Creá tu espacio y probalo gratis.** En [app.atende.com.ar/empezar](https://app.atende.com.ar/empezar?ref=blog-cansado-del-agente-de-meta-en-whatsapp) cargás qué hace tu negocio, cómo trabajás y tus preguntas frecuentes. Antes de elegir un plan, probás el asistente gratis en el chat de prueba.
-3. **Eliminá el agente de Meta.** Seguí [los pasos para desactivarlo](/blog/como-desactivar-meta-business-agent) antes de vincular el número, para que tus clientes no reciban respuestas de dos asistentes. Para cubrir los chats abiertos durante el cambio, mirá [cómo cambiar de agente sin cambiar de número](/blog/cambiar-agente-de-whatsapp-business-sin-cambiar-numero).
-4. **Elegí un plan y vinculá tu número.** Elegís cómo conectar tu número: con la API oficial de Meta, que vemos con vos en la [demo](/demo), o desde el panel, con un QR o con un código en tu mismo teléfono.
+3. **Eliminá el agente de Meta.** Seguí [los pasos para desactivarlo](/blog/como-desactivar-meta-business-agent) antes de conectar el número, para que tus clientes no reciban respuestas de dos asistentes. Para cubrir los chats abiertos durante el cambio, mirá [cómo cambiar de agente sin cambiar de número](/blog/cambiar-agente-de-whatsapp-business-sin-cambiar-numero).
+4. **Elegí un plan y conectá tu número.** Desde la pantalla WhatsApp del panel lo conectás con la API oficial de Meta.
 5. **Probalo desde otro número.** Esas respuestas usan las de tu plan. Cuando la conexión a tu agenda o tu sistema esté lista, probamos casos reales con vos.
 
 ¿Qué tarea querés sacarte de encima? Contanos y te decimos qué puede dejar hecho Atende en tu WhatsApp y qué conexión necesita tu negocio.

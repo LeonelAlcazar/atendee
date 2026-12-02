@@ -129,6 +129,6 @@ Sin conexión ya podés arrancar. El asistente contesta mensajes de texto a cual
 
 Para que haga lo de la demo con tus datos, conectado a tu stock y a tus condiciones de financiación, esa conexión se arma a pedido para tu negocio. No te damos un armador de flujos: miramos dónde tenés los datos hoy y armamos la conexión ahí. Tené a mano tu lista de motos, tus formas de pago y los costos que sumás al precio. Contamos [cómo trabajamos cada conexión](/integraciones), y [registrar leads de WhatsApp en Google Sheets](/blog/registrar-leads-de-whatsapp-en-google-sheets) se mete de lleno en la parte de la planilla.
 
-Podés vincular la línea del local por QR desde la app. Si necesitás la API oficial de Meta, consultá los pasos en la [demo](/demo). Con el asistente activo y saldo, probá desde otro número una moto sin stock y unas cuotas que no ofrezcas. Revisá cuándo deriva al vendedor.
+La línea del local se conecta con la API oficial de Meta, desde el panel. Con el asistente activo y saldo, probá desde otro número una moto sin stock y unas cuotas que no ofrezcas. Revisá cuándo deriva al vendedor.
 
 Si también vendés autos, la [guía para concesionarias](/blog/como-automatizar-whatsapp-concesionaria) cubre usados, toma y plan de ahorro. Para ver el rubro completo andá a [concesionarias e inmobiliarias](/casos-de-uso/concesionarias-e-inmobiliarias), y para el resto de lo que se puede cerrar en un chat, a [ventas y pedidos por WhatsApp](/servicios/ventas-whatsapp).

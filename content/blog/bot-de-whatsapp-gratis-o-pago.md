@@ -40,8 +40,9 @@ faq:
       No del todo. Aunque la herramienta no cobre, por la API Meta factura aparte:
       en Argentina, USD 0,026 por mensaje de servicio desde el 1.001 de cada mes,
       según la tarifa vigente desde el 1 de octubre de 2026. Pedí que cada
-      propuesta diga qué conexión usa y quién paga ese cargo. En Atende elegís la
-      ruta, y este cargo es parte de lo que mirás al elegir.
+      propuesta diga qué conexión usa y quién paga ese cargo. En Atende el número
+      va por la API oficial, así que ese cargo corre y Meta se lo cobra directo a
+      tu negocio.
   - q: ¿Cómo pruebo gratis el asistente de Atende?
     a: >-
       En el chat de prueba de tu espacio, antes de elegir un plan. Las
@@ -174,7 +175,7 @@ Lo que sigue sin cargo, según [la página de precios de Meta](https://developer
 
 Para Argentina, la tarifa de lista vigente desde el 1 de octubre de 2026 es USD 0,026 por mensaje de servicio entregado. La cuenta completa, con ejemplo y por categoría, está en [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp).
 
-En Atende, esa cuenta depende de la ruta. Elegís cómo conectar tu número: con la API oficial de Meta o con un QR. Por la API, estos cargos son parte de lo que mirás al elegir, y cómo quedan en tu caso lo vemos con vos en la [demo](/demo). Por QR, Meta publica esas tarifas solo para la API, no para un número que sigue en la app, así que según nuestra lectura ese cargo no corre. Por ninguna de las dos rutas te pueden prometer que WhatsApp no va a restringir el número. Pedí que cada propuesta diga qué conexión usa y quién factura cada concepto, y no supongas que una suscripción cubre los cargos de terceros.
+En Atende, esos cargos corren: conectás tu número con la API oficial de Meta, y Meta se los cobra directo a tu negocio. Si otra propuesta vincula el número por QR, Meta publica esas tarifas solo para la API, no para un número que sigue en la app, así que según nuestra lectura ese cargo no corre. Por ninguna ruta te pueden prometer que WhatsApp no va a restringir el número. Pedí que cada propuesta diga qué conexión usa y quién factura cada concepto, y no supongas que una suscripción cubre los cargos de terceros.
 
 ## Cuándo tiene sentido pasar a un plan pago
 

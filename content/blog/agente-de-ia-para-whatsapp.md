@@ -140,7 +140,7 @@ Tu equipo ve toda la conversación en la bandeja, con lo que el asistente le dij
 2. ¿Me mostrás una reserva o un pedido terminado en un sistema real, sin un paso manual en el medio?
 3. ¿Qué le dice el asistente al cliente si la acción falla?
 4. ¿Quién arma la conexión, quién la mantiene y qué pasa si cambio de sistema?
-5. ¿Cómo se conecta a WhatsApp? En Atende podés vincular tu número por QR desde la app. Para usar la API oficial de Meta, coordiná la conexión en la [demo](/demo).
+5. ¿Cómo se conecta a WhatsApp? En Atende conectás tu número con la API oficial de Meta, desde el panel.
 
 ## Cuándo te alcanza con un chatbot
 

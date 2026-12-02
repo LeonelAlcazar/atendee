@@ -39,14 +39,13 @@ faq:
     a: >-
       Hay riesgo, por cualquier ruta. WhatsApp pide que cuentes con el permiso de
       cada persona, y puede limitar o suspender cuentas que reciben quejas o mandan
-      mensajes no solicitados. Nadie te puede garantizar que no restrinja un número,
-      y escribir primero desde un número vinculado por QR suma riesgo.
+      mensajes no solicitados. Nadie te puede garantizar que no restrinja un
+      número.
   - q: ¿Necesito la API oficial para mandar recordatorios?
     a: >-
-      Si tu negocio va a iniciar conversaciones regularmente, evaluá la plataforma
-      oficial de WhatsApp. Fuera de las 24 horas desde el último mensaje de la
-      persona, esa plataforma exige una plantilla aprobada. Para un recordatorio
-      puntual, revisá con qué vía funciona la conexión de tu agenda.
+      Atende ya conecta tu número con la API oficial de Meta. Fuera de las 24
+      horas desde el último mensaje de la persona, esa plataforma exige una
+      plantilla aprobada, y Meta le cobra esos mensajes directo a tu negocio.
   - q: ¿Qué dato no debería ir en un recordatorio de un consultorio?
     a: >-
       Lo que revele información de salud: diagnóstico, tratamiento o una
@@ -139,7 +138,7 @@ La respuesta entra como cualquier otro mensaje de texto, así que de ahí en ade
 
 ## Escribir primero: qué cambia entre la API oficial y el QR
 
-Cuando un contacto te escribe y el asistente responde, la conversación la empezó esa persona. Con un recordatorio la empezás vos, y eso cambia las cosas. Elegís cómo conectar tu número: con la API oficial de Meta o con un QR. Para escribir primero conviene evaluar la API oficial, que es la vía pensada para eso. Mandar mensajes no solicitados desde un número vinculado por QR puede hacer que WhatsApp restrinja ese número, y por ninguna de las dos rutas te pueden prometer que no va a pasar.
+Cuando un contacto te escribe y el asistente responde, la conversación la empezó esa persona. Con un recordatorio la empezás vos, y eso cambia las cosas. Atende conecta tu número con la API oficial de Meta, que es la vía pensada para escribir primero. Mandar mensajes no solicitados desde un número vinculado por QR puede hacer que WhatsApp restrinja ese número, y por ninguna de las dos rutas te pueden prometer que no va a pasar.
 
 La [política de WhatsApp](https://whatsappbusiness.com/es-la/policy/) dice que las personas pueden bloquear o reportar empresas, que sus sistemas pueden limitar los mensajes según esos comentarios y que WhatsApp puede limitar tu acceso si recibís demasiados comentarios negativos. Meta no publica un número de mensajes seguro.
 
@@ -157,8 +156,8 @@ Para bajar el riesgo, sin eliminarlo:
 | --- | --- |
 | Tu sistema de turnos ya manda recordatorios | Usá eso. No sumes otro aviso para el mismo turno |
 | Pocos turnos por día y personas que ya te escriben | Mandalos a mano, o pedí un armado para tu agenda |
-| Muchos turnos por día, o gente que nunca te escribió | Evaluá la API oficial de Meta, con plantillas |
-| Ese número no puede quedar fuera de servicio | Evaluá la API oficial, o separá los avisos en otro canal |
+| Muchos turnos por día, o gente que nunca te escribió | Usá plantillas de la API oficial de Meta |
+| Ese número no puede quedar fuera de servicio | Separá los avisos en otro canal |
 
 En la plataforma oficial, si pasaron más de 24 horas desde el último mensaje de la persona, necesitás una plantilla aprobada. Un recordatorio sobre una cita que la persona pidió puede corresponder a la categoría de utilidad. Meta define la categoría y establece la tarifa según el tipo de mensaje entregado y el país del destinatario. [Política de mensajes](https://whatsappbusiness.com/es-la/policy/), [criterios para las plantillas](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization) y [tarifas vigentes](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).
 

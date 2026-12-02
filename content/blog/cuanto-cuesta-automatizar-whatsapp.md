@@ -10,9 +10,8 @@ summary: >-
   la conexión con tus sistemas y el tiempo de tu equipo. Desde el 1 de octubre de
   2026, Meta cobra en Argentina USD 0,026 por mensaje de servicio o de utilidad y
   USD 0,0618 por mensaje de marketing, con 1.000 de servicio gratis por número y
-  por mes. En Atende elegís cómo conectar tu número, con la API oficial de Meta
-  o con un QR: por la API corren esas tarifas y por QR, según nuestra lectura,
-  no, así que son parte de lo que mirás al elegir.
+  por mes. En Atende conectás tu número con la API oficial de Meta, así que esas
+  tarifas corren, y Meta se las cobra directo a tu negocio.
 salesIntro:
   - "Poné precio a una tarea concreta, como registrar un pedido de WhatsApp en tu sistema. En Atende esa conexión se arma a pedido y el equipo supervisa cada conversación."
   - "Para comparar propuestas, separá la cantidad de respuestas que vas a usar, el trabajo de conexión y las horas que sigue poniendo tu equipo."
@@ -48,8 +47,8 @@ faq:
       Meta publica sus tarifas por mensaje solo para WhatsApp Business Platform,
       la API oficial. Si conectás por QR, el número sigue en la app, así que esas
       tarifas no aplican. Es nuestra lectura de sus páginas, no una frase de Meta.
-      En Atende elegís la ruta: si vas por la API oficial, esas tarifas corren, y
-      son parte de lo que mirás al elegir.
+      Atende conecta tu número con la API oficial, así que esas tarifas corren, y
+      Meta se las cobra directo a tu negocio.
   - q: ¿La conexión con mi agenda o mi stock viene en el plan?
     a: >-
       No. Los planes con IA traen responder, derivar, cerrar conversaciones,
@@ -140,19 +139,19 @@ Para quien usa [Meta Business Agent](/blog/agente-ia-whatsapp-business-meta) por
 
 ## Qué cambia en la cuenta según cómo conectes tu número
 
-Elegís cómo conectar tu número: con la API oficial de Meta o con un QR. Esa decisión define si la sección anterior entra en tu cuenta.
+En Atende conectás tu número con la API oficial de Meta, así que la sección anterior entra en tu cuenta. Otras herramientas vinculan el número con un QR, y conviene saber qué cambia.
 
-**Por la API oficial** corren las tarifas de arriba, y fuera de la ventana de 24 horas [solo podés escribir con plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). Esos cargos son parte de lo que mirás al elegir la ruta, y cómo quedan en tu caso lo vemos con vos en la [demo](/demo).
+**Por la API oficial** corren las tarifas de arriba, y fuera de la ventana de 24 horas [solo podés escribir con plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). Meta le cobra esos mensajes directo a tu negocio, con un medio de pago que cargás en WhatsApp Manager: las plantillas, como los mensajes recurrentes, y las respuestas que pasan el cupo gratis del mes.
 
 **Por QR** el número sigue en la app y queda vinculado como un dispositivo más. Meta publica esas tarifas solo para la Plataforma y, [al presentar Meta One](https://whatsappbusiness.com/es-la/products/business-app-meta-one/), dijo que "la aplicación WhatsApp Business sigue siendo gratis" y que "no habrá cambios en los mensajes". Que por QR no haya ese cargo es nuestra lectura de sus páginas, no una frase de Meta.
 
-Por ninguna de las dos rutas te pueden prometer que WhatsApp no va a restringir un número, y por QR mandar mensajes que el contacto no pidió suma riesgo. Si tu negocio tiene que mandar campañas o exige la API oficial, conviene evaluar esa ruta, con sus tarifas.
+Por ninguna de las dos rutas te pueden prometer que WhatsApp no va a restringir un número, y por QR mandar mensajes que el contacto no pidió suma riesgo. Si tu negocio tiene que mandar campañas o exige la API oficial, esa es la ruta, con sus tarifas.
 
 ## Implementación: quién hace qué
 
 Acá el valor depende de quién pone las horas. Pedí que la propuesta diga qué hace el proveedor y qué te queda a vos: escribir la información del negocio, cargar preguntas frecuentes, invitar al equipo, probar y corregir. Si te dicen “la implementación está incluida”, preguntá cuántas rondas de ajustes entran y qué pasa cuando cambian tus precios.
 
-En Atende, si vinculás el número desde el panel, esa parte la hacés vos, con pasos concretos: creás tu espacio, le contás qué hace tu negocio, lo probás gratis en el chat de prueba, elegís un plan y vinculás el número con un QR o con un código en tu mismo teléfono. El costo es tu tiempo. Las pruebas desde otro número, con el número ya vinculado, consumen respuestas. Por la API oficial, los pasos los vemos con vos en la [demo](/demo).
+En Atende esa parte la hacés vos, desde el panel, con pasos concretos: creás tu espacio, le contás qué hace tu negocio, lo probás gratis en el chat de prueba, elegís un plan y conectás el número con la API oficial de Meta. El costo es tu tiempo. Las pruebas desde otro número, con el número ya conectado, consumen respuestas.
 
 ## La conexión: lo que separa juntar el pedido de registrarlo
 
@@ -193,8 +192,8 @@ Multiplicalo por lo que te cuesta una hora de esa persona y sumalo al resto. Us�
 | Parte | En Atende |
 | --- | --- |
 | Suscripción | Se mide en respuestas del asistente. Una conversación usa varias. Si el cliente manda varios mensajes seguidos, se agrupan en una respuesta, y lo que escribe tu equipo no consume. Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta. |
-| Mensajes de Meta | Dependen de la ruta que elijas: corren por la API oficial y, según nuestra lectura, no por QR. Miralo al elegir. |
-| Implementación | Por QR, desde el panel, a cargo tuyo. Por la API oficial, lo vemos con vos en la demo. |
+| Mensajes de Meta | Corren, porque el número va por la API oficial. Meta se los cobra directo a tu negocio. |
+| Implementación | Desde el panel, a cargo tuyo. |
 | Conexión | A pedido, para tu negocio. |
 | Equipo | El mismo trabajo de revisión que con cualquier herramienta. |
 

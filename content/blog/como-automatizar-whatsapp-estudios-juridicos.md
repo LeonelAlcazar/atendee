@@ -126,6 +126,6 @@ Quien ya es cliente pregunta otra cosa: "¿salió algo en mi expediente?". El as
 
 Probá con una consulta de un área que el estudio no toma y con una pregunta por un vencimiento. La respuesta debe derivar al profesional. Marcá el chat “Necesita humano” si vas a seguir vos. El paso a paso está en [cómo pasar de la IA a una persona](/blog/whatsapp-ia-atencion-humana).
 
-Si el estudio va a depender de esta línea, decidí con calma cómo conectarla: con la API oficial de Meta o con un QR, según lo que necesites. Por ninguno de los dos caminos se puede prometer que WhatsApp no restrinja un número.
+La línea del estudio se conecta con la API oficial de Meta. Si el estudio va a depender de ella, tené en cuenta que nadie puede prometer que WhatsApp no restrinja un número.
 
 [WhatsApp para estudios y servicios profesionales](/casos-de-uso/servicios-profesionales) muestra este recorrido junto al de otros estudios, y [registrar interesados](/servicios/ventas-whatsapp) sigue la misma lógica que un área de ventas. La [guía para estudios contables](/blog/como-automatizar-whatsapp-estudios-contables) resuelve un problema parecido con otras reglas: ahí lo delicado son los vencimientos y la documentación.

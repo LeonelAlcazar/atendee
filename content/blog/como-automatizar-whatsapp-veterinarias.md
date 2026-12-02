@@ -104,7 +104,7 @@ Un posoperatorio que el veterinario sigue por este número va en "Necesita human
 
 Precio y horario de vacunación son datos administrativos que podés cargar en las preguntas frecuentes. El profesional revisa la ficha para indicar si corresponde una dosis o un refuerzo. El asistente deriva esa consulta aunque venga acompañada de una foto de la libreta.
 
-Avisar que se viene el refuerzo implica que la veterinaria le escriba primero al dueño, algo que Atende hace solo si se arma a pedido. Para eso hacen falta tus fechas de vacunación y el acuerdo del dueño. Y hay un riesgo: lo que manda una línea vinculada por QR sin que nadie lo espere puede terminar en una restricción. La [nota sobre recordatorios](/blog/recordatorios-de-turnos-por-whatsapp) lo detalla.
+Avisar que se viene el refuerzo implica que la veterinaria le escriba primero al dueño, algo que Atende hace solo si se arma a pedido. Para eso hacen falta tus fechas de vacunación y el acuerdo del dueño. Y hay un riesgo: lo que manda una línea sin que nadie lo espere puede terminar en una restricción. La [nota sobre recordatorios](/blog/recordatorios-de-turnos-por-whatsapp) lo detalla.
 
 ## Baño y corte: el turno depende del perro
 

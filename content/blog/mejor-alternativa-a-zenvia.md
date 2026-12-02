@@ -10,7 +10,7 @@ summary: >-
   pensada para operaciones medianas y grandes. Mirá alternativas si sos una PyME y lo que
   querés es calificar una consulta y registrarla sin armar un proyecto. Atende hace
   eso conectado a tu sistema, con la conexión armada a pedido, solo en WhatsApp, con
-  tu número por la API oficial de Meta o por QR, como elijas. Sirena hoy redirige a
+  tu número por la API oficial de Meta. Sirena hoy redirige a
   Zenvia: si la buscás, estás buscando Zenvia.
 salesIntro:
   - "Registrá una consulta de ventas en tu CRM desde WhatsApp. Atende puede hacerlo con una conexión a pedido a tu sistema, bajo la supervisión del equipo comercial."
@@ -115,7 +115,7 @@ Los planes vigentes están en la [página de precios](/precios), sin crear una c
 | --- | --- | --- |
 | Pensada para | Marketing, ventas y atención en varias áreas | Un negocio con un número de WhatsApp |
 | Canales | WhatsApp, SMS, email, Instagram, Messenger, webchat | Solo WhatsApp, mensajes de texto |
-| Conexión con WhatsApp | BSP oficial. Pide registro empresarial y cuenta comercial verificada en Meta | API oficial de Meta o QR, a elección |
+| Conexión con WhatsApp | BSP oficial. Pide registro empresarial y cuenta comercial verificada en Meta | API oficial de Meta |
 | Campañas | Sí, con segmentación | Textos recurrentes en WhatsApp por contacto o etiqueta |
 | Datos de clientes | CDP propio y perfil unificado | Nombre, número, etiquetas y notas |
 | Quién arma | Tu equipo, sin código. Hay acompañamiento según el caso | Vos cargás el contexto y nosotros armamos la conexión |
@@ -147,6 +147,6 @@ Conectado a tu sistema, Atende califica la consulta y la registra, y esa conexi�
 
 ## Si tu número hoy está en Zenvia
 
-[Zenvia explica](https://zenvia.com/es-mx/whatsapp/) que un número que pasa a su API deja de funcionar en la app y queda solo en la API. Desde ahí hay dos caminos. Quedarte en la API oficial de Meta, y cómo pasar el número lo vemos con vos en la demo. O ir al QR, que se escanea desde el teléfono: ahí primero tenés que resolver cómo liberar ese número y qué pasa con tus plantillas e historial. Ese paso no lo probamos con cada proveedor. Atende no importa tus conversaciones anteriores. Con el número vinculado, el asistente activo y saldo de respuestas, probá desde otro teléfono una consulta comercial. Comprobá en la bandeja cuándo queda en manos de tu equipo.
+[Zenvia explica](https://zenvia.com/es-mx/whatsapp/) que un número que pasa a su API deja de funcionar en la app y queda solo en la API. Para conectarlo a Atende con la API oficial de Meta, desde el panel, el número tiene que estar en la app WhatsApp Business y con un tiempo de uso, así que primero tenés que resolver cómo liberarlo y qué pasa con tus plantillas e historial; cómo pasarlo lo vemos con vos en la demo. Ese paso no lo probamos con cada proveedor. Atende no importa tus conversaciones anteriores. Con el número conectado, el asistente activo y saldo de respuestas, probá desde otro teléfono una consulta comercial. Comprobá en la bandeja cuándo queda en manos de tu equipo.
 
 Atende reúne los chats individuales de un número por espacio. Un profesional puede abrir fotos y PDF desde la bandeja, y el asistente activo puede responder a una nota de voz a partir de su transcripción. Si necesitás registrar el interesado en una planilla, [pedí una demo de ese recorrido](/demo).

@@ -8,8 +8,8 @@ summary: >-
   Sí, se puede usar WhatsApp con varios usuarios en un mismo número. La app
   permite vincular hasta cuatro dispositivos, y WhatsApp Business llega a diez
   según tu suscripción, con chats asignados. Una bandeja compartida como Atende
-  suma responsable, etiquetas y notas internas, y elegís cómo conectar tu número:
-  con la API oficial de Meta o con un QR. Por la API corren las tarifas de Meta.
+  suma responsable, etiquetas y notas internas, y conectás tu número con la API
+  oficial de Meta. Por esa vía corren las tarifas de Meta.
   En Atende, asignarte un chat no frena al asistente: para eso marcás Necesita
   humano. Es un número por espacio y no hay permisos por rol.
 publishedAt: '2026-11-06'
@@ -80,7 +80,7 @@ Se puede llegar a eso por cuatro caminos, y no todos los negocios necesitan el m
 | --- | --- | --- | --- |
 | [Dispositivos vinculados](https://faq.whatsapp.com/378279804439436) | Cuatro dispositivos más el teléfono principal | Todos ven lo mismo | Se cierran si no usás el teléfono por más de 14 días. No crean ni ven listas de difusión |
 | [Varios agentes en WhatsApp Business](https://faq.whatsapp.com/395911122612120) | Cuatro, o 10 según tu suscripción a Meta Verified o Meta One | "Asignar chat" y filtro "Asignados a ti" | "Es posible que la versión premium de esta función no esté disponible para ti" |
-| Bandeja compartida con asistente, como Atende | Cada persona con su cuenta | Responsable, etiquetas, notas internas, estados y archivos recibidos | El QR se vincula desde la app. Consultá en la demo por la API oficial y sus [tarifas de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) |
+| Bandeja compartida con asistente, como Atende | Cada persona con su cuenta | Responsable, etiquetas, notas internas, estados y archivos recibidos | El número va por la API oficial, así que pagás las [tarifas de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing): Meta se las cobra directo a tu negocio |
 | Bandeja de otro proveedor sobre la API oficial | Según el proveedor | Según el proveedor | Pagás al proveedor y a [Meta por mensaje](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Conectás el número a la Plataforma |
 
 Un dato de la [ayuda de WhatsApp](https://faq.whatsapp.com/291930066973116) que conviene tener a mano: si activás el agente de IA de Meta, se desconectan todos los dispositivos vinculados. Después podés volver a vincular la mayoría.

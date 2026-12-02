@@ -126,4 +126,4 @@ Si una vendedora le contesta a una clienta desde la bandeja, o toca “Asignarme
 
 En una liquidación o la semana del Día de la Madre, si preferís que el equipo responda todo a mano, pasás el espacio a Modo CRM con un botón y volvés cuando quieras.
 
-Para conectar el número del local elegís entre la API oficial de Meta y un QR, que lo vincula sin cambiarlo. Si vas por QR, no lo uses para mandarle “llegó la colección” a toda tu lista, porque esos envíos aumentan el riesgo de restricción.
+El número del local se conecta con la API oficial de Meta, sin cambiarlo. No lo uses para mandarle “llegó la colección” a toda tu lista, porque esos envíos aumentan el riesgo de restricción.

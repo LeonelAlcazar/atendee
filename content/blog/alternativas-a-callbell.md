@@ -10,7 +10,7 @@ summary: >-
   WhatsApp. Mirá alternativas si lo que te falta es que el turno quede reservado
   antes de que alguien lo toque. Atende apunta a eso, conectado a tu agenda y con
   la conexión armada a pedido, pero trabaja solo en WhatsApp y con mensajes de
-  texto. El número va por la API oficial de Meta o por QR, según elijas. Si
+  texto. El número va por la API oficial de Meta. Si
   necesitás multicanal o campañas, Atende no es la opción.
 publishedAt: '2026-10-28'
 updatedAt: '2026-11-26'
@@ -141,4 +141,4 @@ Conectado a tu agenda, Atende reserva el turno mientras vos estás con la tijera
 
 Si recibís comprobantes por foto, tu equipo puede abrirlos en la bandeja de Atende y cotejarlos con la cuenta. El asistente recibe el texto al pie de la imagen y puede responder a partir de la transcripción de un audio. Trabaja con un número por espacio.
 
-Para el número tenés dos caminos. Por la API oficial de Meta, cómo pasarlo lo vemos con vos en la demo. Por QR, si hoy vive solo en la API de Callbell, [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que no se puede usar en la app hasta darlo de baja de esa API, y el QR se escanea desde la app. Con Coexistence, [la desconexión se hace](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users/) desde la app. Preguntale a Callbell por tu caso y por el historial; ese paso no lo probamos con cada proveedor. Por cualquiera de los dos, no podemos prometer que WhatsApp no restrinja un número. Para probar la entrega real, escribí desde otro número. Necesitás el asistente activo, una conversación individual habilitada y saldo de respuestas. Si querés verlo con tu equipo, pedí una [demo](/demo).
+Atende conecta con la API oficial de Meta, desde el panel, un número que esté en la app WhatsApp Business y tenga actividad: Meta rechaza los nuevos o con poco uso. Si el tuyo hoy vive solo en la API de Callbell, [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que no se puede usar en la app hasta darlo de baja de esa API. Con Coexistence, [la desconexión se hace](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users/) desde la app. Preguntale a Callbell por tu caso y por el historial; ese paso no lo probamos con cada proveedor, y cómo pasarlo lo vemos con vos en la demo. Por ninguna ruta podemos prometer que WhatsApp no restrinja un número. Para probar la entrega real, escribí desde otro número. Necesitás el asistente activo, una conversación individual habilitada y saldo de respuestas. Si querés verlo con tu equipo, pedí una [demo](/demo).

@@ -123,7 +123,7 @@ Una autorización complicada suele llevar varios mensajes, y responderle al paci
 
 ## Antes de vincular el número de la clínica
 
-El asistente queda activo desde que el número se conecta y atiende a cualquier paciente. Por eso esta lista se completa antes de conectarlo, y se ensaya en el chat de prueba de tu espacio, que es gratis antes de elegir un plan y no le escribe a nadie. Una prueba desde otro celular, con los pacientes ya escribiendo, usa respuestas del plan. La línea de la clínica puede entrar por la API oficial de Meta o por un QR, y esa decisión es tuya. Cada espacio lleva un solo número, así que si cada sede tiene su propio WhatsApp, cada una necesita su espacio.
+El asistente queda activo desde que el número se conecta y atiende a cualquier paciente. Por eso esta lista se completa antes de conectarlo, y se ensaya en el chat de prueba de tu espacio, que es gratis antes de elegir un plan y no le escribe a nadie. Una prueba desde otro celular, con los pacientes ya escribiendo, usa respuestas del plan. La línea de la clínica entra por la API oficial de Meta. Cada espacio lleva un solo número, así que si cada sede tiene su propio WhatsApp, cada una necesita su espacio.
 
 Dejá listo esto:
 
@@ -133,4 +133,4 @@ Dejá listo esto:
 4. La respuesta exacta ante síntomas, con el teléfono de guardia.
 5. Requisitos de cada estudio, tal como los aprobó la dirección médica.
 
-Los recordatorios del turno también se arman a pedido. Atende no escribe primero por su cuenta, y mandar mensajes que el paciente no espera desde un número vinculado por QR puede traer restricciones de WhatsApp; lo desarrollamos en [recordatorios de turnos por WhatsApp](/blog/recordatorios-de-turnos-por-whatsapp).
+Los recordatorios del turno también se arman a pedido. Atende no escribe primero por su cuenta, y mandar mensajes que el paciente no espera puede traer restricciones de WhatsApp; lo desarrollamos en [recordatorios de turnos por WhatsApp](/blog/recordatorios-de-turnos-por-whatsapp).

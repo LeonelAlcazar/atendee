@@ -109,7 +109,7 @@ Entre la primera consulta y la seña pueden pasar semanas, y varias personas opi
 - **Las notas internas no le llegan al asistente.** “Le prometí el DJ sin cargo” en una nota no cambia sus respuestas. Si la promesa vale para todos, va en el contexto.
 - **Familia y organizadora.** Cada número tiene su propio chat. Las ideas dictadas por audio y las fotos de referencia llegan a la bandeja si las mandan en un chat individual. Los mensajes del grupo familiar quedan fuera.
 - **La bandeja busca por contacto o teléfono.** Si buscás “14 de agosto”, no aparece. Poné una etiqueta con la fecha o el mes de la fiesta y filtrá por ahí.
-- **El seguimiento no sale solo.** Un “¿pudiste ver el presupuesto?” tiene que mandarlo alguien de tu equipo, o armarse a pedido. Pensalo bien: si tu línea está vinculada por QR, insistirle a una familia que no lo espera aumenta el riesgo de restricción.
+- **El seguimiento no sale solo.** Un “¿pudiste ver el presupuesto?” tiene que mandarlo alguien de tu equipo, o armarse a pedido. Pensalo bien: insistirle a una familia que no lo espera aumenta el riesgo de restricción.
 
 ## Si vendés catering, DJ o ambientación
 

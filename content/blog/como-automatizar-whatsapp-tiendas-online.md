@@ -45,8 +45,8 @@ faq:
   - q: ¿Atende puede escribirles a quienes dejaron el carrito abandonado?
     a: >-
       Por su cuenta, no: contesta cuando le escriben. Un seguimiento de ese tipo se
-      arma a pedido, y escribirle a quien no lo espera desde un número vinculado por
-      QR aumenta el riesgo de que WhatsApp lo restrinja.
+      arma a pedido, y escribirle a quien no lo espera aumenta el riesgo de que
+      WhatsApp restrinja el número.
 sources:
   - title: 'Disposición 954/2025: nuevas reglas del botón de arrepentimiento'
     url: https://www.argentina.gob.ar/normativa/nacional/norma-417152/texto
@@ -124,12 +124,12 @@ En los picos de venta es cuando más rinde el asistente y también cuando más s
 
 - **Calculá las respuestas con margen.** Cuando se terminan las del plan y los créditos, el asistente deja de contestar. El contacto no recibe nada. La app te avisa cuando quedan pocas respuestas del mes.
 - **Actualizá los plazos.** Si esa semana el correo viene demorado, cambiá el texto del contexto. El asistente repite lo que le dijiste.
-- **No uses el número para difundir la promo.** Si lo conectaste por QR, un envío masivo a gente que no lo pidió aumenta el riesgo de que WhatsApp restrinja la línea.
-- **Pensá dos veces el carrito abandonado.** Atende contesta cuando le escriben. Un seguimiento de carrito se arma a pedido, y por QR carga con ese mismo riesgo.
+- **No uses el número para difundir la promo.** Un envío masivo a gente que no lo pidió aumenta el riesgo de que WhatsApp restrinja la línea.
+- **Pensá dos veces el carrito abandonado.** Atende contesta cuando le escriben. Un seguimiento de carrito se arma a pedido, y carga con ese mismo riesgo.
 
 ## La primera semana, antes de conectar nada
 
-Configurá qué vendés y cómo son tus envíos y cambios. Invitá a quien atiende posventa. El QR se vincula desde la app y la API oficial se coordina en la [demo](/demo). Con el asistente activo y respuestas disponibles, probá desde otro número un pedido sin referencia, una devolución y una pregunta que tu política no cubra.
+Configurá qué vendés y cómo son tus envíos y cambios. Invitá a quien atiende posventa. El número se conecta con la API oficial de Meta, desde el panel. Con el asistente activo y respuestas disponibles, probá desde otro número un pedido sin referencia, una devolución y una pregunta que tu política no cubra.
 
 Con unos días de chats vas a ver qué pesa más. Si es “dónde está mi pedido”, la primera conexión es la consulta de estado; si son cambios, el registro del cambio. Tu equipo sigue encima: ve toda la conversación en la bandeja y, para seguir con un cliente, marca el chat como Necesita humano, porque contestar o tocar “Asignarme” no frena al asistente.
 

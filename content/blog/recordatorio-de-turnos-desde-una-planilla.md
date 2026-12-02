@@ -66,7 +66,7 @@ En F2 escribí `=TEXTO(B2;"dddd dd/mm")&" a las "&TEXTO(G2;"HH:mm")` y copiá la
 3. Escribí el mensaje. Usá **Insertar dato de la planilla** para agregar «Horario». Con ese encabezado podés escribir «Hola, te escribimos del salón. Te esperamos el {{hoja_horario}}. Si necesitás cambiar el turno, respondé por acá».
 4. Revisá la vista previa antes de activar la regla. Probá con un turno de mañana, uno cancelado y otro de la semana que viene. Solo el primero debería aparecer si tiene permiso para recibir avisos.
 
-Esta regla usa el WhatsApp vinculado por QR. Si evaluás la plataforma oficial de WhatsApp, tené en cuenta que exige una plantilla aprobada para escribir cuando pasaron más de 24 horas desde el último mensaje de la persona. [Política de mensajes de WhatsApp Business](https://whatsappbusiness.com/es-la/policy/).
+Tu número se conecta con la API oficial de Meta, así que esta regla sale como plantilla: Meta tiene que aprobarla antes del primer envío, porque la plataforma oficial la exige para escribir cuando pasaron más de 24 horas desde el último mensaje de la persona. Meta le cobra esos mensajes directo a tu negocio. [Política de mensajes de WhatsApp Business](https://whatsappbusiness.com/es-la/policy/).
 
 ## Cuando dos turnos comparten un teléfono
 
