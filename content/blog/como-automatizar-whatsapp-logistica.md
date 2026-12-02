@@ -110,7 +110,7 @@ Los grupos de WhatsApp no llegan a Atende, así que la coordinación con fletero
 
 "Tu envío salió a reparto" parece el mensaje más natural del rubro, pero Atende no escribe primero por su cuenta. Esos avisos se arman a pedido para tu empresa, leyendo los estados de tu sistema.
 
-Pensá el volumen antes de pedirlo. La línea va por la API oficial de Meta, así que cada aviso fuera de las 24 horas sale como plantilla y Meta se lo cobra a tu empresa. Y un aviso por cada guía a personas que no lo pidieron es justo el tipo de envío que puede terminar en una restricción del número. Si lo armás, que sea para quienes lo solicitaron y con pocos envíos por tanda. Cómo armarlo a ese volumen lo vemos con vos en la [demo](/demo). Mientras tanto, el destinatario que pregunta recibe el estado, y eso ya le saca consultas a operaciones.
+Pensá el volumen antes de pedirlo. La línea va por la API oficial de Meta: pasadas 24 horas desde el último mensaje del destinatario, Meta solo deja escribirle con una plantilla aprobada, y se la cobra a tu empresa. Y un aviso por cada guía a personas que no lo pidieron es justo el tipo de envío que puede terminar en una restricción del número. Si lo armás, que sea para quienes lo solicitaron y con pocos envíos por tanda. Cómo armarlo a ese volumen lo vemos con vos en la [demo](/demo). Mientras tanto, el destinatario que pregunta recibe el estado, y eso ya le saca consultas a operaciones.
 
 ## Por dónde arrancar en una empresa de transporte
 

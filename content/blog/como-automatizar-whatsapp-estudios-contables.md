@@ -109,7 +109,7 @@ Lo ordenan estas decisiones:
 
 Un recordatorio mensual de entrega de comprobantes puede programarlo tu equipo en Contactos por etiqueta. Si cada cliente tiene un vencimiento distinto, el aviso debe venir de tu sistema según la fecha real. Para elegir, mirá [cómo programar el seguimiento de tu estudio por WhatsApp](/blog/automatizar-seguimiento-clientes-estudios-profesionales).
 
-Antes de pedirlo, tené en cuenta que el número va por la API oficial de Meta: fuera de las 24 horas desde el último mensaje del cliente, un aviso solo sale como plantilla, y Meta se lo cobra al estudio. Además, salir a escribirle a toda la cartera la semana del vencimiento, sin que nadie lo haya pedido, es el tipo de envío que puede terminar en una restricción. Si lo armás, que sea para quienes aceptaron el aviso y con tandas chicas. Cómo armarlo para tu cartera lo vemos en la [demo](/demo).
+Antes de pedirlo, tené en cuenta que el número va por la API oficial de Meta: pasadas 24 horas desde el último mensaje del cliente, Meta solo deja escribirle con una plantilla aprobada, y se la cobra al estudio. Además, salir a escribirle a toda la cartera la semana del vencimiento, sin que nadie lo haya pedido, es el tipo de envío que puede terminar en una restricción. Si lo armás, que sea para quienes aceptaron el aviso y con tandas chicas. Cómo armarlo para tu cartera lo vemos en la [demo](/demo).
 
 ## Cómo arranca un estudio contable
 

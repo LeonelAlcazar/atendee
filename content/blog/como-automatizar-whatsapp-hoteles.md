@@ -109,6 +109,6 @@ El asistente contesta a cualquier hora, siempre que el servicio y la línea del 
 
 ## Mensajes antes de la llegada: a pedido y con cuidado
 
-Mandarle a cada huésped las instrucciones el día anterior suena simple, pero Atende no arranca conversaciones por su cuenta. Se puede armar a pedido. Antes de pedirlo, sabé que la línea va por la API oficial de Meta, donde un aviso fuera de las 24 horas sale como plantilla y Meta se lo cobra al hotel. Un mensaje que el huésped no espera, además, suma riesgo de restricción.
+Mandarle a cada huésped las instrucciones el día anterior suena simple, pero Atende no arranca conversaciones por su cuenta. Se puede armar a pedido. Antes de pedirlo, sabé que la línea va por la API oficial de Meta: pasadas 24 horas desde el último mensaje del huésped, Meta solo deja escribirle con una plantilla aprobada, y se la cobra al hotel. Un mensaje que el huésped no espera, además, suma riesgo de restricción.
 
 Hay una alternativa más simple: en la confirmación de la reserva, invitá al huésped a escribir antes de salir. Cuando lo haga, el asistente le responde cómo llegar, el horario y la cochera con lo que cargaste.
