@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { ArrowRight, Check, Minus } from 'lucide-react';
-import { site } from '@/content/site';
 import { Button } from '@/components/ui/Button';
 import { pages } from '@/content/pages';
 import {
@@ -25,6 +24,7 @@ import { SectionHeader } from '@/components/ui/SectionHeader';
 import { StatusTable } from '@/components/ui/StatusTable';
 import { CtaFinal } from '@/components/landing/CtaFinal';
 import { FactRows } from '@/components/servicios/FactRows';
+import { buildAssistantWaLink } from '@/lib/wa';
 
 export const metadata = createPageMetadata(pages.what);
 const breadcrumbs = [
@@ -236,7 +236,7 @@ export default function QueEsAtendePage() {
               ))}
             </ol>
             <a
-              href={`https://wa.me/${site.onboardingWhatsApp}?text=Quiero%20crear%20mi%20espacio%20en%20Atende`}
+              href={buildAssistantWaLink('Quiero crear mi espacio en Atende')}
               data-cta="product-whatsapp-onboarding"
               target="_blank"
               rel="noopener noreferrer"

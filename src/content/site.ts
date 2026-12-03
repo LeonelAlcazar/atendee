@@ -11,8 +11,8 @@ export const site = {
     number: '543512901337',
     display: '+54 351 290 1337',
   },
-  // Dedicated number for the account-creation assistant, separate from the sales team.
-  onboardingWhatsApp: '543518764951',
+  // Product questions and account creation go to the automated assistant.
+  onboardingWhatsApp: '5493518764951',
   email: 'hola@atende.com.ar',
   location: 'Córdoba, Argentina',
   legalName: 'atende',

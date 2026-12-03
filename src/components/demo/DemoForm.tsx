@@ -102,11 +102,6 @@ export function DemoForm() {
 
   return (
     <div className="rounded-4xl bg-surface p-6 shadow-float md:p-9">
-      <h2 className="text-title">Pedí una demo para tu negocio</h2>
-      <p className="mt-3 leading-relaxed text-muted">
-        Con el nombre de tu negocio y una tarea alcanza. Revisás y enviás el
-        mensaje desde WhatsApp o email. Los campos con * son obligatorios.
-      </p>
       <noscript>
         <div className="mt-5 rounded-2xl bg-bg p-4 leading-relaxed">
           <p>
@@ -133,7 +128,6 @@ export function DemoForm() {
       </noscript>
       <form
         onSubmit={openDraft}
-        className="mt-7"
         onChange={(event) => {
           setMessage('');
           const input = event.target;

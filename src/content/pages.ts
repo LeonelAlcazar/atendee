@@ -44,7 +44,7 @@ export const pages = {
   },
   faq: {
     path: '/preguntas-frecuentes',
-    title: 'Preguntas frecuentes sobre Atende: número, API oficial, planes y límites',
+    title: 'Preguntas frecuentes de Atende: WhatsApp, Meta, planes y límites',
     description:
       'Cómo reservar con tu agenda, recibir pedidos por audio, programar mensajes y pasar un chat a una persona. Consultá los planes y las opciones para tu número.',
     updated: '2026-11-18',
@@ -58,10 +58,10 @@ export const pages = {
   },
   demo: {
     path: '/demo',
-    title: 'Pedí una demo de Atende para tu negocio',
+    title: 'Probá Atende en WhatsApp o pedí una demo para tu negocio',
     description:
-      'Contanos qué tarea querés sacarte de encima en WhatsApp, como turnos, pedidos o presupuestos, y vemos qué conexión necesita tu negocio antes de contratar.',
-    updated: '2026-11-18',
+      'Mirá cómo Atende registra un pedido en Google Sheets. Preguntale por WhatsApp sobre automatizaciones, planes o cómo conectar tu número, o pedí una demo con el equipo.',
+    updated: '2026-12-03',
   },
 } as const;
 

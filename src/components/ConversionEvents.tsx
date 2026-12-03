@@ -23,7 +23,8 @@ export function ConversionEvents() {
       const url = new URL(anchor.href);
       let destination: ConversionDestination | undefined;
       if (url.origin === window.location.origin) {
-        if (url.pathname === '/demo') destination = 'demo';
+        if (url.pathname === '/demo' && !(pathname === '/demo' && url.hash))
+          destination = 'demo';
         if (url.pathname === '/precios' && pathname !== '/precios') destination = 'pricing';
       } else if (url.origin === site.appUrl) {
         destination = 'app';

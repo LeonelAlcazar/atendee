@@ -160,6 +160,13 @@ export function linkMetric(
       (page === 'demo' && placement === 'demo-direct-whatsapp')
     )
       metric = 'direct_whatsapp';
+  } else if (
+    page === 'demo' &&
+    url.origin === 'https://wa.me' &&
+    url.pathname === `/${site.onboardingWhatsApp}` &&
+    placement?.startsWith('demo-assistant-')
+  ) {
+    metric = 'direct_whatsapp';
   } else if (url.protocol === 'mailto:' && url.pathname === site.email) {
     if (page === 'demo' && placement === 'demo-email') metric = 'reopen_email';
     if (

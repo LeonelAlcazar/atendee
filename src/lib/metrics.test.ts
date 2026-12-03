@@ -155,6 +155,11 @@ describe('known link intentions', () => {
     expect(linkMetric('demo', wa, 'demo-direct-whatsapp')).toBe(
       'direct_whatsapp',
     );
+    const assistant = 'https://wa.me/5493518764951?text=Hola';
+    expect(linkMetric('demo', assistant, 'demo-assistant-info')).toBe('direct_whatsapp');
+    expect(linkMetric('demo', assistant, 'demo-assistant-plans')).toBe('direct_whatsapp');
+    expect(linkMetric('demo', assistant, 'demo-direct-whatsapp')).toBeNull();
+    expect(linkMetric('home', assistant, 'demo-assistant-info')).toBeNull();
     expect(
       linkMetric('demo', `mailto:${site.email}`, 'demo-direct-email'),
     ).toBe('direct_email');

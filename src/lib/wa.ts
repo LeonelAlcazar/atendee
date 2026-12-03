@@ -1,5 +1,9 @@
 import { site } from '../content/site';
 
+export function buildAssistantWaLink(message: string): string {
+  return `https://wa.me/${site.onboardingWhatsApp}?text=${encodeURIComponent(message)}`;
+}
+
 // The team line. The optional reference ("precios, pie") tells the team which
 // page and placement started the chat; it survives because it is part of the
 // message the visitor sends.
