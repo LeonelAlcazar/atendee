@@ -2,10 +2,9 @@ import Link from 'next/link';
 import {
   ArrowDown,
   ArrowUpRight,
-  Check,
   MessageCircle,
-  Sheet,
 } from 'lucide-react';
+import { landing } from '@/content/landing';
 import { pages } from '@/content/pages';
 import { site } from '@/content/site';
 import { buildAssistantWaLink, buildWaLink, waRef } from '@/lib/wa';
@@ -15,6 +14,7 @@ import { JsonLd } from '@/components/jsonld';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Button } from '@/components/ui/Button';
 import { DemoForm } from '@/components/demo/DemoForm';
+import { RubroShowcase } from '@/components/landing/RubroShowcase';
 
 export const metadata = createPageMetadata(pages.demo);
 const breadcrumbs = [
@@ -40,51 +40,20 @@ const questions = [
   },
 ];
 
-function OrderPreview() {
-  return (
-    <figure className="overflow-hidden rounded-[2rem] bg-forest p-3.5 text-white shadow-float sm:p-5">
-      <figcaption className="flex items-center gap-2 px-2 pb-3 pt-1 text-sm font-semibold sm:pb-4">
-        <MessageCircle size={17} aria-hidden="true" />
-        Pedido por WhatsApp
-      </figcaption>
-      <div className="rounded-[1.35rem] bg-forest-tint p-4 text-ink sm:p-6">
-        <div className="flex flex-col gap-2.5 text-[0.9375rem] leading-snug sm:text-base">
-          <p className="max-w-[90%] self-end rounded-2xl rounded-tr-sm bg-white px-3.5 py-2.5">
-            <span className="sr-only">Cliente: </span>
-            Hola, quiero dos cafés de 500 g para retirar mañana.
-          </p>
-          <p className="max-w-[90%] self-start rounded-2xl rounded-tl-sm bg-forest px-3.5 py-2.5 text-white">
-            <span className="sr-only">Atende: </span>
-            Listo, anoté tu pedido. Lo retirás mañana por el local.
-          </p>
-        </div>
-        <div className="mt-5 flex items-center gap-3 rounded-2xl bg-white p-3.5 shadow-card sm:mt-6 sm:p-4">
-          <Sheet size={19} className="shrink-0 text-forest" aria-hidden="true" />
-          <div className="min-w-0 flex-1">
-            <p className="text-sm font-semibold text-forest">Guardado en Google Sheets</p>
-            <p className="mt-0.5 text-sm text-muted">2 cafés de 500 g · Retiro mañana</p>
-          </div>
-          <span className="grid size-7 shrink-0 place-items-center rounded-full bg-forest-tint text-forest">
-            <Check size={15} strokeWidth={2.5} aria-hidden="true" />
-          </span>
-        </div>
-      </div>
-    </figure>
-  );
-}
-
 export default function DemoPage() {
+  const { showcase } = landing;
+
   return (
     <>
       <Breadcrumbs items={breadcrumbs} />
       <section className="mx-auto max-w-7xl px-5 pb-10 pt-5 sm:px-8 md:pb-14 md:pt-12">
         <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
           <div>
-            <h1 className="max-w-[12ch] text-display">
-              Registrá pedidos por <span className="text-forest">WhatsApp.</span>
+            <h1 className="max-w-[16ch] text-display">
+              Reservá turnos, tomá pedidos <span className="text-forest">y cotizá.</span>
             </h1>
             <p className="mt-4 max-w-[40ch] text-base leading-relaxed text-muted sm:mt-5 sm:text-lg">
-              Con tu planilla conectada, Atende guarda el pedido y lo confirma en el chat. Tu equipo puede intervenir desde la bandeja.
+              Atende lo hace por WhatsApp con tus sistemas conectados. Tu equipo supervisa desde la bandeja.
             </p>
             <div className="mt-6 flex flex-col items-start gap-1.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
               <Button
@@ -107,7 +76,16 @@ export default function DemoPage() {
               </a>
             </div>
           </div>
-          <OrderPreview />
+          <RubroShowcase
+            compact
+            items={showcase.items}
+            labels={{
+              tablist: showcase.tablistLabel,
+              pause: showcase.pause,
+              play: showcase.play,
+              linkPrefix: showcase.linkPrefix,
+            }}
+          />
         </div>
 
         <div className="mt-8 border-t border-line pt-5 sm:mt-10 lg:flex lg:items-center lg:gap-6">

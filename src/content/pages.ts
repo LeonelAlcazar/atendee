@@ -60,7 +60,7 @@ export const pages = {
     path: '/demo',
     title: 'Probá Atende en WhatsApp o pedí una demo para tu negocio',
     description:
-      'Mirá cómo Atende registra un pedido en Google Sheets. Preguntale por WhatsApp sobre automatizaciones, planes o cómo conectar tu número, o pedí una demo con el equipo.',
+      'Mirá cómo Atende reserva turnos, registra pedidos y cotiza por WhatsApp con tus sistemas conectados. Explorá seis rubros o pedí una demo para tu negocio.',
     updated: '2026-12-03',
   },
 } as const;
