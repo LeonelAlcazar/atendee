@@ -3,7 +3,7 @@ import { LegalDocument } from '@/components/legal/LegalDocument';
 import { site } from '@/content/site';
 import { createPageMetadata } from '@/lib/metadata';
 
-const lastUpdated = '1 de diciembre de 2026';
+const lastUpdated = '7 de diciembre de 2026';
 const linkClass =
   'font-medium text-ink underline decoration-ink/30 underline-offset-4 transition-colors duration-200 hover:decoration-ink';
 
@@ -283,13 +283,18 @@ const sections = [
           de la página.
         </p>
         <p>
-          También medimos nuestros anuncios de Google con la etiqueta de Google
-          Ads, que se carga en todas las páginas. Si aceptás las cookies
-          publicitarias, puede guardar cookies para asociar tu visita con un
-          anuncio, y le avisamos cuando pedís una demo, con el formulario o
-          desde el WhatsApp de esa página, o empezás a crear tu cuenta. Si no
-          aceptás, no guarda cookies publicitarias ni le avisamos de esos pasos,
-          aunque Google puede recibir tus visitas sin cookies. En los dos casos recibe la dirección de la página,
+          También usamos la etiqueta de Google, que se carga en todas las
+          páginas e incluye Google Analytics y Google Ads. Google Analytics
+          cuenta tus visitas y algunas acciones, como desplazarte por la página,
+          empezar un formulario o abrir un enlace a otro sitio, y guarda sus
+          propias cookies de medición aunque no aceptes las cookies
+          publicitarias. Si las aceptás, Google Ads puede guardar cookies para
+          asociar tu visita con un anuncio, y les avisamos a Google Ads y a
+          Google Analytics cuando pedís una demo, con el formulario o desde el
+          WhatsApp de esa página, o empezás a crear tu cuenta. Si no las
+          aceptás, Google Ads no guarda cookies publicitarias ni le avisamos a
+          Google de esos pasos, aunque puede recibir tus visitas sin esas
+          cookies. En todos los casos Google recibe la dirección de la página,
           información del navegador y tu dirección IP. No le enviamos lo que
           escribís en los formularios.
         </p>

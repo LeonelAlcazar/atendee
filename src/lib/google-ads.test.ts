@@ -8,6 +8,7 @@ import {
   isGoogleAdsLead,
   maxLeadWait,
   sendGoogleAdsLead,
+  sendGoogleAnalyticsLead,
   updateGoogleConsent,
 } from './google-ads';
 
@@ -114,6 +115,43 @@ describe('Google consent', () => {
       ['consent', 'update', googleConsent(false)],
     ]);
     expect(() => updateGoogleConsent(true, {})).not.toThrow();
+  });
+});
+
+describe('sendGoogleAnalyticsLead', () => {
+  it('sends every lead to Google Analytics as generate_lead, by source', () => {
+    const gtag = vi.fn();
+    sendGoogleAnalyticsLead({ event: 'atende_demo_prepared', page: '/demo' }, { gtag });
+    sendGoogleAnalyticsLead(
+      { event: 'atende_signup_start', page: '/', destination: 'app' },
+      { gtag },
+    );
+    sendGoogleAnalyticsLead(
+      {
+        event: 'atende_cta_click',
+        page: '/demo',
+        destination: 'whatsapp',
+        placement: 'demo-direct-whatsapp',
+      },
+      { gtag },
+    );
+    expect(gtag.mock.calls).toEqual([
+      ['event', 'generate_lead', { send_to: 'G-6WRH41HYEP', lead_source: 'demo_form' }],
+      ['event', 'generate_lead', { send_to: 'G-6WRH41HYEP', lead_source: 'signup_start' }],
+      ['event', 'generate_lead', { send_to: 'G-6WRH41HYEP', lead_source: 'demo_whatsapp' }],
+    ]);
+  });
+
+  it('never throws, so the Google Ads conversion still goes out', () => {
+    const lead = { event: 'atende_demo_prepared', page: '/demo' } as const;
+    expect(() => sendGoogleAnalyticsLead(lead, {})).not.toThrow();
+    expect(() =>
+      sendGoogleAnalyticsLead(lead, {
+        gtag: () => {
+          throw new Error('broken');
+        },
+      }),
+    ).not.toThrow();
   });
 });
 

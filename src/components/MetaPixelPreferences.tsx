@@ -10,10 +10,12 @@ import {
   adsConsentKey as storageKey,
   isGoogleAdsLead,
   sendGoogleAdsLead,
+  sendGoogleAnalyticsLead,
   updateGoogleConsent,
 } from '@/lib/google-ads';
 
-// One card for advertising measurement: Meta's pixel and Google Ads.
+// One card for advertising measurement: Meta's pixel, Google Ads and the
+// leads Google Analytics receives.
 type Choice = 'granted' | 'denied';
 
 function readChoice(): Choice | null {
@@ -148,7 +150,10 @@ export function MetaPixelPreferences() {
         window.fbq?.('trackSingle', site.metaPixelId, 'Contact');
         window.fbq?.('trackSingle', site.metaPixelId, 'Lead');
       }
-      if (isGoogleAdsLead(detail)) sendGoogleAdsLead();
+      if (isGoogleAdsLead(detail)) {
+        sendGoogleAnalyticsLead(detail);
+        sendGoogleAdsLead();
+      }
     };
     window.addEventListener('atende:conversion', onConversion);
     return () => window.removeEventListener('atende:conversion', onConversion);

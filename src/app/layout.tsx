@@ -71,16 +71,13 @@ export default function RootLayout({
         <Script id="google-tag-init" strategy="beforeInteractive">
           {googleConsentDefaultScript}
         </Script>
-        {/* This container supplies Google Analytics and the Google Ads tag
-            (AW-18594488483). Its ad cookies wait for the cookie card. */}
+        {/* The site's only tag container. It supplies Google Analytics
+            (G-6WRH41HYEP) and the Google Ads tag (AW-18594488483); its ad
+            cookies wait for the cookie card. Meta's pixel loads from code
+            (MetaPixelPreferences), never from a container. */}
         <Script
           async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-TR42C4SG"
-          strategy="afterInteractive"
-        />
-        <Script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-M8GR9F2K"
           strategy="afterInteractive"
         />
         <JsonLd />
