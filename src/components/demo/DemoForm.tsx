@@ -308,12 +308,19 @@ export function DemoForm() {
             {message}
           </p>
           <div className="mt-5 flex flex-col gap-3">
+            {/* The draft holds what the visitor typed, so it stays out of
+                the href: Google Analytics records the address of links to
+                other sites. The click opens the drafted message instead. */}
             <Button
-              href={buildWaLink(message)}
+              href={buildWaLink()}
               data-cta="demo-whatsapp"
               target="_blank"
               rel="noopener noreferrer"
               className={draftButton}
+              onClick={(event) => {
+                event.preventDefault();
+                window.open(buildWaLink(message), '_blank', 'noopener,noreferrer');
+              }}
             >
               Volver a abrir WhatsApp
             </Button>
