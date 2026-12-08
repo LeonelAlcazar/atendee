@@ -3,7 +3,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import { Marked, Renderer } from 'marked';
 import sanitizeHtml from 'sanitize-html';
-import { decodeHTML } from 'entities';
+import { decodeHTML, escapeText } from 'entities';
 import { z } from 'zod';
 import { blogTopics } from '../content/blog-topics';
 import { rubros } from '../content/rubros';
@@ -32,6 +32,7 @@ const schema = z
     summary: z.string().min(80).max(600),
     publishedAt: date,
     updatedAt: date,
+    showPlanPrices: z.boolean().optional(),
     category: z.enum(blogTopics.map((topic) => topic.slug)),
     // The /casos-de-uso page this guide belongs to, when its topic's default
     // (rubroByTopic) is wrong or missing. Drives the rubro link and the demo CTAs.
@@ -86,6 +87,12 @@ export type BlogPost = z.infer<typeof schema> & {
   wordCount: number;
   readingMinutes: number;
 };
+
+export function blogBodyWithPlanPrices(html: string, prices: string | null) {
+  return prices
+    ? html.replace(/^<p>[\s\S]*?<\/p>/, (opening) => `${opening}\n<p>${escapeText(prices)}</p>`)
+    : html;
+}
 
 export function renderMarkdown(markdown: string) {
   const headings: Heading[] = [];
@@ -186,6 +193,8 @@ export function parsePost(raw: string, filename: string): BlogPost {
   const result = schema.safeParse(data);
   if (!result.success) throw new Error(`${filename}: ${result.error.message}`);
   const rendered = renderMarkdown(content);
+  if (result.data.showPlanPrices && !rendered.html.startsWith('<p>'))
+    throw new Error(`${filename}: plan prices require an opening paragraph`);
   if (
     rendered.headings.filter((heading) => heading.depth === 2).length < 3 ||
     rendered.wordCount < 300

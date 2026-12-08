@@ -267,7 +267,7 @@ export default async function PricingPage() {
             >
               Continuar en la app →
             </Button>
-            <p className="text-sm text-muted">En tu espacio ves los planes disponibles para contratar.</p>
+            <p className="text-sm text-muted">Podés consultar los precios sin crear una cuenta y contratar desde tu espacio.</p>
           </div>
           <p className="mt-10 flex max-w-3xl gap-4 leading-relaxed text-muted md:mt-12">
             <span

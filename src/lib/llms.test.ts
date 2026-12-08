@@ -52,8 +52,8 @@ describe('llms.txt', () => {
   it('publishes the full status table and the real limits', () => {
     for (const row of actionStatus)
       expect(text).toContain(`${row.action}: ${row.label}.`);
-    expect(text).toContain('conecta con la API oficial de Meta');
-    expect(text).not.toMatch(/\bQR\b/);
+    expect(text).toContain('con un QR o un código de vinculación');
+    expect(text).toContain('La API oficial de Meta está disponible para espacios habilitados.');
     expect(text).toContain('chat de prueba');
     expect(text).not.toMatch(/se ven en la app|créditos de bienvenida/);
     expect(text).toContain('la transcripción disponible');

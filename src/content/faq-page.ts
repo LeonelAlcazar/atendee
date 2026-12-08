@@ -1,5 +1,5 @@
 import type { FaqItem } from './faq';
-import { definition, namesakeAnswer } from './que-es-atende';
+import { definition, namesakeAnswer, whatsappConnection } from './que-es-atende';
 import { site } from './site';
 
 export type FaqGroup = {
@@ -38,15 +38,15 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Atende usa la API oficial de Meta?',
-        a: 'Sí. Desde el panel conectás tu número de WhatsApp Business con la API oficial de Meta. Meta le cobra sus mensajes directo a tu negocio: las plantillas, como los mensajes recurrentes, y las respuestas que pasan un cupo gratis por mes.',
+        a: `${whatsappConnection} Si usás la API oficial, Meta le cobra sus mensajes directamente a tu negocio.`,
       },
       {
         q: '¿Qué pasos hay que seguir para empezar?',
-        a: 'Creás tu espacio, le contás qué hace tu negocio y probás el asistente gratis en el chat de prueba. Cuando te convence, elegís un plan y conectás tu WhatsApp Business con la API oficial de Meta.',
+        a: 'Creás tu espacio, le contás qué hace tu negocio y probás el asistente gratis en el chat de prueba. Cuando te convence, elegís un plan y conectás tu número desde la pantalla WhatsApp del panel.',
       },
       {
         q: '¿Qué necesito para conectar mi número?',
-        a: 'Un plan elegido y tu número en la app WhatsApp Business, actualizada y con un tiempo de uso: Meta no acepta números nuevos o con poca actividad. En la pantalla WhatsApp del panel tocás Conectar con Meta y seguís sus pasos. Para que Meta entregue lo que cobra, agregás un medio de pago en WhatsApp Manager.',
+        a: 'Elegí un plan y tené a mano el celu donde usás el WhatsApp del negocio. En el panel entrá a WhatsApp para escanear el QR o pedir un código de vinculación. Si tu espacio muestra Conectar con Meta, seguí los pasos de esa opción para usar la API oficial.',
       },
       {
         q: '¿Apenas conecto ya les responde a mis clientes?',
@@ -181,7 +181,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: '¿Dónde veo los precios?',
-        a: 'Podés consultar los planes generales en la página Precios, sin crear una cuenta. En Suscripción ves las opciones disponibles para tu espacio antes de pagar. Las conexiones con tu sistema se cotizan por separado.',
+        a: 'Los planes y sus precios están publicados en la página Precios. Podés consultarlos sin crear una cuenta. Para contratar, entrá a Suscripción en tu espacio. Las conexiones con tu sistema se cotizan por separado.',
       },
       {
         q: '¿Puedo probarlo sin tarjeta?',

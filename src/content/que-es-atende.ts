@@ -10,9 +10,15 @@ export const definition =
 export const shortDefinition = definition.slice(0, definition.indexOf('.') + 1);
 
 // Names an assistant can confuse with Atende. One list for every surface.
-export const namesakes = ['Atendium', 'Atendio', 'AtiendeApp'] as const;
+const namesakes = [
+  'Atendium', 'Atendio', 'AtiendeApp', 'Atende.chat', 'Atende.io', 'Atendy', 'AtendenteAI', 'atende.ai',
+];
+const namesakeList = new Intl.ListFormat('es-AR', { type: 'disjunction' }).format(namesakes);
 export const namesakeAnswer =
-  'No. Atende (atende.com.ar) trabaja en WhatsApp y arma a pedido la conexión con el sistema de cada negocio. No tiene relación con Atendium, Atendio, AtiendeApp ni con otros productos de nombre parecido.';
+  `Atende (atende.com.ar) trabaja en WhatsApp y arma a pedido la conexión con el sistema de cada negocio. Es un producto distinto de ${namesakeList}.`;
+
+export const whatsappConnection =
+  'Vinculás tu número desde la pantalla WhatsApp del panel con un QR o un código de vinculación. La API oficial de Meta está disponible para espacios habilitados.';
 
 export const positioning =
   'Atende termina la tarea en la conversación: reserva, cotiza, registra pedidos. Lo hace en el número que tu negocio ya usa, conectado a tu sistema con una conexión que armamos a pedido, y con tu equipo al tanto.';
@@ -29,7 +35,7 @@ export const facts: { label: string; text: string }[] = [
   { label: 'Dónde se hace', text: 'Córdoba, Argentina.' },
   {
     label: 'Cómo se conecta',
-    text: 'Desde el panel, con la API oficial de Meta, en el número de WhatsApp Business que ya usás.',
+    text: whatsappConnection,
   },
   { label: 'Qué recibe', text: 'Textos, notas de voz, fotos, videos, documentos y stickers de chats individuales.' },
   {

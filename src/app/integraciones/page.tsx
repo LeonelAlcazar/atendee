@@ -122,8 +122,7 @@ export default function IntegracionesPage() {
             })}
           </div>
           <p className="mt-8 max-w-3xl leading-relaxed text-muted">
-            Conectar tu número desde el panel, con la API oficial de Meta,
-            habilita el canal de WhatsApp.
+            Conectar tu número desde el panel habilita el canal de WhatsApp.
             Para registrar un pedido también hace falta conectar tu sistema.{' '}
             <Link
               href="/que-es-atende#conexion"

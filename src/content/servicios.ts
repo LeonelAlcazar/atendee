@@ -497,7 +497,7 @@ export const servicios: Servicio[] = [
       },
       {
         title: 'Conectá el número',
-        text: 'Elegís un plan con IA y conectás tu número de WhatsApp Business con la API oficial de Meta. Invitás a tu equipo cuando quieras.',
+        text: 'Elegís un plan con IA y vinculás tu número desde la pantalla WhatsApp del panel. Invitás a tu equipo cuando quieras.',
       },
     ],
     human: {
@@ -511,7 +511,7 @@ export const servicios: Servicio[] = [
     },
     notes: [],
     requirements: [
-      'El número del negocio en la app WhatsApp Business, para conectarlo con la API oficial de Meta.',
+      'El celu donde usás el WhatsApp del negocio, para vincular el número desde el panel.',
       'Tus horarios, zonas, condiciones y preguntas frecuentes al día.',
       'Una persona que mire la bandeja y tome las conversaciones marcadas.',
       'Si querés que busque pedidos: qué sistema usás y qué dato puede leer.',

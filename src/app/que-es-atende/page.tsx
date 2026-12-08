@@ -10,10 +10,10 @@ import {
   inbox,
   included,
   namesakeAnswer,
-  namesakes,
   nextLinks,
   notDone,
   positioning,
+  whatsappConnection,
 } from '@/content/que-es-atende';
 import { createPageMetadata } from '@/lib/metadata';
 import { pageGraph } from '@/lib/structured-data';
@@ -205,13 +205,10 @@ export default function QueEsAtendePage() {
               negocio.
             </p>
             <p className="mt-4 max-w-xl leading-relaxed text-muted">
-              Se conecta con la API oficial de Meta. Tus clientes siguen
-              escribiendo al mismo número.
+              {whatsappConnection} Tus clientes siguen escribiendo al mismo número.
             </p>
             <p className="mt-3 max-w-xl leading-relaxed text-muted">
-              Meta le cobra sus mensajes directo a tu negocio: las plantillas,
-              como los mensajes recurrentes, y las respuestas que pasan un cupo
-              gratis por mes.
+              Si usás la API oficial, Meta le cobra sus mensajes directamente a tu negocio.
             </p>
           </div>
           <div className={sheet}>
@@ -222,7 +219,7 @@ export default function QueEsAtendePage() {
                 'Creás tu espacio y Atende arma tu asistente.',
                 'Lo probás gratis en el chat de prueba.',
                 'Elegís un plan.',
-                'Conectás tu número con la API oficial de Meta.',
+                'Vinculás tu número desde la pantalla WhatsApp.',
               ].map((step, index) => (
                 <li
                   key={step}
@@ -279,11 +276,9 @@ export default function QueEsAtendePage() {
             No conviene si necesitás campañas de difusión masivas, interpretar el contenido de
             imágenes o documentos sin intervención de tu equipo o varios canales además de WhatsApp.
           </p>
-          {/* One namesake list for every surface (src/content/que-es-atende.ts). */}
           <p className="mt-4 max-w-3xl rounded-2xl bg-surface/60 px-5 py-4 leading-relaxed ring-1 ring-inset ring-line">
             <strong className="font-semibold">
-              ¿Atende es lo mismo que {namesakes.slice(0, -1).join(', ')} o{' '}
-              {namesakes[namesakes.length - 1]}?
+              ¿Cuál es el Atende hecho en Córdoba?
             </strong>{' '}
             {namesakeAnswer}
           </p>

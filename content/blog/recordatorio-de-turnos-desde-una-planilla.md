@@ -7,7 +7,7 @@ salesIntro:
   - 'Atende avisa desde tu planilla.'
   - 'Vos elegís los turnos y la hora.'
 publishedAt: '2026-11-26'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-08'
 category: recordatorio-de-turnos
 tags: ['Google Sheets', 'recordatorio de turnos', 'WhatsApp', 'mensajes recurrentes']
 related:
@@ -66,7 +66,7 @@ En F2 escribí `=TEXTO(B2;"dddd dd/mm")&" a las "&TEXTO(G2;"HH:mm")` y copiá la
 3. Escribí el mensaje. Usá **Insertar dato de la planilla** para agregar «Horario». Con ese encabezado podés escribir «Hola, te escribimos del salón. Te esperamos el {{hoja_horario}}. Si necesitás cambiar el turno, respondé por acá».
 4. Revisá la vista previa antes de activar la regla. Probá con un turno de mañana, uno cancelado y otro de la semana que viene. Solo el primero debería aparecer si tiene permiso para recibir avisos.
 
-Tu número se conecta con la API oficial de Meta, así que esta regla sale como plantilla: Meta tiene que aprobarla antes del primer envío, porque la plataforma oficial la exige para escribir cuando pasaron más de 24 horas desde el último mensaje de la persona. Meta le cobra esos mensajes directo a tu negocio. [Política de mensajes de WhatsApp Business](https://whatsappbusiness.com/es-la/policy/).
+Si tu espacio usa la API oficial de Meta, esta regla sale como plantilla. Elegí una plantilla disponible o prepará una y esperá la revisión de Meta antes del primer envío. Meta le cobra esos mensajes directamente a tu negocio. [Política de mensajes de WhatsApp Business](https://whatsappbusiness.com/policy/).
 
 ## Cuando dos turnos comparten un teléfono
 
@@ -79,3 +79,5 @@ El filtro selecciona destinatarios. Si alguien pide mover su turno, el asistente
 **Ejemplo ilustrativo.** Con esa conexión, una clienta responde «¿Me pasás al sábado a las 11?». La agenda del salón tiene el lugar y acepta el cambio. Recién entonces Atende contesta «Listo, tu turno quedó para el sábado a las 11».
 
 Si usás un sistema que puede avisar a la hora que corresponde a cada cita, ese sistema también puede iniciar el envío puntual mediante una conexión a pedido. La diferencia importa cuando entran turnos nuevos después del envío diario. [Cómo funcionan los recordatorios desde una agenda](/blog/recordatorios-de-turnos-por-whatsapp).
+
+Si tu negocio lleva cuotas en Google Sheets, también podés preparar [un recordatorio de pago desde la planilla](/blog/recordatorios-de-pago-por-whatsapp-desde-google-sheets).

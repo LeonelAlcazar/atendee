@@ -4,7 +4,7 @@ seoTitle: 'Alternativas a Meta Business Agent para WhatsApp Business'
 description: 'Compará el agente de Meta, la atención manual, WhatsApp Flows y Atende con un mismo pedido. Qué puede resolver cada opción y qué conviene probar antes de elegir.'
 summary: 'Si tus clientes consultan un catálogo y vos cerrás la venta, probá primero el agente de Meta disponible en tu cuenta. Si siempre elegís entre opciones fijas, un formulario puede alcanzar. Para una venta con excepciones, suele convenir una persona. Cuando el pedido debe quedar registrado en tu sistema desde el chat, buscá una herramienta con esa conexión y pedí ver el registro que crea.'
 publishedAt: '2026-11-20'
-updatedAt: '2026-11-20'
+updatedAt: '2026-12-08'
 category: alternativas
 tags: [Meta Business Agent, alternativas, pedidos por WhatsApp, WhatsApp Flows]
 salesIntro:
@@ -39,6 +39,8 @@ sources:
 ## ¿Qué debería pasar cuando alguien escribe «me llevo tres»?
 
 En una pinturería, «me llevo tres» puede querer decir tres latas de cuatro litros del color que se habló al principio del chat. Si quien atiende todavía tiene que preguntar la presentación, revisar el depósito y anotar el retiro, esas son las tareas que conviene comparar. Esta guía la publica Atende.
+
+Si llevás los pedidos de la pinturería en Google Sheets, conectá la planilla a Atende y habilitá la escritura. Cuando el cliente confirma el color y el tamaño, el asistente registra las tres latas y le confirma qué anotó. Tu equipo puede revisar la fila y el chat. Consultá los [planes y precios de Atende](/precios).
 
 | Opción | Cuándo la elegiría | Qué comprobaría |
 | --- | --- | --- |

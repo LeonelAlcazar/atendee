@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, Plus } from 'lucide-react';
 import { getPost, getPosts } from '@/lib/blog';
-import { formatBlogDate, NO_RUBRO } from '@/lib/blog-content';
+import { blogBodyWithPlanPrices, formatBlogDate, NO_RUBRO } from '@/lib/blog-content';
 import { postBreadcrumbs, postGraph, postMetadata } from '@/lib/blog-seo';
 import { getBlogTopic, rubroByTopic } from '@/content/blog-topics';
 import { rubros } from '@/content/rubros';
@@ -16,6 +16,8 @@ import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { JsonLd } from '@/components/jsonld';
 import { Button } from '@/components/ui/Button';
 import { PostCard } from '@/components/blog/PostCard';
+import { getCatalog } from '@/lib/pricing-catalog';
+import { catalogSentence } from '@/lib/pricing-copy';
 
 export const revalidate = 3600;
 // A post scheduled after the build has no static param yet. It must render on
@@ -60,6 +62,8 @@ export async function generateMetadata({ params }: Props) {
 export default async function PostPage({ params }: Props) {
   const post = getPost((await params).slug);
   if (!post) notFound();
+  const catalog = post.showPlanPrices ? await getCatalog() : null;
+  const prices = catalog && catalogSentence(catalog.plans, catalog.checkedAt);
   const related = post.related.map(
     (slug) => getPosts().find((item) => item.slug === slug)!,
   );
@@ -271,7 +275,7 @@ export default async function PostPage({ params }: Props) {
           <div className="min-w-0 lg:col-start-1 lg:row-start-2">
             <div
               className="blog-prose"
-              dangerouslySetInnerHTML={{ __html: post.html }}
+              dangerouslySetInnerHTML={{ __html: blogBodyWithPlanPrices(post.html, prices) }}
             />
             {/* The only <details> on the page: the audit matches them to the
                 FAQ schema. */}

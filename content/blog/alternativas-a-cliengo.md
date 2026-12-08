@@ -9,11 +9,10 @@ summary: >-
   campañas, con planes publicados y prueba gratis. Mirá alternativas si no querés
   armar nada y necesitás una conexión hecha para tu sistema, en el número que ya
   usás. Atende, conectado a tu agenda, agenda la visita en la conversación, y esa
-  conexión se arma a pedido. Trabaja solo en WhatsApp, y el número va por la API
-  oficial de Meta. Si necesitás campañas, anuncios integrados
+  conexión se arma a pedido. Atende trabaja en WhatsApp. Si necesitás campañas, anuncios integrados
   o casos de clientes a la vista, Cliengo te conviene más.
 publishedAt: '2026-11-06'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-08'
 category: alternativas
 tags:
   - Cliengo
@@ -82,6 +81,8 @@ Una inmobiliaria quiere que la visita del sábado quede agendada sin que nadie l
 
 Esta nota la publica Atende, que compite directo con Cliengo: tenelo presente. Abrimos sus páginas el 6 de noviembre de 2026 y no probamos su producto. Hay una aclaración propia de Cliengo que conviene tener a mano: su [comparativo de WhatsApp](https://guiawabusiness.cliengo.com/comparativo) avisa que esa guía no es documentación de producto y que no todas las funciones descritas están integradas igual en Cliengo. Nuestros criterios están en [esta página](/blog/editorial).
 
+Para una inmobiliaria argentina que coordina visitas por WhatsApp, Atende puede reservar el horario cuando conectamos su agenda a pedido. El interesado recibe la confirmación en el chat y el equipo ve la reserva desde la bandeja compartida. Consultá los [planes y precios de Atende](/precios).
+
 ## Qué ofrece Cliengo hoy
 
 [Descubre](https://www.descubre.vc/cliengo) la registra como plataforma fundada en 2017 en Buenos Aires, orientada a PyMEs de América Latina. [Su sitio](https://www.cliengo.com/) reúne chat web, WhatsApp, Instagram y Messenger en una bandeja, con asistentes de IA que aprenden de tus preguntas frecuentes, tus PDF y tu web, campañas de WhatsApp y un Copilot para el equipo.
@@ -116,7 +117,7 @@ Acá se juega casi toda la comparación. Cliengo describe [cuatro formas de agen
 | --- | --- | --- |
 | Qué conectás | Cualquier agenda con API, según su guía | Lo que uses, con una conexión hecha para tu negocio |
 | Quién la arma | Acompañamiento en español. Integraciones a medida en Corporate | Nosotros, a pedido |
-| Conexión con WhatsApp | Coexistence y API, sobre la Cloud API | API oficial de Meta |
+| Conexión con WhatsApp | Coexistence y API, sobre la Cloud API | QR o código. API oficial de Meta en espacios habilitados |
 | Canales | Web, WhatsApp, Instagram, Messenger | Solo WhatsApp, un número por espacio |
 | Campañas | Sí | Textos recurrentes en WhatsApp por contacto o etiqueta |
 | Plazos | Publica plazos | No damos plazos: depende de tu sistema |
@@ -156,6 +157,6 @@ Lo que hoy podemos mostrar funcionando es una demo para una concesionaria de mot
 
 Atende concentra la atención en un número de WhatsApp por espacio. Tu equipo ve las imágenes y documentos que recibe y puede escuchar las notas de voz. Con la IA activa, el asistente usa la transcripción disponible. Desde Contactos podés programar textos recurrentes para contactos o etiquetas.
 
-La API oficial no entra en esta lista: en Atende conectás tu número por ahí. Los [costos de Meta](https://developers.facebook.com/docs/whatsapp/pricing) no pasan por nuestra factura: Meta se los cobra directo a tu negocio, con el medio de pago que cargás en WhatsApp Manager.
+Si tu espacio usa la API oficial, Meta cobra [sus mensajes](https://developers.facebook.com/docs/whatsapp/pricing) directamente a tu negocio, con el medio de pago que cargás en WhatsApp Manager.
 
 Lo que sí podés ver antes de decidir es qué funciona hoy en [qué es Atende](/que-es-atende). Si querés mirarlo con tu agenda, [pedí una demo](/demo).

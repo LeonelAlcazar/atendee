@@ -82,7 +82,10 @@ await once(catalog, 'listening');
 // page the build produced.
 const standaloneApp = new URL('.next/standalone/.next/server/app/', root);
 const fetchCache = new URL('.next/standalone/.next/cache/fetch-cache/', root);
-const pricingFiles = ['precios.html', 'precios.meta', 'precios.rsc'];
+const pricedPosts = loadPosts().filter((post) => post.showPlanPrices);
+const pricingFiles = ['precios', ...pricedPosts.map(({ slug }) => `blog/${slug}`)].flatMap(
+  (path) => ['html', 'meta', 'rsc'].map((extension) => `${path}.${extension}`),
+);
 const pricingSnapshot = await Promise.all(
   pricingFiles.map((file) => readFile(new URL(file, standaloneApp)).catch(() => null)),
 );
@@ -514,14 +517,14 @@ try {
     '/precios: plans or the calm fallback to the demo',
   );
   // An on-demand regeneration re-reads the fixture catalog right away.
-  const regeneratePricing = async () => {
-    const response = await fetch(base + '/precios', {
+  const regeneratePricing = async (path = '/precios') => {
+    const response = await fetch(base + path, {
       headers: { 'x-prerender-revalidate': prerender.preview.previewModeId },
     });
-    assert.equal(response.status, 200, '/precios: regeneration');
+    assert.equal(response.status, 200, `${path}: regeneration`);
     assert.equal(response.headers.get('x-nextjs-cache'), 'REVALIDATED');
     await response.arrayBuffer();
-    return load(await read('/precios'));
+    return load(await read(path));
   };
   const pricingText = (page) => normalize(page('main').text());
   const pricing = await regeneratePricing();
@@ -570,6 +573,14 @@ try {
     /Precios publicados al \d{1,2} de [a-z]+ de \d{4}\./,
     '/precios: catalog date',
   );
+  for (const post of pricedPosts) {
+    const path = `/blog/${post.slug}`;
+    const article = await regeneratePricing(path);
+    const paragraphs = article('.blog-prose > p');
+    assert.equal(normalize(paragraphs.eq(0).text()), normalize(load(post.html)('p').first().text()));
+    assert.ok(normalize(paragraphs.eq(1).text()).startsWith(opening), `${path}: live plans after the opening`);
+    assert.match(normalize(paragraphs.eq(1).text()), /Precios publicados al \d{1,2} de [a-z]+ de \d{4}\./);
+  }
   // The page's own copy (the FAQ answers live in src/content/pricing.ts).
   const pricingOwnCopy = pricing('main').clone();
   pricingOwnCopy.find('#faq, script').remove();
@@ -586,7 +597,7 @@ try {
     {
       ...catalogData[0],
       name: 'Plan actualizado de prueba',
-      priceLabel: 'Importe actualizado de prueba',
+      priceLabel: 'Importe actualizado de prueba <em> & $100',
       monthlyAgentResponseLimit: 567,
     },
   ];
@@ -605,6 +616,12 @@ try {
   assert.ok(
     !refreshedPricing('main').text().includes('Importe de prueba no numérico'),
   );
+  for (const post of pricedPosts) {
+    const article = await regeneratePricing(`/blog/${post.slug}`);
+    const priceParagraph = article('.blog-prose > p').eq(1);
+    assert.ok(priceParagraph.text().includes(catalogData[0].priceLabel));
+    assert.equal(priceParagraph.find('em').length, 0, `${post.slug}: render price labels as text`);
+  }
   // No plans published, catalog down, or an invalid catalog with no good
   // one before it (an on-demand regeneration skips the data cache): the
   // same calm fallback, with no upstream text.
@@ -642,6 +659,11 @@ try {
     for (const canary of ['CANARY', 'Importe actualizado de prueba'])
       assert.ok(!text.includes(canary), `/precios ${state.label}: leaked ${canary}`);
     assert.equal(pricingPlansHref(page), `${appOrigin}/planes`);
+    for (const post of pricedPosts) {
+      const path = `/blog/${post.slug}`;
+      const article = await regeneratePricing(path);
+      assert.equal(article('.blog-prose').html()?.trim(), load(post.html)('body').html()?.trim(), `${path} ${state.label}: retain only the article`);
+    }
   }
   catalogStatus = 200;
   assert.ok(
@@ -952,7 +974,8 @@ try {
     assert.ok(!llms.includes(path), `${path}: hidden post in llms.txt`);
   }
 
-  // ISR: prerendered at build, regenerated hourly so scheduled posts go live.
+  // ISR: priced articles refresh with the catalog. Other articles and listings
+  // regenerate hourly so scheduled posts go live.
   for (const path of [
     '/blog',
     '/sitemap.xml',
@@ -961,12 +984,18 @@ try {
     ...blogTopics
       .filter((topic) => posts.some((post) => post.category === topic.slug))
       .map((topic) => `/blog/tema/${topic.slug}`),
-    ...posts.map((post) => `/blog/${post.slug}`),
+    ...posts.filter((post) => !post.showPlanPrices).map((post) => `/blog/${post.slug}`),
   ])
     assert.equal(
       prerender.routes[path]?.initialRevalidateSeconds,
       3600,
       `${path}: must be static with hourly revalidation`,
+    );
+  for (const { slug } of pricedPosts)
+    assert.equal(
+      prerender.routes[`/blog/${slug}`]?.initialRevalidateSeconds,
+      600,
+      `/blog/${slug}: must refresh on the same schedule as pricing`,
     );
   for (const route of ['/blog/[slug]', '/blog/tema/[slug]'])
     assert.equal(

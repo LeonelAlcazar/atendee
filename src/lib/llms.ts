@@ -1,6 +1,6 @@
 import type { BlogPost } from './blog-content';
 import { blogTopics, editorialPage } from '../content/blog-topics';
-import { definition } from '../content/que-es-atende';
+import { definition, whatsappConnection } from '../content/que-es-atende';
 import { pages } from '../content/pages';
 import { rubros } from '../content/rubros';
 import { servicios } from '../content/servicios';
@@ -41,10 +41,10 @@ export function createLlmsTxt(posts: BlogPost[]) {
     `Estado de hoy:`,
     actionStatus.map((row) => `- ${row.action}: ${row.label}.`).join('\n'),
     `Demo real: para una concesionaria de motos consulta stock y precios, calcula financiación y registra al interesado en Google Sheets. Es una demo, no un cliente.`,
-    `Conexión: desde el panel, el negocio conecta con la API oficial de Meta el número de WhatsApp Business que ya usa. Meta le cobra sus mensajes directo al negocio: las plantillas y las respuestas que pasan un cupo gratis por mes.`,
+    `Conexión: ${whatsappConnection} Si usás la API oficial, Meta le cobra sus mensajes directamente a tu negocio.`,
     [
       `Límites:`,
-      `- Responde mensajes de texto, a cualquier hora, mientras el servicio y el WhatsApp del negocio estén conectados. La bandeja recibe fotos, videos, documentos, stickers y notas de voz de chats individuales. Con la IA activa, el asistente puede responder a partir de la transcripción disponible del audio. Para interpretar imágenes y documentos interviene el equipo.`,
+      `- Con la IA activa, el asistente responde las notas de voz a partir de la transcripción disponible. Responde audios y mensajes de texto a cualquier hora mientras el servicio y el WhatsApp del negocio estén conectados. La bandeja recibe fotos, videos, documentos y stickers de chats individuales. Para interpretar imágenes y documentos interviene el equipo.`,
       `- Cada espacio tiene un chat de prueba para probar el asistente gratis antes de elegir un plan, sin usar las respuestas del plan. Las herramientas conectadas pueden ejecutar acciones reales.`,
       `- Responder desde la bandeja no pausa al asistente. Lo pausa marcar la conversación como Necesita humano, mientras ese estado siga activo. También se puede apagar el asistente en todo el espacio.`,
       `- El equipo puede programar textos recurrentes desde Contactos. Un aviso por un evento, como un pedido listo, necesita que el sistema del negocio lo dispare con la integración habilitada. El asistente no decide iniciar seguimientos.`,

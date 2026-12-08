@@ -3,7 +3,7 @@ import type { FaqItem } from './faq';
 export const pricingFaq: FaqItem[] = [
   {
     q: '¿Cuánto cuesta un bot de WhatsApp con Atende?',
-    a: 'Depende del plan y de las conexiones que sumes. Cada plan con IA trae una cantidad de respuestas del asistente por mes, y las conexiones con tu sistema se cotizan para cada negocio. Los planes generales se muestran en esta página. En tu espacio ves los que tenés disponibles. Si necesitás la API oficial de Meta, consultá sus requisitos y tarifas en la demo.',
+    a: 'Los planes y sus precios están publicados en esta página. Cada plan con IA incluye respuestas del asistente por mes. Las conexiones con tu sistema se cotizan para cada negocio. Si necesitás la API oficial de Meta, consultá su disponibilidad y sus requisitos en la demo.',
   },
   {
     q: '¿Dónde veo el precio de los planes?',

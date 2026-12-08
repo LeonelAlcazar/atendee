@@ -79,7 +79,7 @@ Dos aclaraciones antes de seguir. Esto no le suma ninguna acción al asistente q
 | Mandar texto en un chat abierto | Sí, con tu permiso | Hasta 4.096 caracteres, 30 envíos por minuto |
 | Escribirle a alguien sin conversación | No | Solo conversaciones existentes |
 | Mandar en un chat Finalizado o Restringido | No | Los chats se cierran solos 12 horas después del último mensaje del contacto |
-| Adjuntar fotos, videos o archivos | No | Solo texto |
+| Adjuntar fotos, videos o archivos | No | El conector MCP envía mensajes de texto. |
 | Pausar el asistente o cambiar un estado | No | Eso se hace en la bandeja |
 
 Por las 12 horas, esto sirve para el día a día y no para retomar una consulta de la semana pasada.

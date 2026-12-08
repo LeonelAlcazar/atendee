@@ -10,10 +10,9 @@ summary: >-
   ser solo una bandeja: vende agentes Astra, con créditos que se gastan por
   respuesta y por acción. Mirá alternativas si no querés armar nada y necesitás que
   el lugar en la clase quede reservado en tu agenda. Atende hace eso conectado a tu
-  sistema, con la conexión armada a pedido, solo en WhatsApp. El número lo conectás
-  con la API oficial de Meta.
+  sistema, con la conexión armada a pedido, en WhatsApp.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-08'
 category: alternativas
 tags:
   - Wati
@@ -45,8 +44,8 @@ faq:
       la página de precios, sin crear una cuenta.
   - q: ¿Atende sirve si necesito la API oficial?
     a: >-
-      Sí. Conectás tu número con la API oficial de Meta. Lo que no vas a tener son
-      campañas: si tu operación vive de plantillas y difusiones, Wati encaja mejor.
+      La API oficial de Meta está disponible en espacios habilitados de Atende.
+      Si tu operación vive de campañas, plantillas y difusiones, Wati encaja mejor.
 sources:
   - title: 'Wati: inicio'
     url: 'https://www.wati.io/'
@@ -76,6 +75,8 @@ sources:
 Una socia del gimnasio escribe a las diez de la noche para anotarse en la clase de las 7. Si querés que eso termine con el lugar reservado, [Wati](https://www.wati.io/) y Atende te proponen caminos distintos. En Wati armás un agente sobre la API oficial y pagás créditos por lo que hace. En Atende te armamos la conexión con tu agenda y contás respuestas del asistente.
 
 Atende publica esta nota y le interesa que la elijas, así que chequeá los enlaces. Los datos de Wati salen de sus páginas al 6 de noviembre de 2026 y no probamos el producto. Cómo decidimos qué publicar está en los [criterios editoriales](/blog/editorial).
+
+Para un gimnasio que organiza sus clases por WhatsApp, Atende se conecta a pedido con la agenda del negocio. Si queda lugar, reserva la clase de las 7 y se lo confirma a la socia. El equipo supervisa la conversación desde la bandeja. Consultá los [planes y precios de Atende](/precios).
 
 ## Wati ya no es solo una bandeja con bots
 
@@ -131,7 +132,7 @@ Los planes vigentes están en la [página de precios](/precios), sin crear una c
 
 | Criterio | Wati | Atende |
 | --- | --- | --- |
-| Conexión con WhatsApp | API oficial, BSP | API oficial de Meta |
+| Conexión con WhatsApp | API oficial, BSP | QR o código. API oficial de Meta en espacios habilitados |
 | Quién arma el agente | Tu equipo, sin código | Vos cargás el contexto y nosotros armamos la conexión |
 | Unidad de cobro de la IA | Créditos por respuesta y acción | Respuestas del asistente |
 | Campañas con plantillas | Sí | No |
@@ -166,4 +167,4 @@ Conectado a tu agenda, Atende reserva el lugar. Esa conexión se arma a pedido p
 
 En Atende podés programar textos por contacto o etiqueta. Un aviso por un evento del negocio, como un pedido listo, necesita que tu sistema lo dispare mediante una integración a pedido. Los archivos entrantes se revisan en la bandeja. Si vas a escribir primero, considerá las [condiciones de WhatsApp](https://whatsappbusiness.com/es-la/policy/) y el permiso para ese aviso.
 
-Atende conecta tu número con la API oficial de Meta a partir de la app WhatsApp Business, y Meta no acepta números nuevos o con poca actividad. Si hoy está en la API de Wati, [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que no se puede usar en la app hasta darlo de baja de esa API. Preguntá primero cómo hacerlo; ese paso no lo probamos con cada proveedor, y cómo mudar el número lo vemos con vos en una [demo](/demo). Si querés comprobar la entrega por WhatsApp, probá desde otro número con el asistente activo y saldo de respuestas. Tu equipo puede continuar el chat en “Necesita humano”.
+Vinculás tu número de WhatsApp desde el panel de Atende con QR o código. Si necesitás la API oficial de Meta, consultá si está disponible para tu espacio y qué requisitos tiene tu número. Si hoy está en la API de Wati, [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que no se puede usar en la app hasta darlo de baja de esa API. Preguntá primero cómo hacerlo. Ese paso no lo probamos con cada proveedor y cómo mudar el número lo vemos con vos en una [demo](/demo). Si querés comprobar la entrega por WhatsApp, probá desde otro número con el asistente activo y saldo de respuestas. Tu equipo puede continuar el chat en “Necesita humano”.
