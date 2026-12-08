@@ -509,6 +509,21 @@ try {
     buildLeadMessage({ company: 'Negocio de prueba', task: demoTasks[0], source: quoteContext.source }),
     /^Referencia: atende\.com\.ar\/precios$/m,
   );
+  const demo = documents.get('/demo');
+  const demoHeroLinks = demo('main > section').first().find('a[href]');
+  const formLink = demoHeroLinks.eq(0).attr('href');
+  assert.equal(formLink, `#${demoFormId}`, '/demo: primary action opens the tailored demo form');
+  const adLanding = `${origin}/demo?rubro=comercios-y-distribuidoras&utm_source=google&utm_medium=cpc`;
+  assert.equal(linkMetric('demo', new URL(formLink, adLanding).href), null, '/demo: scroll is not a metric');
+  const assistantLink = demoHeroLinks.eq(1);
+  assert.equal(assistantLink.attr('data-cta'), 'demo-assistant-info', '/demo: assistant stays secondary');
+  assert.equal(new URL(assistantLink.attr('href')).pathname, `/${site.onboardingWhatsApp}`);
+  assert.equal(linkMetric('demo', assistantLink.attr('href'), 'demo-assistant-info'), 'direct_whatsapp');
+  assert.equal(
+    new URL(demo(`#${demoFormId} a[data-cta="demo-direct-whatsapp"]`).attr('href')).pathname,
+    `/${site.whatsapp.number}`,
+    '/demo: the direct team link is still in the form section',
+  );
 
   // /precios is ISR: regenerated every 10 minutes from the last good catalog
   // (unstable_cache keeps the stale entry when a refresh fails). It never

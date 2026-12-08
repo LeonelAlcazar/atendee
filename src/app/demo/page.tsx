@@ -58,22 +58,22 @@ export default function DemoPage() {
             </p>
             <div className="mt-6 flex flex-col items-start gap-1.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
               <Button
-                href={buildAssistantWaLink('Hola, quiero saber cómo funciona Atende para mi negocio.')}
+                href={`#${demoFormId}`}
                 size="lg"
+                className="max-sm:w-full"
+              >
+                Pedí una demo a medida
+                <ArrowDown size={17} aria-hidden="true" />
+              </Button>
+              <a
+                href={buildAssistantWaLink('Hola, quiero saber cómo funciona Atende para mi negocio.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta="demo-assistant-info"
-                className="max-sm:w-full"
-              >
-                <MessageCircle size={19} aria-hidden="true" />
-                Pedir info por WhatsApp
-              </Button>
-              <a
-                href={`#${demoFormId}`}
                 className="inline-flex min-h-11 items-center gap-1.5 font-semibold underline-offset-4 hover:underline"
               >
-                Pedir una demo a medida
-                <ArrowDown size={15} aria-hidden="true" />
+                <MessageCircle size={16} aria-hidden="true" className="shrink-0" />
+                Chateá con el asistente por WhatsApp
               </a>
             </div>
           </div>
