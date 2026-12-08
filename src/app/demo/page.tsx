@@ -9,6 +9,7 @@ import { pages } from '@/content/pages';
 import { site } from '@/content/site';
 import { buildAssistantWaLink, buildWaLink, waRef } from '@/lib/wa';
 import { createPageMetadata } from '@/lib/metadata';
+import { demoFormId } from '@/lib/leads';
 import { pageGraph } from '@/lib/structured-data';
 import { JsonLd } from '@/components/jsonld';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -68,7 +69,7 @@ export default function DemoPage() {
                 Pedir info por WhatsApp
               </Button>
               <a
-                href="#demo-a-medida"
+                href={`#${demoFormId}`}
                 className="inline-flex min-h-11 items-center gap-1.5 font-semibold underline-offset-4 hover:underline"
               >
                 Pedir una demo a medida
@@ -110,7 +111,7 @@ export default function DemoPage() {
         </div>
       </section>
 
-      <section id="demo-a-medida" className="scroll-mt-24 border-t border-line py-10 md:py-16">
+      <section id={demoFormId} className="scroll-mt-24 border-t border-line py-10 md:py-16">
         <div className="mx-auto grid max-w-7xl items-start gap-6 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
           <div>
             <h2 className="text-title">Una demo para tu negocio</h2>

@@ -1,3 +1,5 @@
+export const demoFormId = 'demo-a-medida';
+
 export const demoTasks = [
   'Reservar, reprogramar o cancelar turnos',
   'Tomar reservas',

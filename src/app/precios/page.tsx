@@ -10,7 +10,7 @@ import { pages } from '@/content/pages';
 import { pricingFaq } from '@/content/pricing';
 import { site } from '@/content/site';
 import { createPageMetadata } from '@/lib/metadata';
-import { buildDemoLink } from '@/lib/leads';
+import { buildDemoLink, demoFormId } from '@/lib/leads';
 import { getCatalog } from '@/lib/pricing-catalog';
 import { catalogSentence, responseLine } from '@/lib/pricing-copy';
 import { pageGraph } from '@/lib/structured-data';
@@ -167,7 +167,7 @@ export default async function PricingPage() {
                 Ver planes y precios
               </Button>
               <Button
-                href={buildDemoLink('precios')}
+                href={`${buildDemoLink('precios')}#${demoFormId}`}
                 data-cta="pricing-demo"
                 variant="outline"
                 size="lg"

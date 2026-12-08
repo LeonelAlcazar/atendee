@@ -17,7 +17,8 @@ import {
   rubroByTopic,
 } from '../src/content/blog-topics.ts';
 import { guideRedirects } from '../next.config.ts';
-import { buildDemoLink } from '../src/lib/leads.ts';
+import { buildDemoLink, buildLeadMessage, demoFormId, demoTasks, getDemoContext } from '../src/lib/leads.ts';
+import { linkMetric } from '../src/lib/metrics.ts';
 import { nextStepPath } from '../src/lib/blog-closing.ts';
 import { catalogSentence } from '../src/lib/pricing-copy.ts';
 import {
@@ -479,7 +480,7 @@ try {
     {
       path: '/precios',
       source: 'precios',
-      count: documents.get('/precios')('[data-plans-fallback]').length ? 3 : 2,
+      count: documents.get('/precios')('[data-plans-fallback]').length ? 2 : 1,
     },
   ]) {
     const $ = documents.get(path);
@@ -495,6 +496,18 @@ try {
     pricingPlansHref(documents.get('/precios')),
     `${appOrigin}/planes`,
     'Pricing must preserve the fixed app-owned plan entry without plan or return parameters',
+  );
+  const quoteLink = documents.get('/precios')('a[data-cta="pricing-demo"]').attr('href');
+  assert.equal(quoteLink, `/demo?desde=precios#${demoFormId}`, 'Connection quote opens the demo form');
+  const quoteUrl = new URL(quoteLink, origin);
+  assert.equal(linkMetric('pricing', quoteUrl.href, 'pricing-demo'), 'to_demo');
+  const quoteDemo = load(await read(`${quoteUrl.pathname}${quoteUrl.search}`));
+  assert.equal(quoteDemo(`${quoteUrl.hash} form input[name="company"]`).length, 1);
+  const quoteContext = getDemoContext(quoteUrl.searchParams);
+  assert.deepEqual(quoteContext, { source: 'precios', path: '/precios' });
+  assert.match(
+    buildLeadMessage({ company: 'Negocio de prueba', task: demoTasks[0], source: quoteContext.source }),
+    /^Referencia: atende\.com\.ar\/precios$/m,
   );
 
   // /precios is ISR: regenerated every 10 minutes from the last good catalog
