@@ -411,7 +411,7 @@ export const servicios: Servicio[] = [
   {
     id: 'atencion',
     slug: 'atencion-automatica-whatsapp',
-    updated: '2026-11-18',
+    updated: '2026-12-08',
     title: 'Atención al cliente por WhatsApp con IA',
     headline:
       'Conectado a tu sistema, Atende busca el pedido y le contesta a tu cliente.',

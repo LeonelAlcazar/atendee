@@ -5,14 +5,14 @@ export const pages = {
     title: 'Bot de WhatsApp para empresas en Argentina que reserva y toma pedidos',
     description:
       'Conectado a tu agenda o a tu sistema, Atende reserva turnos, registra pedidos y cotiza por WhatsApp. La conexión se arma a pedido y tu equipo supervisa.',
-    updated: '2026-11-23',
+    updated: '2026-12-08',
   },
   what: {
     path: '/que-es-atende',
     title: '¿Qué es Atende? El asistente de WhatsApp que termina la tarea',
     description:
       'Atende reserva turnos y registra pedidos por WhatsApp con una conexión a tu sistema. Conocé qué incluye el plan, cómo se vincula tu número y cómo interviene tu equipo.',
-    updated: '2026-11-18',
+    updated: '2026-12-08',
   },
   services: {
     path: '/servicios',
@@ -26,7 +26,7 @@ export const pages = {
     title: 'Integraciones de WhatsApp a pedido: agenda, stock y CRM',
     description:
       'Conectamos Atende con la agenda, el stock o el CRM de tu negocio, a pedido. Mirá qué viene incluido, qué se arma para vos y qué hace falta para empezar.',
-    updated: '2026-11-18',
+    updated: '2026-12-08',
   },
   cases: {
     path: '/casos-de-uso',
@@ -40,14 +40,14 @@ export const pages = {
     title: 'Precios y planes del bot de WhatsApp con IA',
     description:
       'Consultá los planes vigentes de Atende sin registrarte. Estimá cuántas respuestas de WhatsApp necesita tu equipo y qué conexiones se cotizan aparte.',
-    updated: '2026-11-18',
+    updated: '2026-12-08',
   },
   faq: {
     path: '/preguntas-frecuentes',
     title: 'Preguntas frecuentes de Atende: WhatsApp, Meta, planes y límites',
     description:
       'Cómo reservar con tu agenda, recibir pedidos por audio, programar mensajes y pasar un chat a una persona. Consultá los planes y las opciones para tu número.',
-    updated: '2026-11-18',
+    updated: '2026-12-08',
   },
   about: {
     path: '/nosotros',

@@ -13,7 +13,7 @@ summary: >-
   nombra a ChatGPT, Codex y Claude, pero la compatibilidad con cada uno no está
   confirmada, así que probala con el tuyo.
 publishedAt: '2026-11-06'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-08'
 category: guias
 tags:
   - MCP
