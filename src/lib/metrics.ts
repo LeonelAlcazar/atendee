@@ -1,4 +1,5 @@
 import { site } from '@/content/site';
+import { isPricingPlansLink } from './signup';
 
 const sourceOrigin = 'https://www.atende.com.ar';
 const endpoint = 'https://app.atende.com.ar/api/public/metrics';
@@ -131,12 +132,7 @@ export function linkMetric(
     if (url.pathname === '/precios') metric = 'to_pricing';
     if (url.pathname === '/demo') metric = 'to_demo';
   } else if (url.origin === site.appUrl && !url.hash) {
-    if (
-      !url.search &&
-      url.pathname === '/planes' &&
-      placement === 'pricing-plans'
-    )
-      metric = 'to_plans';
+    if (isPricingPlansLink(url, placement)) metric = 'to_plans';
     // The sign-up door carries its own ref and campaign query; only the
     // fixed placement is counted, never the query.
     if (

@@ -1,7 +1,7 @@
-import { cleanParam, isSignupHref, utmKeys, type Utm } from './signup';
+import { cleanParam, isPricingPlansLink, isSignupHref, utmKeys, type Utm } from './signup';
 
 // First-touch campaign parameters, kept for the visit in sessionStorage and
-// added to sign-up links, so the app can save where an espacio came from.
+// added to sign-up and pricing plan links, so the app can save where an espacio came from.
 // Only utm_* values: no identifiers, cookies or typed text.
 const storageKey = 'atende:first-touch';
 
@@ -54,10 +54,16 @@ export function rememberFirstTouch(search: string, storage?: Storage | null): Ut
   return current;
 }
 
-// Adds the stored UTMs to a sign-up link, without overwriting what is there.
-export function withFirstTouch(href: string, utm: Utm | null): string {
-  if (!utm || !isSignupHref(href)) return href;
-  const url = new URL(href);
+// Adds the stored UTMs to an app entry link without overwriting its parameters.
+export function withFirstTouch(href: string, utm: Utm | null, placement?: string): string {
+  if (!utm) return href;
+  let url: URL;
+  try {
+    url = new URL(href);
+  } catch {
+    return href;
+  }
+  if (!isSignupHref(href) && !isPricingPlansLink(url, placement)) return href;
   for (const key of utmKeys) {
     const value = utm[key];
     if (value && !url.searchParams.has(key)) url.searchParams.set(key, value);

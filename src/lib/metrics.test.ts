@@ -122,6 +122,10 @@ describe('known link intentions', () => {
       linkMetric('pricing', `${site.appUrl}/planes`, 'pricing-plans'),
     ).toBe('to_plans');
     expect(
+      linkMetric('pricing', `${site.appUrl}/planes?utm_source=google&utm_medium=cpc`, 'pricing-plans'),
+    ).toBe('to_plans');
+    expect(linkMetric('pricing', `${site.appUrl}/planes?next=/t/acme`, 'pricing-plans')).toBeNull();
+    expect(
       linkMetric('home', `${site.appUrl}/planes`, 'pricing-plans'),
     ).toBeNull();
     expect(

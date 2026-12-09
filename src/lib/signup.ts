@@ -103,3 +103,15 @@ export function isSignupHref(href: string): boolean {
     return false;
   }
 }
+
+export function isPricingPlansLink(url: URL, placement?: string): boolean {
+  return (
+    placement === 'pricing-plans' &&
+    url.origin === site.appUrl &&
+    url.pathname === '/planes' &&
+    !url.username &&
+    !url.password &&
+    !url.hash &&
+    [...url.searchParams.keys()].every((key) => utmKeys.some((utmKey) => utmKey === key))
+  );
+}

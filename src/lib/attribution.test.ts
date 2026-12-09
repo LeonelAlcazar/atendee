@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parseUtm, rememberFirstTouch, withFirstTouch } from './attribution';
+import { isSignupHref } from './signup';
 
 function memoryStorage(): Storage {
   const data = new Map<string, string>();
@@ -59,7 +60,7 @@ describe('rememberFirstTouch', () => {
 
 describe('withFirstTouch', () => {
   const utm = { utm_source: 'ig', utm_campaign: 'nov' };
-  it('adds missing utm parameters to sign-up links only', () => {
+  it('adds missing utm parameters to sign-up links', () => {
     expect(withFirstTouch('https://app.atende.com.ar/empezar?ref=home-footer', utm)).toBe(
       'https://app.atende.com.ar/empezar?ref=home-footer&utm_source=ig&utm_campaign=nov',
     );
@@ -71,5 +72,30 @@ describe('withFirstTouch', () => {
     expect(withFirstTouch('https://app.atende.com.ar/empezar', null)).toBe(
       'https://app.atende.com.ar/empezar',
     );
+  });
+
+  it('carries a paid demo landing through to the pricing plans link in the same visit', () => {
+    const storage = memoryStorage();
+    rememberFirstTouch(
+      '?utm_source=google&utm_medium=cpc&utm_campaign=pmax-123&utm_id=123&utm_source_platform=google_ads',
+      storage,
+    );
+    const plans = 'https://app.atende.com.ar/planes';
+    const firstTouch = rememberFirstTouch('', storage);
+    const href = withFirstTouch(plans, firstTouch, 'pricing-plans');
+    expect(href).toBe(`${plans}?utm_source=google&utm_medium=cpc&utm_campaign=pmax-123`);
+    expect(isSignupHref(href)).toBe(false);
+    expect(withFirstTouch(plans, firstTouch, 'other-link')).toBe(plans);
+    expect(withFirstTouch(`${plans}?utm_source=mail`, firstTouch, 'pricing-plans')).toBe(
+      `${plans}?utm_source=mail&utm_medium=cpc&utm_campaign=pmax-123`,
+    );
+    const untrusted = [
+      'https://example.com/planes',
+      `${plans}?next=/private`,
+      `${plans}#plans`,
+    ];
+    for (const href of untrusted) {
+      expect(withFirstTouch(href, firstTouch, 'pricing-plans')).toBe(href);
+    }
   });
 });

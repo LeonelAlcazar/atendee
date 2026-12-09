@@ -4,7 +4,7 @@ import { useEffect } from 'react';
 import { browserFirstTouch, withFirstTouch } from '@/lib/attribution';
 import { isSignupHref } from '@/lib/signup';
 
-// Keeps the landing page's utm_* for the visit and adds them to sign-up links
+// Keeps the landing page's utm_* for the visit and adds them to app entry links
 // right before they are used (click, middle click, long press, keyboard).
 export function SignupAttribution() {
   useEffect(() => {
@@ -12,8 +12,10 @@ export function SignupAttribution() {
     const decorate = (event: Event) => {
       const anchor =
         event.target instanceof Element ? event.target.closest('a[href]') : null;
-      if (!(anchor instanceof HTMLAnchorElement) || !isSignupHref(anchor.href)) return;
-      const href = withFirstTouch(anchor.href, browserFirstTouch());
+      if (!(anchor instanceof HTMLAnchorElement)) return;
+      const { cta } = anchor.dataset;
+      if (cta !== 'pricing-plans' && !isSignupHref(anchor.href)) return;
+      const href = withFirstTouch(anchor.href, browserFirstTouch(), cta);
       if (href !== anchor.href) anchor.href = href;
     };
     const events = ['pointerdown', 'focusin', 'click', 'auxclick'] as const;
