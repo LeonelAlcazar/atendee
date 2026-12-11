@@ -1,0 +1,32 @@
+# Registro y demo en GA4
+
+Los eventos llegan a `G-6WRH41HYEP` mediante la etiqueta de Google del sitio. No hace falta crear disparadores en GTM para estos eventos. Los pasos detallados se envían cuando la persona acepta las cookies publicitarias. Los conteos agregados de `/admin/metrics` conservan su alcance y sirven para comparar la tendencia general.
+
+| Evento | Qué mide | Parámetros para desglosar |
+| --- | --- | --- |
+| `atende_cta_click` | Clic para ir a Demo, al formulario, a Precios, a la app, a planes, a WhatsApp o a email | `destination`, `placement` |
+| `atende_funnel_view` | Visita visible a Demo o al menos el 20 % del elemento medido en pantalla | `funnel_step` con `signup_hero`, `demo_page`, `demo_form`, `pricing_plans` o `pricing_calculator`. En el formulario de demo incluye `task_prefilled` |
+| `atende_signup_form_start` | Primera edición del campo del inicio | |
+| `atende_signup_start` | Salida hacia `/empezar` desde el formulario o un enlace | `placement` y, para el formulario, `description` con `filled` o `empty` |
+| `atende_signup_return` | WorkOS confirmó una cuenta nueva o el registro siguió con una cuenta que ya existía | `signup_outcome` con `created` o `returning`. La app informa el segundo caso desde `/empezar` |
+| `sign_up` | WorkOS confirmó que la cuenta se creó durante ese registro | `method` con `workos` |
+| `atende_demo_form_start` | Primera edición, intento de envío o apertura del contexto opcional | |
+| `atende_demo_field` | Primera edición de cada campo | `field_name` |
+| `atende_demo_context_open` | La persona abrió el contexto opcional | |
+| `atende_demo_attempt` | Intento de preparar el borrador, incluso si falla la validación | `channel` |
+| `atende_demo_validation` | El navegador marcó un campo al validar | `field_name`, `validation_reason` |
+| `atende_demo_prepared` | Los campos requeridos pasaron la validación y el borrador quedó listo | `channel` |
+| `atende_demo_channel` | La web intentó abrir un canal de contacto | `channel`, `contact_method` con `draft`, `reopen`, `direct` o `assistant`, y `placement` para enlaces |
+| `atende_pricing_estimate` | La calculadora produjo su primera estimación válida | |
+
+Los eventos en Demo también tienen `demo_source` cuando llegaron con un rubro o procedencia reconocida por la web. Los eventos personalizados usan la ruta canónica y parámetros acotados. Los textos de los borradores y del registro quedan fuera de esos eventos.
+
+## Exploraciones
+
+- **Registro general.** `atende_signup_start` → `sign_up`. Agregá un segmento con `atende_signup_return` y `signup_outcome = returning` para identificar a quienes siguieron con una cuenta existente. Para analizar el formulario del inicio, mirá `atende_funnel_view` con `funnel_step = signup_hero` → `atende_signup_form_start` → `atende_signup_start` con `placement = home-hero` → `sign_up`. El formulario permite continuar vacío, por lo que el primer paso puede ir directo a `atende_signup_start`.
+- **Demo a medida.** `atende_funnel_view` con `funnel_step = demo_page` → `atende_funnel_view` con `funnel_step = demo_form` → `atende_demo_form_start` → `atende_demo_attempt` → `atende_demo_prepared` → `atende_demo_channel` con `contact_method = draft`. Contá los accesos directos y las reaperturas por separado. Para encontrar campos problemáticos, cruzá `atende_demo_validation` por `field_name`, `validation_reason` y dispositivo.
+- Usá pasos seguidos indirectamente y compará dispositivo, página de destino y campaña de la sesión. Una caída señala dónde se interrumpió el recorrido observado. Los pasos del formulario de WorkOS y el envío final desde WhatsApp o email quedan fuera del sitio.
+
+En GA4, registrá las dimensiones personalizadas de alcance Evento que vayas a usar, por ejemplo `funnel_step`, `placement`, `destination`, `field_name`, `validation_reason`, `channel`, `contact_method` y `signup_outcome`. Marcá `sign_up` como evento clave para informar altas. La acción de conversión que ya usa Google Ads conserva su señal de intención. El evento anterior de GA4 `generate_lead` deja de emitirse desde estos recorridos.
+
+[Exploración de embudos](https://support.google.com/analytics/answer/9327974) · [Dimensiones personalizadas](https://support.google.com/analytics/answer/14240153) · [Eventos recomendados](https://developers.google.com/analytics/devguides/collection/ga4/reference/events)

@@ -1,4 +1,4 @@
-export type ConversionDestination = 'demo' | 'pricing' | 'app' | 'whatsapp' | 'email';
+export type ConversionDestination = 'demo' | 'pricing' | 'app' | 'whatsapp' | 'email' | 'demo_form' | 'plans';
 
 export type Conversion = {
   // atende_signup_start: a visitor heads to the app's sign-up door, from the
@@ -7,6 +7,8 @@ export type Conversion = {
   page: string;
   destination?: ConversionDestination;
   placement?: string;
+  description?: 'filled' | 'empty';
+  opensDraft?: boolean;
 };
 
 // Integration hook only: no cookies, storage, network requests or form values.

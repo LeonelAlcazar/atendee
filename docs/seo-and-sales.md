@@ -193,7 +193,7 @@ The existing `atende:conversion` browser hooks remain independent and forward to
 | `atende_cta_click` | Visitor chooses a demo, app, WhatsApp or email action | `page`, `destination`, `placement` |
 | `atende_demo_prepared` | Valid form details produce a draft for review in WhatsApp or email | `page`, `placement` |
 
-These legacy hooks make no network requests and set no cookies or browser storage. The aggregate client consumes neither those events nor `dataLayer`, so the two legacy hooks emitted by a valid submit do not produce a second durable draft count. Do not connect both paths to the same counters.
+These legacy hooks make no network requests and set no cookies or browser storage. See [the GA4 funnel guide](funnel.md) for the separate, consent-based event stream. The aggregate client consumes neither those events nor `dataLayer`, so the two legacy hooks emitted by a valid submit do not produce a second durable draft count. Do not connect both paths to the same counters.
 
 ## Verification and ongoing operation
 

@@ -7,6 +7,7 @@ import { ArrowRight } from 'lucide-react';
 import { landing } from '@/content/landing';
 import { browserFirstTouch } from '@/lib/attribution';
 import { trackConversion } from '@/lib/conversions';
+import { trackFunnel } from '@/lib/funnel';
 import { afterGoogleAds } from '@/lib/google-ads';
 import { recordSignupStart } from '@/lib/metrics';
 import {
@@ -28,6 +29,7 @@ export function HeroStart() {
   const copy = landing.hero.start;
   const pathname = usePathname();
   const field = useRef<HTMLTextAreaElement>(null);
+  const started = useRef(false);
   const [utm, setUtm] = useState<Utm | null>(null);
   const [sending, setSending] = useState(false);
 
@@ -67,8 +69,9 @@ export function HeroStart() {
     event.preventDefault();
     if (sending) return;
     const data = new FormData(event.currentTarget);
+    const negocio = String(data.get('negocio') ?? '').trim();
     const href = buildSignupStartUrl({
-      negocio: String(data.get('negocio') ?? ''),
+      negocio,
       ref,
       utm: browserFirstTouch(),
     });
@@ -78,6 +81,7 @@ export function HeroStart() {
       page: pathname ?? '/',
       destination: 'app',
       placement: ref,
+      description: negocio ? 'filled' : 'empty',
     });
     recordSignupStart(pathname);
     setSending(true);
@@ -90,6 +94,7 @@ export function HeroStart() {
       method="get"
       onSubmit={onSubmit}
       data-consent-avoid
+      data-funnel-view="signup_hero"
       className="mx-auto mt-8 w-full max-w-xl md:mt-10"
     >
       <input type="hidden" name="ref" value={ref} />
@@ -111,7 +116,10 @@ export function HeroStart() {
             placeholder={copy.placeholder}
             autoComplete="off"
             enterKeyHint="go"
-            onInput={resize}
+            onInput={() => {
+              resize();
+              if (!started.current) started.current = trackFunnel('atende_signup_form_start', {});
+            }}
             onKeyDown={onKeyDown}
             className="block max-h-48 w-full resize-none overflow-y-auto bg-transparent text-[1.0625rem] leading-6 text-ink placeholder:text-muted focus:outline-none focus-visible:shadow-none! focus-visible:outline-none!"
           />

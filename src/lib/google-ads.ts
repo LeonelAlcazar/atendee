@@ -2,7 +2,7 @@ import type { Conversion } from './conversions';
 
 // Google Ads and Google Analytics. The Google tag that carries AW-18594488483
 // and G-6WRH41HYEP loads with the GTM-TR42C4SG container (src/app/layout.tsx),
-// so this module only decides what counts as a lead and sends it, and only
+// so this module decides what counts as an Ads lead and sends it, and only
 // after the visitor accepts advertising cookies. Consent mode keeps Google's ad
 // cookies off until then.
 
@@ -73,29 +73,7 @@ export function updateGoogleConsent(granted: boolean, win: GoogleWindow = window
   }
 }
 
-// The same leads reach Google Analytics as its recommended generate_lead
-// event, so the property can mark it as a key event. Google Ads keeps its own
-// conversion above: importing this event into Ads as well would count each
-// lead twice.
 export const googleAnalyticsId = 'G-6WRH41HYEP';
-
-export function googleAnalyticsLead(detail: Conversion) {
-  const lead_source =
-    detail.event === 'atende_signup_start'
-      ? 'signup_start'
-      : detail.event === 'atende_demo_prepared'
-        ? 'demo_form'
-        : 'demo_whatsapp';
-  return { send_to: googleAnalyticsId, lead_source };
-}
-
-export function sendGoogleAnalyticsLead(detail: Conversion, win: GoogleWindow = window) {
-  try {
-    win.gtag?.('event', 'generate_lead', googleAnalyticsLead(detail));
-  } catch {
-    // An optional analytics consumer must never interrupt the contact flow.
-  }
-}
 
 // The home and demo forms leave the page right after a lead. They wait for
 // Google's confirmation, at most this long, before navigating.

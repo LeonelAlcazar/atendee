@@ -1,0 +1,50 @@
+import { afterEach, expect, it, vi } from 'vitest';
+import { setFunnelConsent, trackFunnel, trackFunnelConversion } from './funnel';
+
+function browser(pathname = '/demo', search = '') {
+  const gtag = vi.fn();
+  const origin = 'https://www.atende.com.ar';
+  vi.stubGlobal('window', { gtag, location: { origin, pathname, search } });
+  vi.stubGlobal('document', {
+    querySelector: () => ({ href: origin + pathname }),
+  });
+  return gtag;
+}
+
+afterEach(() => {
+  setFunnelConsent(false);
+  vi.unstubAllGlobals();
+});
+
+it('sends detailed events only with consent and omits unrecognized query values', () => {
+  const gtag = browser('/demo', '?desde=unrecognized&negocio=private');
+  const params = { field_name: 'company', validation_reason: 'blank' } as const;
+  expect(trackFunnel('atende_demo_validation', params)).toBe(false);
+  setFunnelConsent(true);
+  expect(trackFunnel('atende_demo_validation', params)).toBe(true);
+  setFunnelConsent(false);
+  trackFunnel('atende_demo_validation', params);
+  expect(gtag.mock.calls).toEqual([
+    ['event', 'atende_demo_validation', {
+      send_to: 'G-6WRH41HYEP',
+      page_location: 'https://www.atende.com.ar/demo',
+      ...params,
+    }],
+  ]);
+});
+
+it('distinguishes a channel reopen from the form’s compatibility CTA event', () => {
+  const gtag = browser('/demo', '?desde=precios');
+  setFunnelConsent(true);
+  const cta = {
+    event: 'atende_cta_click', page: '/demo', destination: 'whatsapp', placement: 'demo-whatsapp',
+  } as const;
+  trackFunnelConversion({ ...cta, opensDraft: true });
+  trackFunnelConversion(cta);
+  expect(gtag.mock.calls.map((call) => call[1])).toEqual([
+    'atende_cta_click', 'atende_cta_click', 'atende_demo_channel',
+  ]);
+  expect(gtag.mock.calls[2][2]).toMatchObject({
+    contact_method: 'reopen', channel: 'whatsapp', demo_source: 'precios',
+  });
+});

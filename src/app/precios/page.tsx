@@ -205,7 +205,9 @@ export default async function PricingPage() {
 
       <section id="planes" className="scroll-mt-20 pb-16 md:pb-24">
         <div className={container}>
-          <SectionHeader title="Planes generales" />
+          <div data-funnel-view="pricing_plans">
+            <SectionHeader title="Planes generales" />
+          </div>
           {plans === null ? (
             // No catalog yet (or none published): a calm next step, never an error.
             <div

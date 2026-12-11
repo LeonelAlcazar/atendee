@@ -10,12 +10,12 @@ import {
   adsConsentKey as storageKey,
   isGoogleAdsLead,
   sendGoogleAdsLead,
-  sendGoogleAnalyticsLead,
   updateGoogleConsent,
 } from '@/lib/google-ads';
+import { setFunnelConsent, trackFunnelConversion } from '@/lib/funnel';
+import { FunnelViews } from './FunnelViews';
 
-// One card for advertising measurement: Meta's pixel, Google Ads and the
-// leads Google Analytics receives.
+// One card for Meta, Google Ads and detailed funnel measurement in GA4.
 type Choice = 'granted' | 'denied';
 
 function readChoice(): Choice | null {
@@ -138,6 +138,11 @@ export function MetaPixelPreferences() {
     lastPage.current = pathname;
   }, [choice, pathname]);
 
+  useLayoutEffect(() => {
+    setFunnelConsent(choice === 'granted');
+    return () => setFunnelConsent(false);
+  }, [choice]);
+
   useEffect(() => {
     if (choice !== undefined) {
       shareRegistrationChoice(choice);
@@ -150,16 +155,15 @@ export function MetaPixelPreferences() {
         window.fbq?.('trackSingle', site.metaPixelId, 'Contact');
         window.fbq?.('trackSingle', site.metaPixelId, 'Lead');
       }
-      if (isGoogleAdsLead(detail)) {
-        sendGoogleAnalyticsLead(detail);
-        sendGoogleAdsLead();
-      }
+      if (detail) trackFunnelConversion(detail);
+      if (isGoogleAdsLead(detail)) sendGoogleAdsLead();
     };
     window.addEventListener('atende:conversion', onConversion);
     return () => window.removeEventListener('atende:conversion', onConversion);
   }, [choice]);
 
   function choose(value: Choice) {
+    if (value === 'denied') setFunnelConsent(false);
     try {
       localStorage.setItem(storageKey, value);
     } catch {
@@ -172,6 +176,7 @@ export function MetaPixelPreferences() {
   if (choice === undefined) return null;
   return (
     <>
+      {choice === 'granted' && pathname && <FunnelViews pathname={pathname} />}
       <button
         type="button"
         className="inline-flex min-h-11 items-center hover:text-ink"

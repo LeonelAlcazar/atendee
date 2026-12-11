@@ -59,6 +59,7 @@ export default function DemoPage() {
             <div className="mt-6 flex flex-col items-start gap-1.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
               <Button
                 href={`#${demoFormId}`}
+                data-cta="demo-form-link"
                 size="lg"
                 className="max-sm:w-full"
               >

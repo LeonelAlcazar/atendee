@@ -1,9 +1,10 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { estimateResponses, type EstimatePlan } from '@/lib/response-estimate';
 import { buildWaLink, waRef } from '@/lib/wa';
+import { trackFunnel } from '@/lib/funnel';
 
 const number = new Intl.NumberFormat('es-AR');
 // Large, calm number fields without spinners. The label wraps the field, so the
@@ -15,9 +16,16 @@ export function ResponseEstimator({ plans }: { plans: EstimatePlan[] }) {
   const [ready, setReady] = useState(false);
   const [chats, setChats] = useState('');
   const [replies, setReplies] = useState('');
+  const estimated = useRef(false);
   useEffect(() => setReady(true), []);
 
   const estimate = estimateResponses(Number(chats), Number(replies), plans);
+  const hasEstimate = estimate !== null;
+  useEffect(() => {
+    if (hasEstimate && !estimated.current) {
+      estimated.current = trackFunnel('atende_pricing_estimate', {});
+    }
+  }, [hasEstimate, chats, replies]);
   const message = estimate
     ? `Hola, quiero cotizar Atende. Estimo ${number.format(estimate.total)} respuestas del asistente al mes para ${number.format(Number(chats))} conversaciones.${estimate.match ? ` Vi el plan ${estimate.match.name}.` : ''} ¿Qué plan y conexión necesita mi negocio?`
     : 'Hola, quiero saber qué plan y qué conexión necesita mi negocio para atender por WhatsApp.';
@@ -35,7 +43,7 @@ export function ResponseEstimator({ plans }: { plans: EstimatePlan[] }) {
         />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
           <div>
-            <h2 id="titulo-calculadora" className="max-w-xl text-balance text-headline">
+            <h2 id="titulo-calculadora" data-funnel-view="pricing_calculator" className="max-w-xl text-balance text-headline">
               <span className="block">¿Cuántas respuestas necesita</span>{' '}
               <span className="block text-white/60">tu negocio al mes?</span>
             </h2>
@@ -100,7 +108,11 @@ export function ResponseEstimator({ plans }: { plans: EstimatePlan[] }) {
               )}
             </div>
             <Button
-              href={buildWaLink(message, waRef('/precios', 'calculadora'))}
+              href={buildWaLink('Hola, quiero consultar qué plan necesita mi negocio.', waRef('/precios', 'calculadora'))}
+              onClick={(event) => {
+                event.preventDefault();
+                window.open(buildWaLink(message, waRef('/precios', 'calculadora')), '_blank', 'noopener,noreferrer');
+              }}
               data-cta="pricing-estimate-whatsapp"
               target="_blank"
               rel="noopener noreferrer"

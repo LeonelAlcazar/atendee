@@ -6,6 +6,7 @@ import { site } from '@/content/site';
 import { trackConversion, type ConversionDestination } from '@/lib/conversions';
 import { observeMetricsPage, recordMetricLink } from '@/lib/metrics';
 import { isSignupHref } from '@/lib/signup';
+import { demoFormId } from '@/lib/leads';
 
 export function ConversionEvents() {
   const pathname = usePathname();
@@ -14,6 +15,7 @@ export function ConversionEvents() {
   }, [pathname]);
   useEffect(() => {
     const onClick = (event: MouseEvent) => {
+      if (event.type === 'auxclick' && event.button !== 1) return;
       const anchor =
         event.target instanceof Element
           ? event.target.closest('a[href]')
@@ -23,11 +25,13 @@ export function ConversionEvents() {
       const url = new URL(anchor.href);
       let destination: ConversionDestination | undefined;
       if (url.origin === window.location.origin) {
-        if (url.pathname === '/demo' && !(pathname === '/demo' && url.hash))
-          destination = 'demo';
+        if (url.pathname === '/demo') {
+          if (pathname !== '/demo') destination = 'demo';
+          else if (url.hash === `#${demoFormId}`) destination = 'demo_form';
+        }
         if (url.pathname === '/precios' && pathname !== '/precios') destination = 'pricing';
       } else if (url.origin === site.appUrl) {
-        destination = 'app';
+        destination = url.pathname === '/planes' ? 'plans' : 'app';
       } else if (url.hostname === 'wa.me') {
         destination = 'whatsapp';
       } else if (url.protocol === 'mailto:') {
@@ -54,10 +58,12 @@ export function ConversionEvents() {
       if (event.persisted) observeMetricsPage(pathname, true);
     };
     document.addEventListener('click', onClick);
+    document.addEventListener('auxclick', onClick);
     document.addEventListener('visibilitychange', onVisibility);
     window.addEventListener('pageshow', onPageShow);
     return () => {
       document.removeEventListener('click', onClick);
+      document.removeEventListener('auxclick', onClick);
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('pageshow', onPageShow);
     };

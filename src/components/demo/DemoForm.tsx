@@ -13,6 +13,7 @@ import {
 } from '@/lib/leads';
 import { buildWaLink, waRef } from '@/lib/wa';
 import { trackConversion } from '@/lib/conversions';
+import { trackFunnel, type DemoChannel, type DemoField } from '@/lib/funnel';
 import { afterGoogleAds } from '@/lib/google-ads';
 import { recordDemoStarted, recordPreparedDemo } from '@/lib/metrics';
 import { Button } from '@/components/ui/Button';
@@ -35,6 +36,17 @@ const textLink =
   'inline-flex min-h-11 min-w-11 items-center gap-1.5 font-semibold text-coral-strong underline-offset-4 hover:underline';
 // The draft's links keep one line on phones and grow to the large size above.
 const draftButton = 'sm:min-h-13 sm:px-7 sm:text-[1.0625rem]';
+const demoFields: ReadonlySet<string> = new Set<DemoField>(['company', 'task', 'system', 'volume', 'notes']);
+
+function demoField(target: EventTarget): DemoField | undefined {
+  if (target instanceof HTMLInputElement || target instanceof HTMLSelectElement || target instanceof HTMLTextAreaElement) {
+    if (demoFields.has(target.name)) return target.name as DemoField;
+  }
+}
+
+function draftEmail(draft: string) {
+  return `mailto:${site.email}?subject=${encodeURIComponent('Demo de Atende para mi negocio')}&body=${encodeURIComponent(draft)}`;
+}
 
 export function DemoForm() {
   const [ready, setReady] = useState(false);
@@ -45,6 +57,8 @@ export function DemoForm() {
   const [moreOpen, setMoreOpen] = useState(false);
   const preview = useRef<HTMLDivElement>(null);
   const taskEdited = useRef(false);
+  const started = useRef(false);
+  const edited = useRef(new Set<DemoField>());
   const source = useRef<string | undefined>(undefined);
   useEffect(() => {
     const context = getDemoContext(new URLSearchParams(window.location.search));
@@ -57,6 +71,10 @@ export function DemoForm() {
   useEffect(() => {
     if (message) preview.current?.focus();
   }, [message]);
+
+  function startTracking() {
+    if (!started.current) started.current = trackFunnel('atende_demo_form_start', {});
+  }
 
   function openDraft(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -82,6 +100,8 @@ export function DemoForm() {
         ? 'email'
         : 'whatsapp';
     recordPreparedDemo(destination);
+    startTracking();
+    trackFunnel('atende_demo_prepared', { channel: destination });
     trackConversion({
       event: 'atende_demo_prepared',
       page: '/demo',
@@ -92,12 +112,21 @@ export function DemoForm() {
       page: '/demo',
       destination,
       placement: `demo-${destination}`,
+      opensDraft: true,
     });
     const href =
       destination === 'whatsapp'
         ? buildWaLink(draft)
-        : `mailto:${site.email}?subject=${encodeURIComponent('Demo de Atende para mi negocio')}&body=${encodeURIComponent(draft)}`;
-    afterGoogleAds(() => window.location.assign(href));
+        : draftEmail(draft);
+    afterGoogleAds(() => {
+      trackFunnel('atende_demo_channel', { channel: destination, contact_method: 'draft' });
+      window.location.assign(href);
+    });
+  }
+
+  function trackAttempt(channel: DemoChannel) {
+    startTracking();
+    trackFunnel('atende_demo_attempt', { channel });
   }
 
   return (
@@ -128,15 +157,25 @@ export function DemoForm() {
       </noscript>
       <form
         onSubmit={openDraft}
+        onInvalid={(event) => {
+          const input = event.target;
+          if (!(input instanceof HTMLInputElement || input instanceof HTMLSelectElement)) return;
+          const name = demoField(input);
+          if (!name) return;
+          trackFunnel('atende_demo_validation', {
+            field_name: name,
+            validation_reason: input.validity.valueMissing ? 'required' : input.validity.customError ? 'blank' : 'invalid',
+          });
+        }}
         onChange={(event) => {
           setMessage('');
-          const input = event.target;
-          if (
-            event.nativeEvent.isTrusted &&
-            ((input instanceof HTMLInputElement && input.name === 'company') ||
-              (input instanceof HTMLSelectElement && input.name === 'task'))
-          )
-            recordDemoStarted();
+          const name = demoField(event.target);
+          if (!name || !event.nativeEvent.isTrusted) return;
+          if (name === 'company' || name === 'task') recordDemoStarted();
+          startTracking();
+          if (!edited.current.has(name) && trackFunnel('atende_demo_field', { field_name: name })) {
+            edited.current.add(name);
+          }
         }}
       >
         <fieldset
@@ -144,7 +183,7 @@ export function DemoForm() {
           className="grid min-w-0 gap-5 disabled:opacity-60"
         >
           <legend className="sr-only">Datos para pedir una demo</legend>
-          <label className={label} htmlFor="company">
+          <label className={label} htmlFor="company" data-funnel-view="demo_form">
             Tu negocio *
             <input
               id="company"
@@ -185,7 +224,13 @@ export function DemoForm() {
               type="button"
               aria-expanded={moreOpen}
               aria-controls="demo-contexto"
-              onClick={() => setMoreOpen((open) => !open)}
+              onClick={() => {
+                if (!moreOpen) {
+                  startTracking();
+                  trackFunnel('atende_demo_context_open', {});
+                }
+                setMoreOpen(!moreOpen);
+              }}
               className="group flex min-h-14 w-full items-center justify-between gap-4 rounded-2xl px-4 text-left text-[0.9375rem] font-semibold"
             >
               Sumar contexto (opcional)
@@ -270,6 +315,7 @@ export function DemoForm() {
               type="submit"
               name="channel"
               value="whatsapp"
+              onClick={() => trackAttempt('whatsapp')}
               className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-coral-fill px-7 py-3 text-center text-[1.0625rem] font-semibold leading-tight tracking-[-0.01em] text-white shadow-cta transition-[transform,background-color,box-shadow] duration-200 ease-smooth hover:bg-coral-strong active:scale-[0.97]"
             >
               Revisar en WhatsApp
@@ -278,6 +324,7 @@ export function DemoForm() {
               type="submit"
               name="channel"
               value="email"
+              onClick={() => trackAttempt('email')}
               className="min-h-11 justify-self-center rounded-full px-4 text-[0.9375rem] font-semibold text-ink underline decoration-line-strong underline-offset-4 transition-colors duration-200 hover:decoration-ink"
             >
               Prefiero usar email
@@ -325,7 +372,11 @@ export function DemoForm() {
               Volver a abrir WhatsApp
             </Button>
             <Button
-              href={`mailto:${site.email}?subject=${encodeURIComponent('Demo de Atende para mi negocio')}&body=${encodeURIComponent(message)}`}
+              href={`mailto:${site.email}`}
+              onClick={(event) => {
+                event.preventDefault();
+                window.location.assign(draftEmail(message));
+              }}
               data-cta="demo-email"
               variant="outline"
               className={draftButton}
