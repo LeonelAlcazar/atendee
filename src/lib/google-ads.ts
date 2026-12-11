@@ -75,14 +75,23 @@ export function updateGoogleConsent(granted: boolean, win: GoogleWindow = window
 
 export const googleAnalyticsId = 'G-6WRH41HYEP';
 
-// The home and demo forms leave the page right after a lead. They wait for
-// Google's confirmation, at most this long, before navigating.
+// Signup and demo navigation can wait for Google to process the last event.
+// Keep the original one-second cap even when both tags run.
 export const maxLeadWait = 1000;
 let pending: Promise<void> | null = null;
 
 export function sendGoogleAdsLead(win: GoogleWindow = window) {
   const gtag = win.gtag;
   if (typeof gtag !== 'function') return;
+  sendGoogleEventBeforeNavigation((done) => {
+    gtag('event', 'conversion', { ...googleAdsLead, event_callback: done });
+  }, win);
+}
+
+export function sendGoogleEventBeforeNavigation(
+  send: (done: () => void) => void,
+  win: GoogleWindow = window,
+) {
   // The inline gtag stub exists even when a blocker stops Google's script, and
   // then nothing would ever confirm: only wait when the container loaded.
   const loaded = Boolean(win.google_tag_manager);
@@ -93,7 +102,7 @@ export function sendGoogleAdsLead(win: GoogleWindow = window) {
       resolve();
     };
     try {
-      gtag('event', 'conversion', { ...googleAdsLead, event_callback: done });
+      send(done);
     } catch {
       done();
     }
@@ -106,18 +115,13 @@ export function sendGoogleAdsLead(win: GoogleWindow = window) {
   });
 }
 
-// Navigates once the lead reached Google, or right away when none is pending.
-export function afterGoogleAds(navigate: () => void) {
-  const wait = pending;
-  if (!wait) {
-    navigate();
-    return;
-  }
-  let gone = false;
-  const go = () => {
-    if (gone) return;
-    gone = true;
-    navigate();
-  };
-  wait.then(go, go);
+// Let a normal link navigate immediately unless a tag is still processing.
+export function waitForGoogleEvents(navigate: () => void) {
+  if (!pending) return false;
+  void pending.then(navigate, navigate);
+  return true;
+}
+
+export function afterGoogleEvents(navigate: () => void) {
+  if (!waitForGoogleEvents(navigate)) navigate();
 }

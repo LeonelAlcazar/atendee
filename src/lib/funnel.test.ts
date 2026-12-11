@@ -1,5 +1,6 @@
 import { afterEach, expect, it, vi } from 'vitest';
 import { setFunnelConsent, trackFunnel, trackFunnelConversion } from './funnel';
+import { waitForGoogleEvents } from './google-ads';
 
 function browser(pathname = '/demo', search = '') {
   const gtag = vi.fn();
@@ -47,4 +48,18 @@ it('distinguishes a channel reopen from the form’s compatibility CTA event', (
   expect(gtag.mock.calls[2][2]).toMatchObject({
     contact_method: 'reopen', channel: 'whatsapp', demo_source: 'precios',
   });
+});
+
+it('lets signup navigation wait for GA4 to process its event', async () => {
+  const gtag = browser('/');
+  Object.assign(window, { google_tag_manager: {} });
+  setFunnelConsent(true);
+  trackFunnelConversion({ event: 'atende_signup_start', page: '/', placement: 'home-hero' });
+  const navigate = vi.fn();
+  expect(waitForGoogleEvents(navigate)).toBe(true);
+  expect(navigate).not.toHaveBeenCalled();
+  const { event_callback: done } = gtag.mock.calls[0][2];
+  done();
+  await Promise.resolve();
+  expect(navigate).toHaveBeenCalledOnce();
 });

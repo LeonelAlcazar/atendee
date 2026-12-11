@@ -14,7 +14,7 @@ import {
 import { buildWaLink, waRef } from '@/lib/wa';
 import { trackConversion } from '@/lib/conversions';
 import { trackFunnel, type DemoChannel, type DemoField } from '@/lib/funnel';
-import { afterGoogleAds } from '@/lib/google-ads';
+import { afterGoogleEvents } from '@/lib/google-ads';
 import { recordDemoStarted, recordPreparedDemo } from '@/lib/metrics';
 import { Button } from '@/components/ui/Button';
 
@@ -118,7 +118,7 @@ export function DemoForm() {
       destination === 'whatsapp'
         ? buildWaLink(draft)
         : draftEmail(draft);
-    afterGoogleAds(() => {
+    afterGoogleEvents(() => {
       trackFunnel('atende_demo_channel', { channel: destination, contact_method: 'draft' });
       window.location.assign(href);
     });

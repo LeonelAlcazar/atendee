@@ -1,4 +1,4 @@
-import { googleAnalyticsId } from './google-ads';
+import { googleAnalyticsId, sendGoogleEventBeforeNavigation } from './google-ads';
 import { getDemoContext } from './leads';
 import type { Conversion } from './conversions';
 
@@ -37,12 +37,19 @@ export function trackFunnel<K extends keyof FunnelEvents>(name: K, params: Funne
       ? getDemoContext(new URLSearchParams(window.location.search))
       : undefined;
 
-    window.gtag('event', name, {
+    const payload = {
       send_to: googleAnalyticsId,
       page_location: window.location.origin + page,
       ...(demo && { demo_source: demo.source }),
       ...params,
-    });
+    };
+    if (name === 'atende_signup_start') {
+      sendGoogleEventBeforeNavigation((done) => {
+        window.gtag?.('event', name, { ...payload, event_callback: done });
+      });
+    } else {
+      window.gtag('event', name, payload);
+    }
     return true;
   } catch {
     return false;

@@ -8,7 +8,7 @@ import { landing } from '@/content/landing';
 import { browserFirstTouch } from '@/lib/attribution';
 import { trackConversion } from '@/lib/conversions';
 import { trackFunnel } from '@/lib/funnel';
-import { afterGoogleAds } from '@/lib/google-ads';
+import { afterGoogleEvents } from '@/lib/google-ads';
 import { recordSignupStart } from '@/lib/metrics';
 import {
   buildSignupStartUrl,
@@ -85,7 +85,7 @@ export function HeroStart() {
     });
     recordSignupStart(pathname);
     setSending(true);
-    afterGoogleAds(() => window.location.assign(href));
+    afterGoogleEvents(() => window.location.assign(href));
   }
 
   return (

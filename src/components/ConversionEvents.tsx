@@ -7,6 +7,7 @@ import { trackConversion, type ConversionDestination } from '@/lib/conversions';
 import { observeMetricsPage, recordMetricLink } from '@/lib/metrics';
 import { isSignupHref } from '@/lib/signup';
 import { demoFormId } from '@/lib/leads';
+import { waitForGoogleEvents } from '@/lib/google-ads';
 
 export function ConversionEvents() {
   const pathname = usePathname();
@@ -45,13 +46,20 @@ export function ConversionEvents() {
         placement: anchor.dataset.cta ?? 'inline',
       });
       // One name for every sign-up start, link or home form. Meta ignores it.
-      if (isSignupHref(anchor.href))
+      if (isSignupHref(anchor.href)) {
         trackConversion({
           event: 'atende_signup_start',
           page: window.location.pathname,
           destination: 'app',
           placement: anchor.dataset.cta ?? 'inline',
         });
+        if (
+          event.type === 'click' && event.button === 0 && !event.defaultPrevented &&
+          !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey &&
+          (!anchor.target || anchor.target === '_self') &&
+          waitForGoogleEvents(() => window.location.assign(url.href))
+        ) event.preventDefault();
+      }
     };
     const onVisibility = () => observeMetricsPage(pathname);
     const onPageShow = (event: PageTransitionEvent) => {

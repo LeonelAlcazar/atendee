@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   adsConsentKey,
-  afterGoogleAds,
+  afterGoogleEvents,
   googleAdsLead,
   googleConsent,
   googleConsentDefaultScript,
@@ -117,7 +117,7 @@ describe('Google consent', () => {
   });
 });
 
-describe('sendGoogleAdsLead and afterGoogleAds', () => {
+describe('sendGoogleAdsLead and afterGoogleEvents', () => {
   beforeEach(() => vi.useFakeTimers());
   afterEach(() => vi.useRealTimers());
 
@@ -136,7 +136,7 @@ describe('sendGoogleAdsLead and afterGoogleAds', () => {
 
   it('navigates at once when no lead is pending', () => {
     const navigate = vi.fn();
-    afterGoogleAds(navigate);
+    afterGoogleEvents(navigate);
     expect(navigate).toHaveBeenCalledOnce();
   });
 
@@ -144,7 +144,7 @@ describe('sendGoogleAdsLead and afterGoogleAds', () => {
     const gtag = vi.fn();
     sendGoogleAdsLead({ gtag, google_tag_manager: {} });
     const navigate = vi.fn();
-    afterGoogleAds(navigate);
+    afterGoogleEvents(navigate);
     await flush();
     expect(navigate).not.toHaveBeenCalled();
 
@@ -157,14 +157,14 @@ describe('sendGoogleAdsLead and afterGoogleAds', () => {
     const gtag = vi.fn();
     sendGoogleAdsLead({ gtag, google_tag_manager: {} });
     const navigate = vi.fn();
-    afterGoogleAds(navigate);
+    afterGoogleEvents(navigate);
     await vi.advanceTimersByTimeAsync(maxLeadWait - 1);
     expect(navigate).not.toHaveBeenCalled();
     await vi.advanceTimersByTimeAsync(1);
     expect(navigate).toHaveBeenCalledOnce();
 
     const later = vi.fn();
-    afterGoogleAds(later);
+    afterGoogleEvents(later);
     expect(later).toHaveBeenCalledOnce();
   });
 
@@ -173,7 +173,7 @@ describe('sendGoogleAdsLead and afterGoogleAds', () => {
     sendGoogleAdsLead({ gtag });
     expect(gtag).toHaveBeenCalledOnce();
     const navigate = vi.fn();
-    afterGoogleAds(navigate);
+    afterGoogleEvents(navigate);
     await flush();
     await flush();
     expect(navigate).toHaveBeenCalledOnce();
@@ -188,7 +188,7 @@ describe('sendGoogleAdsLead and afterGoogleAds', () => {
       google_tag_manager: {},
     });
     const navigate = vi.fn();
-    afterGoogleAds(navigate);
+    afterGoogleEvents(navigate);
     await flush();
     await flush();
     expect(navigate).toHaveBeenCalledOnce();
