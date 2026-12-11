@@ -4,64 +4,64 @@ export const pages = {
     path: '/',
     title: 'Bot de WhatsApp para empresas en Argentina que reserva y toma pedidos',
     description:
-      'Conectado a tu agenda o a tu sistema, Atende reserva turnos, registra pedidos y cotiza por WhatsApp. La conexión se arma a pedido y tu equipo supervisa.',
-    updated: '2026-12-08',
+      'Atende reserva turnos y registra pedidos por WhatsApp con tu agenda o planilla conectada. Probá las respuestas gratis en el panel. Tu equipo supervisa.',
+    updated: '2026-12-11',
   },
   what: {
     path: '/que-es-atende',
     title: '¿Qué es Atende? El asistente de WhatsApp que termina la tarea',
     description:
       'Atende reserva turnos y registra pedidos por WhatsApp con una conexión a tu sistema. Conocé qué incluye el plan, cómo se vincula tu número y cómo interviene tu equipo.',
-    updated: '2026-12-08',
+    updated: '2026-12-11',
   },
   services: {
     path: '/servicios',
     title: 'Automatizar WhatsApp en tu empresa: turnos, pedidos y ventas',
     description:
       'Elegí qué tarea querés que Atende termine en WhatsApp: reservar turnos, tomar pedidos o calificar consultas. Conectado a tu sistema y con tu equipo al tanto.',
-    updated: '2026-11-18',
+    updated: '2026-12-11',
   },
   integrations: {
     path: '/integraciones',
-    title: 'Integraciones de WhatsApp a pedido: agenda, stock y CRM',
+    title: 'Integraciones de WhatsApp para turnos, pedidos y ventas',
     description:
-      'Conectamos Atende con la agenda, el stock o el CRM de tu negocio, a pedido. Mirá qué viene incluido, qué se arma para vos y qué hace falta para empezar.',
-    updated: '2026-12-08',
+      'Reservá turnos y registrá pedidos por WhatsApp. Mirá cómo configurar Turnos, conectar Google Sheets o pedir una integración con tu sistema.',
+    updated: '2026-12-11',
   },
   cases: {
     path: '/casos-de-uso',
     title: 'WhatsApp por rubro: qué puede resolver Atende en tu negocio',
     description:
       'Clínicas, peluquerías, restaurantes, comercios, concesionarias y estudios: qué tarea termina Atende por WhatsApp en cada rubro y qué conexión necesita.',
-    updated: '2026-11-18',
+    updated: '2026-12-11',
   },
   pricing: {
     path: '/precios',
     title: 'Precios y planes del bot de WhatsApp con IA',
     description:
       'Consultá los planes vigentes de Atende sin registrarte. Estimá cuántas respuestas de WhatsApp necesita tu equipo y qué conexiones se cotizan aparte.',
-    updated: '2026-12-08',
+    updated: '2026-12-11',
   },
   faq: {
     path: '/preguntas-frecuentes',
     title: 'Preguntas frecuentes de Atende: WhatsApp, Meta, planes y límites',
     description:
       'Cómo reservar con tu agenda, recibir pedidos por audio, programar mensajes y pasar un chat a una persona. Consultá los planes y las opciones para tu número.',
-    updated: '2026-12-08',
+    updated: '2026-12-11',
   },
   about: {
     path: '/nosotros',
     title: 'Quiénes somos: Atende, automatización de WhatsApp desde Córdoba',
     description:
       'Atende se hace en Córdoba, Argentina, para que los negocios terminen tareas por WhatsApp. Qué hacemos, cómo trabajamos, qué publicamos y cómo contactarnos.',
-    updated: '2026-11-18',
+    updated: '2026-12-11',
   },
   demo: {
     path: '/demo',
-    title: 'Probá Atende en WhatsApp o pedí una demo para tu negocio',
+    title: 'Pedí una demo de Atende para tu negocio por WhatsApp o email',
     description:
       'Mirá cómo Atende reserva turnos, registra pedidos y cotiza por WhatsApp con tus sistemas conectados. Explorá seis rubros o pedí una demo para tu negocio.',
-    updated: '2026-12-03',
+    updated: '2026-12-11',
   },
 } as const;
 

@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { landing } from '@/content/landing';
 
 // How it starts: three steps, no clock. The FAQ that follows brings its own
@@ -32,6 +33,12 @@ export function Start() {
             </li>
           ))}
         </ol>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row md:mt-10">
+          <Button href="#empezar" size="lg">Armar mi asistente</Button>
+          <Button href="/precios#calculadora" data-cta="start-pricing" variant="outline" size="lg">
+            Calcular qué plan necesito
+          </Button>
+        </div>
       </div>
     </section>
   );

@@ -2,8 +2,12 @@ import type { ChatMessage } from './servicios';
 
 export const connectionRows: { label: string; text: string }[] = [
   {
-    label: 'Tu agenda',
-    text: 'Ofrece los horarios libres, reserva, reprograma y cancela el turno.',
+    label: 'Turnos en Atende',
+    text: 'Activá Turnos, configurá servicios, profesionales y horarios. Con el asistente activo, Atende ofrece lugares libres y confirma los turnos que guarda en esa agenda.',
+  },
+  {
+    label: 'Google Sheets',
+    text: 'Conectá tu planilla desde el panel para consultar stock y precios. Con permiso para anotar, Atende agrega una fila por pedido y confirma qué registró.',
   },
   {
     label: 'Tu sistema de reservas',

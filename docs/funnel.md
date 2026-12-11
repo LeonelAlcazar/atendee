@@ -30,3 +30,11 @@ Los eventos en Demo también tienen `demo_source` cuando llegaron con un rubro o
 En GA4, registrá las dimensiones personalizadas de alcance Evento que vayas a usar, por ejemplo `funnel_step`, `placement`, `destination`, `field_name`, `validation_reason`, `channel`, `contact_method` y `signup_outcome`. Marcá `sign_up` como evento clave para informar altas. La acción de conversión que ya usa Google Ads conserva su señal de intención. El evento anterior de GA4 `generate_lead` deja de emitirse desde estos recorridos.
 
 [Exploración de embudos](https://support.google.com/analytics/answer/9327974) · [Dimensiones personalizadas](https://support.google.com/analytics/answer/14240153) · [Eventos recomendados](https://developers.google.com/analytics/devguides/collection/ga4/reference/events)
+
+## Recorridos de venta
+
+- En el inicio, solo una selección manual de Turnos, Pedidos o Reservas completa la tarea de «Pedí una demo». La rotación por sí sola no asigna una tarea. El campo de negocio es opcional y se envía al registro.
+- En las páginas de rubro y solución, los enlaces del encabezado y del pie conservan el mismo contexto que el cuerpo. En Demo vuelven al formulario sin borrar lo escrito. Desde Precios el borrador pide también el presupuesto de la conexión.
+- En Demo podés recorrer los ejemplos sin tocar el formulario. «Usar esta tarea» completa la selección, conserva los datos del negocio y descarta un borrador anterior si cambió la tarea. La referencia del mensaje sigue indicando la página de origen.
+- Para seguir la prueba desde Precios, separá los inicios de registro con `placement` igual a `pricing-trial` o `pricing-estimate-trial`. Este último aparece cuando el volumen cabe en un plan con IA del catálogo. Desde Demo usá `demo-trial`. Los tres suman a `to_signup` en las métricas agregadas.
+- Compará la proporción de visitas que llegan a `sign_up` y a `atende_demo_prepared` por separado, por dispositivo y por campaña. Para saber cuántas consultas llegaron de verdad, contrastá los borradores con los pedidos recibidos por el equipo.

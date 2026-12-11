@@ -3,11 +3,11 @@ import type { FaqItem } from './faq';
 export const pricingFaq: FaqItem[] = [
   {
     q: '¿Cuánto cuesta un bot de WhatsApp con Atende?',
-    a: 'Los planes y sus precios están publicados en esta página. Cada plan con IA incluye respuestas del asistente por mes. Las conexiones con tu sistema se cotizan para cada negocio. Si necesitás la API oficial de Meta, consultá su disponibilidad y sus requisitos en la demo.',
+    a: 'Los planes y sus precios están publicados en esta página. Cada plan con IA incluye respuestas del asistente por mes. Las integraciones a medida se cotizan aparte. Si usás la API oficial, Meta le cobra sus mensajes directamente a tu negocio.',
   },
   {
     q: '¿Dónde veo el precio de los planes?',
-    a: 'En esta página podés consultar los planes generales sin crear una cuenta. Para ver los disponibles para tu espacio, abrí «Continuar en la app». Si todavía no tenés un espacio, crealo con el nombre de tu negocio. También podés preguntarnos por WhatsApp o email.',
+    a: 'En esta página podés consultar los planes generales sin crear una cuenta. Para ver los disponibles para tu espacio, abrí «Ver planes de mi espacio». Si todavía no tenés un espacio, crealo con el nombre de tu negocio. También podés preguntarnos por WhatsApp o email.',
   },
   {
     q: '¿Qué plan necesito para mi volumen de WhatsApp?',
@@ -27,7 +27,7 @@ export const pricingFaq: FaqItem[] = [
   },
   {
     q: '¿Las conexiones con mi sistema vienen en el plan?',
-    a: 'No. Reservar turnos, registrar pedidos o cotizar necesita una conexión que armamos a pedido para tu negocio y que se cotiza aparte. La usás sobre un plan con IA.',
+    a: 'Con un plan con IA podés configurar Turnos o conectar Google Sheets desde el panel. Si necesitás que Atende escriba en otro sistema, revisamos cómo conectarlo y te pasamos un presupuesto aparte.',
   },
   {
     q: '¿Puedo usar Atende solamente como CRM?',

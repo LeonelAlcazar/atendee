@@ -42,7 +42,7 @@ export default function CasosDeUsoPage() {
                 <span className="block text-faint">según tu rubro.</span>
               </>
             }
-            sub="Elegí tu negocio para ver qué puede terminar Atende por WhatsApp, dónde queda registrado y qué conviene probar en una demo. Tu equipo supervisa la conversación. Para guardar un turno, una reserva o un pedido, conectamos tu sistema a pedido."
+            sub="Elegí tu rubro y mirá cómo Atende confirma un turno en la agenda o registra un pedido en tu sistema conectado. Tu equipo sigue cada caso desde la bandeja."
           />
         </div>
       </section>

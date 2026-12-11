@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Button } from '@/components/ui/Button';
+import { SignupLink } from '@/components/links/SignupLink';
+import { buttonClass, Button } from '@/components/ui/Button';
 import { estimateResponses, type EstimatePlan } from '@/lib/response-estimate';
 import { buildWaLink, waRef } from '@/lib/wa';
 import { trackFunnel } from '@/lib/funnel';
@@ -43,19 +44,28 @@ export function ResponseEstimator({ plans }: { plans: EstimatePlan[] }) {
         />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
           <div>
-            <h2 id="titulo-calculadora" data-funnel-view="pricing_calculator" className="max-w-xl text-balance text-headline">
-              <span className="block">¿Cuántas respuestas necesita</span>{' '}
-              <span className="block text-white/60">tu negocio al mes?</span>
+            <h2
+              id="titulo-calculadora"
+              data-funnel-view="pricing_calculator"
+              className="max-w-xl text-balance text-headline"
+            >
+              <span className="block">¿Qué plan cubre</span>{' '}
+              <span className="block text-white/60">tus consultas?</span>
             </h2>
             <p className="mt-5 max-w-xl text-pretty text-lead text-white/75">
-              Multiplicá las conversaciones que atendería el asistente por las veces que contestaría en un chat típico. Cada respuesta usa una unidad del plan.
+              Contá cuántos chats atendería Atende en un mes y cuántas veces respondería en cada
+              uno.
             </p>
             <p className="mt-4 max-w-xl leading-relaxed text-white/70">
-              Por ejemplo, con la agenda conectada, ofrecer un horario y confirmar el turno lleva 2 respuestas. Si ese chat se repite 300 veces, estimá 600 respuestas al mes.
+              Con la agenda conectada, ofrecer horarios y confirmar el turno lleva dos respuestas.
+              Para 300 chats así, necesitás 600 respuestas.
             </p>
           </div>
           <div className="min-w-0 rounded-3xl bg-surface px-4 py-5 text-ink shadow-float sm:p-8">
-            <fieldset disabled={!ready} className="grid min-w-0 gap-5 disabled:opacity-60 sm:grid-cols-2">
+            <fieldset
+              disabled={!ready}
+              className="grid min-w-0 gap-5 disabled:opacity-60 sm:grid-cols-2"
+            >
               <legend className="sr-only">Calculadora de respuestas de WhatsApp</legend>
               <label className="block text-[0.9375rem] font-semibold" htmlFor="chats-al-mes">
                 Conversaciones al mes
@@ -86,40 +96,73 @@ export function ResponseEstimator({ plans }: { plans: EstimatePlan[] }) {
                 />
               </label>
             </fieldset>
-            <noscript><p className="mt-4 text-muted">Activá JavaScript para calcular con tus números.</p></noscript>
+            <noscript>
+              <p className="mt-4 text-muted">Activá JavaScript para calcular con tus números.</p>
+            </noscript>
             <div aria-live="polite" aria-atomic="true" className="mt-6 border-t border-line pt-6">
               {estimate ? (
                 <>
-                  <p className="break-words text-title tabular-nums">{number.format(estimate.total)} respuestas por mes</p>
+                  <p className="break-words text-title tabular-nums">
+                    {number.format(estimate.total)} respuestas por mes
+                  </p>
                   {estimate.match ? (
-                    <p className="mt-2 leading-relaxed text-muted">
-                      El plan {estimate.match.name} cubre ese volumen con hasta {number.format(estimate.match.monthlyAgentResponseLimit)} respuestas mensuales incluidas. La conexión con tu sistema se cotiza aparte.
-                    </p>
+                    <div className="mt-3 rounded-2xl bg-forest-tint p-4 text-forest">
+                      <p className="break-words text-xl font-semibold">
+                        {estimate.match.name} · {estimate.match.priceLabel}
+                      </p>
+                      <p className="mt-1 text-[0.9375rem] leading-relaxed">
+                        Cubre tu estimación con hasta{' '}
+                        {number.format(estimate.match.monthlyAgentResponseLimit)} respuestas por
+                        mes. Las integraciones a medida se cotizan aparte.
+                      </p>
+                    </div>
                   ) : (
                     <p className="mt-2 leading-relaxed text-muted">
-                      Consultanos cómo cubrir ese volumen con los planes y créditos disponibles para tu espacio.
+                      Consultanos qué opciones hay para ese volumen y cuánto costaría conectar tu
+                      sistema.
                     </p>
                   )}
                 </>
               ) : (
                 <p className="leading-relaxed text-muted">
-                  Ingresá dos números enteros mayores que cero para comparar tu estimación con los planes publicados.
+                  {chats && replies
+                    ? 'Usá números enteros mayores que cero en los dos campos.'
+                    : 'Completá los dos campos para ver el total y compararlo con los planes publicados.'}
                 </p>
               )}
             </div>
-            <Button
-              href={buildWaLink('Hola, quiero consultar qué plan necesita mi negocio.', waRef('/precios', 'calculadora'))}
-              onClick={(event) => {
-                event.preventDefault();
-                window.open(buildWaLink(message, waRef('/precios', 'calculadora')), '_blank', 'noopener,noreferrer');
-              }}
-              data-cta="pricing-estimate-whatsapp"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 w-full sm:w-auto"
-            >
-              Consultar mi plan por WhatsApp
-            </Button>
+            <div className="mt-5 flex flex-wrap gap-3">
+              {estimate?.match && (
+                <SignupLink
+                  placement="estimate"
+                  data-cta="pricing-estimate-trial"
+                  className={`${buttonClass()} w-full sm:w-auto`}
+                >
+                  Probar mi asistente gratis
+                </SignupLink>
+              )}
+              <Button
+                variant={estimate?.match ? 'outline' : 'primary'}
+                href={buildWaLink(
+                  'Hola, quiero consultar qué plan necesita mi negocio.',
+                  waRef('/precios', 'calculadora'),
+                )}
+                onClick={(event) => {
+                  event.preventDefault();
+                  window.open(
+                    buildWaLink(message, waRef('/precios', 'calculadora')),
+                    '_blank',
+                    'noopener,noreferrer',
+                  );
+                }}
+                data-cta="pricing-estimate-whatsapp"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto"
+              >
+                Consultar por WhatsApp
+              </Button>
+            </div>
           </div>
         </div>
       </div>

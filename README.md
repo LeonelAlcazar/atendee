@@ -48,11 +48,11 @@ Spanish marketing copy and shared product facts live in `src/content/`:
 
 - `site.ts` — public domain, app domain, contact details, tagline and confirmed social profiles
 - `status.ts` — the public status of each action: included or on request
-- `landing.ts` — the home: hero scene, message flood, rubro showcase, extras, team control and first steps, plus the copy of the shared FAQ and closing CTA blocks
+- `landing.ts` — the home: interactive hero, rubro showcase, extras, team control and first steps, plus the copy of the shared FAQ and closing CTA blocks
 - `servicios.ts` — detailed service examples and conversations
 - `rubros.ts` — the six `/casos-de-uso/[slug]` pages
 - `casos.ts` — the use-case hub
-- `faq.ts` — the five questions on the home; the full list lives in `faq-page.ts`
+- `faq.ts` — the questions on the home; the full list lives in `faq-page.ts`
 - `pages.ts` — commercial page metadata and sitemap modification dates
 - `pricing.ts` — buying and pricing questions
 - `blog-topics.ts` — blog topics, their matching rubro, and blog page metadata
@@ -61,7 +61,13 @@ Solution pages, rubro pages, `/integraciones`, `/precios` and `/demo` support th
 
 The [October 2026 Search Console analysis](docs/search-console-2026-10-28.md) documents all seven exports, their limitations, the content priorities and the follow-up measurement plan.
 
-Keep product claims aligned with the working app. Connected actions are built on request for each business, so write them as conditional: "conectado a tu agenda, Atende reserva el turno". The customer chooses how to connect the number, Meta's official API or QR, and any page that explains the connection says so once: "Elegís cómo conectar tu número: con la API oficial de Meta o con un QR." Using the API is not a status, so never write partner, Tech Provider, BSP, verified or approved by Meta, and never promise that a number will not be restricted on either route. `AGENTS.md` at the workspace root holds the full rules, except that this owner decision of 2026-11-06 replaces its QR-only note, and `npm run check:claims` enforces the phrases that have gone wrong before.
+Keep product claims aligned with the working app. Check the workspace guide
+and the current service code before describing an action. Turnos requires
+activation and configuration. Sheets needs a connected spreadsheet and write
+permission to record an order. The free test chat can read sheets but cannot
+book appointments or write rows. Other tools can perform real actions there.
+Confirm the availability of the WhatsApp connection for the business. Avoid
+promising that every number can connect or that Meta endorses Atende.
 
 ## After a deploy
 

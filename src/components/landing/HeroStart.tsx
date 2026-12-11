@@ -3,20 +3,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type * as React from 'react';
 import { usePathname } from 'next/navigation';
-import { ArrowRight } from 'lucide-react';
+import { buildDemoLink } from '@/lib/leads';
 import { landing } from '@/content/landing';
 import { browserFirstTouch } from '@/lib/attribution';
 import { trackConversion } from '@/lib/conversions';
 import { trackFunnel } from '@/lib/funnel';
 import { afterGoogleEvents } from '@/lib/google-ads';
 import { recordSignupStart } from '@/lib/metrics';
-import {
-  buildSignupStartUrl,
-  negocioMaxLength,
-  signupUrl,
-  utmKeys,
-  type Utm,
-} from '@/lib/signup';
+import { buildSignupStartUrl, negocioMaxLength, signupUrl, utmKeys, type Utm } from '@/lib/signup';
 
 const ref = 'home-hero';
 
@@ -25,7 +19,7 @@ const ref = 'home-hero';
 // with the text, Enter submits, and the visit's first utm_* travel along.
 // No Meta event: the app records the Lead when the account exists. Google Ads
 // counts the start as a lead, after the visitor accepted advertising cookies.
-export function HeroStart() {
+export function HeroStart({ source }: { source?: string }) {
   const copy = landing.hero.start;
   const pathname = usePathname();
   const field = useRef<HTMLTextAreaElement>(null);
@@ -95,60 +89,59 @@ export function HeroStart() {
       onSubmit={onSubmit}
       data-consent-avoid
       data-funnel-view="signup_hero"
-      className="mx-auto mt-8 w-full max-w-xl md:mt-10"
+      className="mx-auto mt-6 w-full max-w-xl lg:mt-8"
     >
       <input type="hidden" name="ref" value={ref} />
       {utm &&
         utmKeys.map((key) =>
           utm[key] ? <input key={key} type="hidden" name={key} value={utm[key]} /> : null,
         )}
-      {/* One familiar prompt box: on phones the button sits under the field,
-          from sm up it lives inside it. Focus rings the whole box, never the
-          bare textarea (the global :focus-visible rule needs the ! overrides). */}
-      <div className="flex flex-col gap-3 text-left sm:flex-row sm:items-end sm:gap-2 sm:rounded-[1.75rem] sm:bg-surface sm:p-1.5 sm:pl-6 sm:shadow-card sm:ring-1 sm:ring-line sm:transition-shadow sm:duration-200 sm:focus-within:ring-2 sm:focus-within:ring-coral/40">
-        <label className="block min-w-0 flex-1 cursor-text rounded-[1.5rem] bg-surface px-5 py-3.5 shadow-card ring-1 ring-line transition-shadow duration-200 focus-within:ring-2 focus-within:ring-coral/40 sm:rounded-none sm:bg-transparent sm:px-0 sm:py-2.5 sm:shadow-none sm:ring-0 sm:focus-within:ring-0">
-          <span className="sr-only">{copy.label}</span>
-          <textarea
-            ref={field}
-            name="negocio"
-            rows={1}
-            maxLength={negocioMaxLength}
-            placeholder={copy.placeholder}
-            autoComplete="off"
-            enterKeyHint="go"
-            onInput={() => {
-              resize();
-              if (!started.current) started.current = trackFunnel('atende_signup_form_start', {});
-            }}
-            onKeyDown={onKeyDown}
-            className="block max-h-48 w-full resize-none overflow-y-auto bg-transparent text-[1.0625rem] leading-6 text-ink placeholder:text-muted focus:outline-none focus-visible:shadow-none! focus-visible:outline-none!"
-          />
-        </label>
+      <label className="block rounded-3xl bg-surface px-5 py-4 text-left shadow-card ring-1 ring-line transition-shadow focus-within:ring-2 focus-within:ring-forest">
+        <span className="flex items-center justify-between gap-1 text-sm font-semibold">
+          {copy.label}
+          <span className="font-normal text-muted">Opcional</span>
+        </span>
+        <textarea
+          ref={field}
+          name="negocio"
+          rows={1}
+          maxLength={negocioMaxLength}
+          placeholder={copy.placeholder}
+          autoComplete="off"
+          enterKeyHint="go"
+          onInput={() => {
+            resize();
+            if (!started.current) started.current = trackFunnel('atende_signup_form_start', {});
+          }}
+          onKeyDown={onKeyDown}
+          className="mt-1.5 block max-h-48 w-full resize-none overflow-y-auto bg-transparent text-base leading-6 text-ink placeholder:text-muted focus:outline-none focus-visible:shadow-none! focus-visible:outline-none!"
+        />
+      </label>
+      <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 lg:justify-start">
         <button
           type="submit"
           aria-busy={sending}
-          className="inline-flex min-h-12 w-full shrink-0 items-center justify-center gap-2 rounded-full bg-coral-fill px-6 text-[1rem] font-semibold text-white transition-colors duration-200 hover:bg-coral-strong sm:w-auto"
+          disabled={sending}
+          className="min-h-13 w-full rounded-full bg-coral-fill px-6 text-[1.0625rem] font-semibold text-white shadow-cta transition-colors hover:bg-coral-strong sm:w-auto"
         >
-          {copy.submit}
-          <ArrowRight aria-hidden="true" size={18} strokeWidth={2} />
+          {sending ? 'Abriendo tu espacio…' : copy.submit}
         </button>
+        <a
+          href={buildDemoLink(source)}
+          data-cta="hero-demo"
+          className="inline-flex min-h-11 items-center font-semibold hover:underline"
+        >
+          {copy.demoLink}
+        </a>
+        <a
+          href="/precios"
+          data-cta="hero-pricing"
+          className="inline-flex min-h-11 items-center font-medium text-muted hover:underline"
+        >
+          {copy.pricingLink}
+        </a>
       </div>
-      <p className="mt-4 text-center text-[0.9375rem] text-muted">
-        <span className="block sm:inline">{copy.note}</span>
-        <span aria-hidden="true" className="hidden sm:inline">
-          {' · '}
-        </span>
-        <span className="block whitespace-nowrap sm:inline">
-          {copy.demoLead}{' '}
-          <a
-            href="/demo"
-            data-cta="hero-demo"
-            className="font-semibold text-ink underline decoration-ink/30 underline-offset-4 transition-colors duration-200 hover:decoration-ink"
-          >
-            {copy.demoLink}
-          </a>
-        </span>
-      </p>
+      <p className="mt-1 text-sm text-muted sm:mt-4">{copy.note}</p>
     </form>
   );
 }

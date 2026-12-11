@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { estimateResponses } from './response-estimate';
 
 const plans = [
-  { name: 'Manual', monthlyAgentResponseLimit: 200, automationAllowed: false },
-  { name: 'Amplio', monthlyAgentResponseLimit: 800, automationAllowed: true },
-  { name: 'Inicial', monthlyAgentResponseLimit: 240, automationAllowed: true },
+  { name: 'Manual', priceLabel: 'Precio de prueba', monthlyAgentResponseLimit: 200, automationAllowed: false },
+  { name: 'Amplio', priceLabel: 'Precio de prueba', monthlyAgentResponseLimit: 800, automationAllowed: true },
+  { name: 'Inicial', priceLabel: 'Precio de prueba', monthlyAgentResponseLimit: 240, automationAllowed: true },
 ];
 
 describe('monthly assistant response estimate', () => {

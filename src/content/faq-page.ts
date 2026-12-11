@@ -34,7 +34,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: '¿Atende funciona con el número que ya tengo?',
-        a: 'Sí. Conectás el número que ya usás y tus clientes te siguen escribiendo al mismo WhatsApp. Cada espacio conecta un número.',
+        a: 'Cada espacio conecta un número. Si tu número de WhatsApp Business cumple los requisitos, tus clientes pueden seguir escribiéndote ahí. Revisá la disponibilidad antes de elegir un plan.',
       },
       {
         q: '¿Atende usa la API oficial de Meta?',
@@ -46,7 +46,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Qué necesito para conectar mi número?',
-        a: 'Elegí un plan y tené a mano el celu donde usás el WhatsApp del negocio. En el panel entrá a WhatsApp para escanear el QR o pedir un código de vinculación. Si tu espacio muestra Conectar con Meta, seguí los pasos de esa opción para usar la API oficial.',
+        a: 'Revisá qué opción te muestra la pantalla WhatsApp de tu espacio. Si usás «Conectar con Meta», necesitás acceso a la cuenta de tu negocio en Meta y al número que querés vincular.',
       },
       {
         q: '¿Apenas conecto ya les responde a mis clientes?',
@@ -69,7 +69,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Qué pasa si un cliente manda un audio o una foto?',
-        a: 'El audio aparece en la bandeja. Con el asistente activo, la transcripción disponible figura debajo del audio y puede servir para tomar el pedido. En Plan CRM o con el asistente apagado, tu equipo escucha la nota de voz. Si es una foto, puede abrirla y seguir el chat.',
+        a: 'El audio aparece en la bandeja. Con el asistente activo, la transcripción disponible figura debajo del audio y puede servir para tomar el pedido. En Plan CRM o con el asistente apagado, tu equipo escucha la nota de voz. También podés elegir qué tipos de archivo pasan directo a tu equipo, sin respuesta del asistente.',
       },
       {
         q: '¿Responde a cualquier hora?',
@@ -99,19 +99,19 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: '¿Cómo sigo yo una conversación?',
-        a: 'Marcala como Necesita humano en Estado de la conversación y el asistente deja de responder ahí. Responder desde la bandeja o tocar Asignarme no lo frena.',
+        a: 'Tocá «Atender yo» para pausar al asistente en ese chat. Contestar desde la bandeja o asignarte el chat no lo pausa.',
       },
       {
         q: '¿Hasta cuándo queda frenado el asistente en ese chat?',
-        a: 'Mientras figure Necesita humano, responde tu equipo. Podés reactivar el asistente desde la conversación. Si el chat se cierra por inactividad y el contacto vuelve a escribir, empieza un nuevo ciclo.',
+        a: 'Mientras figure Necesita atención, responde tu equipo. Para que vuelva a responder, elegí «Devolver al asistente». Si el chat se cierra por inactividad y el contacto vuelve a escribir, empieza un nuevo ciclo.',
       },
       {
         q: '¿Cómo apago el asistente para todos los chats?',
-        a: 'Podés apagar el asistente en la configuración de tu espacio. Para seguir un solo caso a mano, marcá esa conversación como Necesita humano.',
+        a: 'Podés apagar el asistente en la configuración de tu espacio. Para seguir un solo caso a mano, elegí «Atender yo» en esa conversación.',
       },
       {
         q: '¿Me avisan cuando el asistente deriva una conversación?',
-        a: 'La conversación queda marcada como Necesita humano en la bandeja. Tu equipo puede asignarla a la persona que la va a seguir.',
+        a: 'La conversación queda marcada como Necesita atención en la bandeja. Tu equipo puede asignarla a la persona que la va a seguir.',
       },
       {
         q: '¿Veo si respondió el asistente o una persona?',
@@ -127,18 +127,18 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Se puede usar desde el celular?',
-        a: 'Sí. La bandeja funciona en el celu: leés, respondés y asignás desde el navegador. No hay una app nativa. Para vincular el número desde el celu, elegí la opción con código: no hace falta otra pantalla.',
+        a: 'Sí. La bandeja funciona en el celu: leés, respondés y asignás desde el navegador.',
       },
     ],
   },
   {
     id: 'conexiones',
     next: { href: '/integraciones#demo', label: 'Ver cómo se registra una consulta en la demo de motos' },
-    title: 'Conexiones a pedido',
+    title: 'Turnos, planillas y conexiones a medida',
     items: [
       {
         q: '¿Atende reserva turnos y registra pedidos solo?',
-        a: 'Sí, conectado a tu sistema: reserva el turno, registra el pedido y le confirma al contacto lo que tu sistema aceptó. Esa conexión se arma a pedido para tu negocio. Sin conexión, el asistente junta el pedido y tu equipo lo confirma.',
+        a: 'En WhatsApp, con Turnos activo, el asistente reserva en la agenda de tu espacio. Con una planilla de Google Sheets conectada y permiso para anotar, registra pedidos. Si usás otro sistema, revisamos qué conexión necesitás.',
       },
       {
         q: '¿Con qué sistemas se conecta?',
@@ -150,7 +150,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Cuánto cuesta una conexión?',
-        a: 'Se cotiza para cada negocio, según el sistema y lo que el asistente tenga que hacer. No viene incluida en el plan.',
+        a: 'Si necesitás una integración a medida, se cotiza aparte según tu sistema y la tarea. Podés conectar Google Sheets desde el panel con un plan con IA.',
       },
       {
         q: '¿Cómo sé que la reserva se hizo de verdad?',
@@ -185,7 +185,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Puedo probarlo sin tarjeta?',
-        a: 'Sí. Cada espacio puede probar su asistente gratis en el chat de prueba, antes de elegir un plan. Para que conteste en tu WhatsApp necesitás un plan con IA.',
+        a: 'Sí. Antes de elegir un plan, probá las respuestas gratis en el panel. El chat de prueba puede consultar tus planillas sin agregar filas ni reservar turnos. Para atender por WhatsApp necesitás un plan con IA y tu número conectado.',
       },
       {
         q: '¿Qué diferencia hay entre Plan CRM y los planes con IA?',

@@ -59,8 +59,6 @@ export default async function ServicePage({ params }: Props) {
               title={service.headline}
               sub={service.description}
             />
-            {/* On phones the longest label ("Consultar por mi atención al
-                cliente") needs a little less padding to stay on one line. */}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Button
                 href={buildDemoLink(service.slug)}
@@ -76,7 +74,7 @@ export default async function ServicePage({ params }: Props) {
                 size="lg"
                 className="w-full max-sm:px-5! max-sm:text-[1rem]! sm:w-auto"
               >
-                Ver cómo se cobra
+                Ver planes y precios
               </Button>
             </div>
           </div>

@@ -107,6 +107,11 @@ describe('known link intentions', () => {
   it('distinguishes prospects from existing-account entry using fixed tags and destinations', () => {
     const signup = `${site.appUrl}/empezar?ref=home-footer&utm_source=PRIVATE-CANARY`;
     expect(linkMetric('home', signup, 'hero-signup')).toBe('to_signup');
+    expect(linkMetric('demo', signup, 'demo-trial')).toBe('to_signup');
+    expect(linkMetric('pricing', signup, 'pricing-trial')).toBe('to_signup');
+    expect(linkMetric('pricing', signup, 'pricing-estimate-trial')).toBe('to_signup');
+    expect(linkMetric('demo', signup, 'pricing-estimate-trial')).toBeNull();
+    expect(linkMetric('pricing', signup, 'demo-trial')).toBeNull();
     for (const page of ['home', 'pricing', 'demo'] as const) {
       expect(linkMetric(page, signup, 'footer-signup')).toBe('to_signup');
       expect(linkMetric(page, `${site.appUrl}/empezar`, 'footer-signup')).toBe('to_signup');

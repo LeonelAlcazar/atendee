@@ -57,14 +57,14 @@ export const servicios: Servicio[] = [
   {
     id: 'turnos',
     slug: 'turnos-whatsapp',
-    updated: '2026-11-26',
+    updated: '2026-12-11',
     title: 'Turnos y reservas por WhatsApp',
     headline: 'Conectado a tu agenda, Atende reserva el turno por WhatsApp.',
     seoTitle: 'Sistema de turnos por WhatsApp: reservas en tu agenda',
     short:
-      'Conectado a tu agenda, Atende reserva, reprograma y cancela turnos por WhatsApp, y toma reservas. La conexión se arma a pedido y tu equipo supervisa.',
+      'Atende reserva y cambia turnos por WhatsApp con la agenda de tu espacio o con tu sistema conectado. Tu equipo sigue el chat desde la bandeja.',
     description:
-      'Atende consulta tu agenda, ofrece los horarios libres y confirma por WhatsApp cuando el turno queda reservado. Armamos la conexión a pedido para tu negocio. Recepción supervisa las reservas, los cambios y las cancelaciones desde la bandeja.',
+      'Cargá servicios, horarios y profesionales en Turnos. Con el asistente activo, Atende ofrece lugares libres y confirma el horario que eligió tu cliente. Recepción supervisa desde la bandeja.',
     doneTitle: 'Qué deja hecho en el chat',
     bullets: [
       'Ofrece los horarios libres de tu agenda',
@@ -89,8 +89,8 @@ export const servicios: Servicio[] = [
     },
     ctaContext:
       'Hola, quiero que Atende reserve turnos por WhatsApp en la agenda de mi negocio',
-    demoLabel: 'Consultar por mi agenda',
-    buyingQuestion: '¿Mi agenda puede reservar un horario y liberarlo si lo cambian?',
+    demoLabel: 'Pedir una demo de turnos',
+    buyingQuestion: '¿Cómo reservo un horario y lo libero si el cliente cambia de día?',
     fit: 'Para clínicas, consultorios, veterinarias, peluquerías, centros de estética, gimnasios, restaurantes y hoteles donde la recepción atiende el mostrador, el teléfono y el WhatsApp al mismo tiempo, y los turnos se pasan a mano a la agenda cuando hay un rato.',
     detail: {
       title: 'Las reglas de tu agenda que hay que definir',
@@ -140,7 +140,7 @@ export const servicios: Servicio[] = [
     ],
     human: {
       title: 'Dónde entra recepción',
-      text: 'Recepción mantiene el control de la agenda. Si una consulta se sale de las reglas, el asistente marca la conversación como Necesita humano. El equipo puede seguir el chat desde la bandeja.',
+      text: 'Recepción mantiene el control de la agenda. Si una consulta se sale de las reglas, el asistente marca la conversación como Necesita atención. El equipo puede seguir el chat desde la bandeja.',
       items: [
         'Un sobreturno, una urgencia o un pedido que no está en tus reglas.',
         'Las consultas clínicas: dejá escrito en Contexto del asistente que van a una persona y que se queda en lo administrativo.',
@@ -158,7 +158,7 @@ export const servicios: Servicio[] = [
       },
     ],
     requirements: [
-      'Qué agenda o sistema de reservas usás, y con qué acceso.',
+      'Si vas a usar Turnos en Atende o necesitás conectar otra agenda.',
       'Tus servicios con su duración, y quién atiende cada uno.',
       'Tus reglas de seña, cambios y cancelaciones.',
       'Alguien en recepción que mire la bandeja y tome las excepciones.',
@@ -168,15 +168,15 @@ export const servicios: Servicio[] = [
     faq: [
       {
         q: '¿Atende confirma el turno solo?',
-        a: 'Sí, conectado a tu agenda: ofrece horarios libres, reserva y le confirma al contacto lo que tu agenda aceptó. Esa conexión hay que armarla para tu negocio antes de empezar.',
+        a: 'Sí. Con la agenda configurada y el asistente activo, ofrece horarios libres por WhatsApp. Cuando tu cliente elige, reserva y confirma el horario que quedó guardado.',
       },
       {
         q: '¿Se conecta con mi sistema de turnos?',
-        a: 'Armamos la conexión a pedido con el sistema que usás. No hay una lista de agendas listas para activar. Contanos cuál es y qué acceso tenés; si no permite conectarse, te lo decimos antes de cotizar.',
+        a: 'Si ya tenés un sistema, contanos cuál es. Revisamos si permite consultar horarios y guardar turnos antes de cotizar una conexión a medida.',
       },
       {
         q: '¿Atende reemplaza mi agenda?',
-        a: 'No. Atende no es una agenda de turnos online: trabaja sobre la que ya usás y le ahorra a recepción pasar cada turno a mano.',
+        a: 'Podés llevar la agenda en Atende. Activá Turnos en tu espacio y configurá los servicios, cuánto dura cada uno y los horarios de atención. Si querés mantener otra agenda, consultanos cómo conectarla.',
       },
       {
         q: '¿Qué pasa si dos personas piden el mismo horario?',
@@ -231,14 +231,14 @@ export const servicios: Servicio[] = [
   {
     id: 'ventas',
     slug: 'ventas-whatsapp',
-    updated: '2026-11-18',
+    updated: '2026-12-11',
     title: 'Pedidos y ventas por WhatsApp',
     headline: 'Atende consulta el stock y registra el pedido por WhatsApp.',
     seoTitle: 'App para recibir pedidos por WhatsApp: ventas y presupuestos',
     short:
       'Conectado a tu sistema, Atende consulta stock, arma el presupuesto y registra el pedido por WhatsApp. Tus clientes no instalan nada y tu equipo supervisa.',
     description:
-      'Atende toma pedidos por WhatsApp, consulta stock y precios y guarda el pedido cuando tu sistema lo acepta. Armamos la conexión a pedido según tus listas, unidades de venta y forma de entrega. Tu cliente escribe al número de siempre y tu vendedor supervisa desde la bandeja.',
+      'Conectá Google Sheets y permitile anotar pedidos. Si trabajás con un sistema de gestión, armamos la conexión a pedido. Tu vendedor puede seguir cada chat desde la bandeja.',
     doneTitle: 'Qué deja hecho antes de que entre un vendedor',
     bullets: [
       'Consulta stock y precio vigente de lo que te piden',
@@ -263,7 +263,7 @@ export const servicios: Servicio[] = [
     },
     ctaContext:
       'Hola, quiero que Atende tome pedidos por WhatsApp y los registre en mi sistema',
-    demoLabel: 'Consultar por mis pedidos',
+    demoLabel: 'Pedir una demo de pedidos',
     buyingQuestion: '¿Puede usar mi lista de precios y guardar el pedido donde prepara el depósito?',
     fit: 'Para comercios, distribuidoras y mayoristas que hoy reciben pedidos por WhatsApp y después los pasan a mano al sistema o a una planilla. También para concesionarias e inmobiliarias, donde la venta arranca con una cotización y hay que anotar al interesado antes de que se enfríe.',
     detail: {
@@ -314,7 +314,7 @@ export const servicios: Servicio[] = [
     ],
     human: {
       title: 'Dónde sigue tu vendedor',
-      text: 'Si alguien pide un descuento especial o quiere negociar una entrega, el asistente marca el chat como Necesita humano. Tu vendedor ve lo que ya se habló y sigue desde la bandeja.',
+      text: 'Si alguien pide un descuento especial o quiere negociar una entrega, el asistente marca el chat como Necesita atención. Tu vendedor ve lo que ya se habló y sigue desde la bandeja.',
       items: [
         'Un precio especial o un descuento fuera de tus reglas.',
         'Un cliente con cuenta corriente, deuda o condiciones propias.',
@@ -348,7 +348,7 @@ export const servicios: Servicio[] = [
     faq: [
       {
         q: '¿Atende puede tomar pedidos solo?',
-        a: 'Sí, conectado a tu sistema: consulta el stock, repregunta lo que falta, registra el pedido y le confirma al cliente lo que tu sistema aceptó. Esa conexión hay que armarla para tu negocio antes de empezar.',
+        a: 'Sí. Con una planilla de Google Sheets conectada, consulta el stock y, si le das permiso para anotar, registra el pedido en una fila. Para guardarlo en tu sistema de gestión, revisamos la conexión con vos.',
       },
       {
         q: '¿Puede pasar presupuestos por WhatsApp?',
@@ -368,7 +368,7 @@ export const servicios: Servicio[] = [
       },
       {
         q: '¿Cómo trabaja mi equipo de ventas con Atende?',
-        a: 'Todo el equipo usa la misma bandeja. Asignan responsable, ponen etiquetas y dejan notas que el cliente no ve. Para que el asistente deje de responder en un chat hay que marcarlo como Necesita humano: responder o tocar Asignarme no lo frena.',
+        a: 'Todo el equipo usa la misma bandeja. Asignan responsable, ponen etiquetas y dejan notas que el cliente no ve. Tocá «Atender yo» para pausar al asistente en ese chat. Contestar o asignarte la conversación no lo pausa.',
       },
     ],
     guides: [
@@ -411,15 +411,15 @@ export const servicios: Servicio[] = [
   {
     id: 'atencion',
     slug: 'atencion-automatica-whatsapp',
-    updated: '2026-12-08',
+    updated: '2026-12-11',
     title: 'Atención al cliente por WhatsApp con IA',
     headline:
-      'Conectado a tu sistema, Atende busca el pedido y le contesta a tu cliente.',
+      'Atende consulta tu sistema y confirma si el pedido ya salió.',
     seoTitle: 'IA para atención al cliente por WhatsApp que resuelve y deriva',
     short:
       'Conectado a tu sistema, Atende busca el pedido y le contesta a tu cliente en el chat. Además responde mensajes de texto a cualquier hora y deriva a tu equipo.',
     description:
-      'Atende busca el pedido en tu sistema y contesta con el estado registrado. Esa consulta requiere una conexión a pedido. Con un plan con IA también responde preguntas frecuentes y deriva reclamos al equipo que atiende la bandeja.',
+      'Conectamos tu sistema a pedido para que Atende consulte el estado del envío por WhatsApp. Si hay un reclamo, lo deriva a tu equipo con el historial del chat.',
     doneTitle: 'Qué resuelve sin que nadie toque el teléfono',
     bullets: [
       'Contesta horarios, zonas de envío, medios de pago y condiciones',
@@ -445,7 +445,7 @@ export const servicios: Servicio[] = [
     },
     ctaContext:
       'Hola, quiero que Atende resuelva la atención al cliente de mi negocio por WhatsApp',
-    demoLabel: 'Consultar por mi atención al cliente',
+    demoLabel: 'Pedir una demo de atención',
     buyingQuestion: '¿Qué puede resolver el asistente y cuándo interviene mi equipo?',
     fit: 'Para negocios que contestan las mismas preguntas todo el día, que reciben mensajes cuando ya cerraron o que reparten el WhatsApp entre varias personas. Rinde más cuando la consulta se resuelve con un dato que ya tenés: un horario, una zona de envío, una condición, el estado de un pedido.',
     detail: {
@@ -470,7 +470,7 @@ export const servicios: Servicio[] = [
         },
         {
           label: '“Quiero hacer un reclamo”',
-          text: 'Avisa que lo va a ver una persona y marca la conversación como Necesita humano. Queda entre los pendientes de la bandeja.',
+          text: 'Avisa que lo va a ver una persona y marca la conversación como Necesita atención. Queda entre los pendientes de la bandeja.',
           status: 'Incluido',
         },
         {
@@ -502,11 +502,11 @@ export const servicios: Servicio[] = [
     ],
     human: {
       title: 'Cuando hace falta una persona',
-      text: 'El asistente marca el chat como Necesita humano. Tu equipo ve por qué se derivó, revisa lo que ya dijo el cliente y sigue desde la bandeja.',
+      text: 'El asistente marca el chat como Necesita atención. Tu equipo ve por qué se derivó, revisa lo que ya dijo el cliente y sigue desde la bandeja.',
       items: [
-        'Para seguir vos en otro chat, marcalo como Necesita humano. Responder o tocar Asignarme no frena al asistente.',
+        'Para seguir vos en otro chat, elegí «Atender yo». Contestar o asignarte la conversación no pausa al asistente.',
         'La conversación se cierra sola después de un período sin mensajes. Si vuelve a escribir, responde el asistente.',
-        'Para apagarlo en todo el espacio, pasá a Modo CRM y tu equipo contesta a mano.',
+        'Si apagás el asistente en todo el espacio, tu equipo contesta a mano.',
       ],
     },
     notes: [],

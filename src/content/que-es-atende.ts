@@ -4,7 +4,7 @@ import { site } from './site';
 // The one definition, word for word everywhere: this page, the FAQ, llms.txt,
 // /nosotros, the footer and off-site profiles.
 export const definition =
-  'Atende es un asistente de WhatsApp para PyMEs argentinas, hecho en Córdoba. Conectado a tu agenda o a tu sistema, reserva el turno, registra el pedido o cotiza en la conversación, y tu equipo supervisa todo desde una bandeja compartida. Esa conexión la armamos a pedido, para tu negocio; sin ella, el asistente junta los datos y tu equipo confirma.';
+  'Atende es un asistente de WhatsApp para PyMEs argentinas, hecho en Córdoba. Conectado a tu agenda o a tu sistema, reserva turnos y registra pedidos en el chat. Tu equipo supervisa desde una bandeja compartida. Podés configurar Turnos o conectar Google Sheets desde el panel. Otras conexiones se arman a pedido. Sin conexión, el asistente toma la solicitud y tu equipo confirma.';
 
 // First sentence of the definition, for tight spaces such as the footer.
 export const shortDefinition = definition.slice(0, definition.indexOf('.') + 1);
@@ -18,10 +18,10 @@ export const namesakeAnswer =
   `Atende (atende.com.ar) trabaja en WhatsApp y arma a pedido la conexión con el sistema de cada negocio. Es un producto distinto de ${namesakeList}.`;
 
 export const whatsappConnection =
-  'Vinculás tu número desde la pantalla WhatsApp del panel con un QR o un código de vinculación. La API oficial de Meta está disponible para espacios habilitados.';
+  'Desde WhatsApp en el panel, revisá si tu espacio tiene habilitada la opción «Conectar con Meta» para usar la API oficial. Consultanos por la disponibilidad para tu número antes de contratar.';
 
 export const positioning =
-  'Atende termina la tarea en la conversación: reserva, cotiza, registra pedidos. Lo hace en el número que tu negocio ya usa, conectado a tu sistema con una conexión que armamos a pedido, y con tu equipo al tanto.';
+  'El asistente confirma al cliente lo que quedó guardado en tu agenda, planilla o sistema. Tu equipo puede revisar el resultado.';
 
 export const facts: { label: string; text: string }[] = [
   {
@@ -54,7 +54,7 @@ export const facts: { label: string; text: string }[] = [
 
 export const included: string[] = [
   'Responde mensajes de texto con lo que le contaste de tu negocio y con tus preguntas frecuentes.',
-  'Cada espacio puede probar el asistente gratis en el chat de prueba del panel, antes de elegir un plan. Sus herramientas pueden ejecutar acciones reales.',
+  'Probá gratis las respuestas en el panel antes de elegir un plan. El chat de prueba puede consultar planillas, sin agregar filas ni reservar turnos. Otras herramientas conectadas pueden realizar acciones reales.',
   'Cuando un cliente manda una nota de voz, usa la transcripción disponible para responder.',
   'Manda fotos y videos de tu biblioteca.',
   'Recuerda datos del contacto y del negocio.',
@@ -67,7 +67,7 @@ export const inbox =
   'Todo tu equipo trabaja sobre las mismas conversaciones. Asignás la consulta a un equipo o a una persona, ponés etiquetas y dejás notas que tu cliente no ve. Buscás por contacto o teléfono y filtrás por estado, etiqueta o responsable.';
 
 export const connected: string[] = [
-  'Reserva, reprograma o cancela turnos, conectado a tu agenda.',
+  'Reserva, reprograma o cancela turnos con la agenda de tu espacio configurada o con una agenda conectada.',
   'Toma reservas y consulta disponibilidad.',
   'Consulta stock y precios, y registra pedidos.',
   'Cotiza y calcula financiación.',
@@ -79,10 +79,10 @@ export const connected: string[] = [
 export const notDone: string[] = [
   'Los mensajes de grupos quedan fuera de la bandeja. En los chats individuales, una persona revisa el contenido de imágenes y documentos. El asistente solo recibe el texto que acompaña al archivo.',
   'El asistente responde cuando le escriben. Tu equipo puede programar mensajes recurrentes desde Contactos.',
-  'Salvo Google Sheets, no trae conexiones listas para activar: cada una se arma para un negocio.',
+  'Si trabajás con otro sistema de gestión, primero revisamos si permite conectarse y qué habría que armar a pedido.',
   'No lee todo el historial. Tiene en cuenta la conversación en curso y las notas que guardó.',
-  'No se frena porque alguien del equipo responda. Para seguir vos, marcá la conversación como Necesita humano.',
-  'Las derivaciones se identifican en la bandeja por el estado Necesita humano. En Suscripción podés consultar el saldo de respuestas.',
+  'Contestar desde la bandeja no pausa al asistente. Para seguir vos, elegí «Atender yo».',
+  'Las derivaciones se identifican en la bandeja por el estado Necesita atención. En Suscripción podés consultar el saldo de respuestas.',
   'No cobra pagos ni señas.',
   'No es para consultas clínicas: dejá escrito en Contexto del asistente que van a una persona.',
   'No funciona en Instagram, Messenger ni otros canales. Solo en WhatsApp.',

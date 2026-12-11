@@ -119,15 +119,15 @@ const clinicas: Rubro = {
   title: 'WhatsApp para clínicas, consultorios y veterinarias: turnos',
   description:
     'Conectado a tu agenda, Atende reserva y reprograma turnos por WhatsApp según obra social y tipo de consulta. Lo clínico siempre pasa a una persona.',
-  updated: '2026-11-18',
+  updated: '2026-12-11',
   h1: {
-    before: 'WhatsApp para clínicas y veterinarias que',
-    accent: 'reserva y reprograma turnos.',
+    before: 'Reservá y reprogramá turnos',
+    accent: 'por WhatsApp.',
   },
   lede:
-    'Atende consulta los horarios de tu agenda y reserva o cambia el turno por WhatsApp. Armamos la conexión a pedido según la duración de cada consulta, el profesional y las sedes que atiende.',
+    'Configurá los horarios de cada profesional en Turnos o conectá tu agenda. Atende ofrece horarios libres y confirma el cambio cuando queda guardado.',
   supervision:
-    'Se configura para hacer solo tareas administrativas. Síntomas, medicación, resultados y recetas pasan a una persona, y recepción ve toda la conversación en la bandeja.',
+    'Recepción supervisa la agenda. Las consultas clínicas pasan a una persona, sin pedir datos de pacientes.',
   chat: {
     caption: 'Con la agenda conectada',
     messages: [
@@ -185,7 +185,7 @@ const clinicas: Rubro = {
       title: 'Veterinarias: la urgencia de las dos de la mañana',
       paragraphs: [
         'El asistente [contesta a cualquier hora](/servicios/atencion-automatica-whatsapp), mientras el servicio y tu WhatsApp estén conectados. En una veterinaria eso también es un riesgo: alguien desesperado escribe de madrugada, recibe una respuesta y cree que hay un veterinario del otro lado. Si no tenés guardia, la respuesta lo tiene que decir en la primera línea y dar adónde ir.',
-        'Derivar deja la conversación en Necesita humano. Incluí en la respuesta el teléfono de la guardia que designó tu equipo para que el dueño pueda llamar aunque la recepción esté cerrada.',
+        'Derivar deja la conversación en Necesita atención. Incluí en la respuesta el teléfono de la guardia que designó tu equipo para que el dueño pueda llamar aunque la recepción esté cerrada.',
       ],
       caption: 'Una derivación a una persona, sin conexión',
       messages: [
@@ -195,7 +195,7 @@ const clinicas: Rubro = {
       ],
       result: {
         label: 'Pasó a una persona',
-        detail: 'La conversación queda en Necesita humano y el asistente deja de responder en ese chat.',
+        detail: 'La conversación queda en Necesita atención y el asistente deja de responder en ese chat.',
       },
     },
     {
@@ -214,7 +214,7 @@ const clinicas: Rubro = {
         },
         {
           items: [
-            'Dónde vive tu agenda. Si está en un sistema, vemos si deja leer y escribir. Si está en un cuaderno, todavía no hay qué conectar: arrancás con el asistente juntando pedidos.',
+            'Dónde llevás la agenda. Si hoy usás un cuaderno, podés configurar Turnos en Atende. Si usás otro sistema, revisamos si permite leer y guardar turnos.',
             'El número de guardia o el texto exacto para una urgencia.',
             'Quién revisa las conversaciones marcadas para recepción en cada turno.',
           ],
@@ -245,7 +245,7 @@ const clinicas: Rubro = {
         },
         {
           title: 'Cuando recepción quiere seguir',
-          text: 'Contestar desde la bandeja no frena al asistente. Hay que marcar el chat como Necesita humano. Ese chat se cierra después de un período sin mensajes y, si vuelve a escribir, responde el asistente.',
+          text: 'Contestar desde la bandeja no frena al asistente. Usá «Atender yo». Ese chat se cierra después de un período sin mensajes y, si vuelve a escribir, responde el asistente.',
         },
       ],
     },
@@ -257,7 +257,7 @@ const clinicas: Rubro = {
     },
     {
       q: '¿Qué pasa si un paciente pregunta por síntomas o medicación?',
-      a: 'Se configura para no responder consultas clínicas: las pasa a una persona y la conversación queda marcada como Necesita humano. Si es una urgencia, da el número de guardia o emergencias que definiste, para que la persona tenga un canal de atención directa.',
+      a: 'Se configura para no responder consultas clínicas: las pasa a una persona y la conversación queda marcada como Necesita atención. Si es una urgencia, da el número de guardia o emergencias que definiste, para que la persona tenga un canal de atención directa.',
     },
     {
       q: '¿Sirve para un consultorio con varios profesionales o sedes?',
@@ -281,7 +281,7 @@ const clinicas: Rubro = {
       'Si la agenda acepta el cambio, el horario nuevo queda asignado y el anterior vuelve a estar disponible.',
       'Si otra persona ya tomó el horario nuevo, el paciente conserva su turno hasta que elija otra opción.',
     ],
-    demoLabel: 'Pedir una demo para mi consultorio',
+    demoLabel: 'Pedir una demo de turnos',
     context: 'Hola, quiero consultar si pueden conectar mi agenda para reprogramar turnos sin perder el anterior cuando el nuevo horario se ocupa.',
   },
   hub: {
@@ -298,15 +298,15 @@ const peluquerias: Rubro = {
   title: 'WhatsApp para peluquerías, estética y gimnasios: turnos y cupos',
   description:
     'Conectado a tu agenda, Atende reserva el lugar según duración del servicio y profesional, o el cupo de la clase. La seña la confirma tu equipo.',
-  updated: '2026-11-18',
+  updated: '2026-12-11',
   h1: {
-    before: 'WhatsApp para peluquerías y gimnasios que',
-    accent: 'reserva el lugar en la agenda.',
+    before: 'Reservá turnos por WhatsApp',
+    accent: 'mientras atendés.',
   },
   lede:
-    'Atende reserva corte y color con la profesional que pidió tu clienta. Para ofrecerle un horario que alcance para ambos servicios, conectamos a pedido la agenda donde organizás tu salón.',
+    'Con tu agenda conectada, Atende reserva corte y color con la profesional que pidió tu clienta. También podés configurar tus servicios y horarios en Turnos.',
   supervision:
-    'Si vendés clases, hace lo mismo con los cupos. Vos ves toda la conversación desde el celular, en la bandeja de tu equipo.',
+    'Tu equipo sigue el chat desde la bandeja. Si vendés clases, revisamos cómo conectar tu sistema de cupos.',
   chat: {
     caption: 'Con la agenda conectada',
     messages: [
@@ -394,7 +394,7 @@ const peluquerias: Rubro = {
             'Quién hace qué: no todas hacen color ni todas hacen uñas.',
             'Qué servicios piden seña, de cuánto y a qué alias.',
             'Hasta cuándo se cancela o se mueve un turno sin perder la seña.',
-            'Dónde está tu agenda. Si es un cuaderno, no hay nada que conectar: arrancás con el asistente juntando pedidos.',
+            'Dónde llevás la agenda. Si usás un cuaderno, podés pasar tus horarios y servicios a Turnos en Atende.',
           ],
         },
         {
@@ -427,7 +427,7 @@ const peluquerias: Rubro = {
         },
         {
           title: 'La clienta enojada',
-          text: 'Si alguien reclama por un color, marcá el chat como Necesita humano. Contestar desde la bandeja no alcanza: el asistente seguiría respondiendo.',
+          text: 'Si alguien reclama por un color, elegí «Atender yo». Contestar desde la bandeja no alcanza: el asistente seguiría respondiendo.',
         },
       ],
     },
@@ -467,7 +467,7 @@ const peluquerias: Rubro = {
       'La agenda descarta el hueco corto y ofrece un horario que alcanza para los dos servicios.',
       'Al elegirlo, el turno ocupa todo el bloque de esa profesional. Si requiere seña, el equipo verifica la transferencia.',
     ],
-    demoLabel: 'Pedir una demo para mi salón',
+    demoLabel: 'Pedir una demo de turnos',
     context: 'Hola, quiero consultar si Atende puede reservar según la duración del servicio y la agenda de cada profesional de mi salón.',
   },
   hub: {
@@ -484,13 +484,13 @@ const restaurantes: Rubro = {
   title: 'Chatbot para restaurantes y hoteles: reservas por WhatsApp',
   description:
     'Conectado a tu sistema de reservas, Atende toma la mesa o la habitación por WhatsApp: personas, turno, fechas. No lo reemplaza, y los grupos pasan a tu equipo.',
-  updated: '2026-11-18',
+  updated: '2026-12-11',
   h1: {
-    before: 'Chatbot para restaurantes y hoteles que',
-    accent: 'toma la reserva.',
+    before: 'Tomá reservas por WhatsApp',
+    accent: 'incluso después del cierre.',
   },
   lede:
-    'Atende reserva una mesa para el segundo turno o una habitación para dos noches. Lee la disponibilidad en tu sistema de reservas y confirma por WhatsApp cuando la reserva queda cargada. Armamos esa conexión a pedido.',
+    'Conectado a tu sistema de reservas, Atende busca lugar para una mesa o una estadía y confirma la reserva cuando queda cargada. Armamos la conexión a pedido.',
   supervision:
     'Los grupos, las alergias y los reclamos pasan a tu equipo, que ve toda la conversación en la bandeja.',
   chat: {
@@ -559,7 +559,7 @@ const restaurantes: Rubro = {
       kind: 'table',
       id: 'problemas',
       title: 'Los mensajes que arman problema un sábado a la noche',
-      intro: 'Acá se ve si la configuración está bien hecha. Probá estos casos en el chat de prueba de tu espacio, gratis y antes de elegir un plan. Una vez conectado el número, el asistente responde a todos.',
+      intro: 'Probá las respuestas gratis en el panel antes de elegir un plan. Para comprobar una reserva, coordiná la prueba con tu equipo. Las herramientas conectadas pueden realizar acciones reales.',
       caption: 'Mensajes problemáticos, por qué lo son y qué conviene que haga el asistente',
       columns: ['El mensaje', 'El problema', 'Qué conviene que haga'],
       rows: [
@@ -609,7 +609,7 @@ const restaurantes: Rubro = {
         { title: 'Ubicaciones', text: 'Si un huésped te manda su ubicación, no llega. Al revés sí: el asistente pasa tu dirección y cómo llegar como texto, si lo cargaste.' },
         { title: '“Llegamos tarde” por audio', text: 'La nota de voz aparece en la bandeja. Si hay transcripción y el asistente está activo, puede pedir el horario de llegada y derivar al encargado si la demora supera la tolerancia que definiste.' },
         { title: 'Cobrar', text: 'Atende no cobra ni confirma transferencias. Pasa los datos que cargaste y la seña la acredita tu equipo.' },
-        { title: 'Un reclamo durante la estadía', text: 'Marcá el chat como Necesita humano, porque responder desde la bandeja no frena al asistente. Se cierra después de un período sin mensajes y, si vuelve a escribir, contesta el asistente.' },
+        { title: 'Un reclamo durante la estadía', text: 'Elegí «Atender yo», porque responder desde la bandeja no frena al asistente. Se cierra después de un período sin mensajes y, si vuelve a escribir, contesta el asistente.' },
       ],
     },
   ],
@@ -649,7 +649,7 @@ const restaurantes: Rubro = {
       'La primera reserva aceptada queda en el sistema con su turno de cena o sus fechas de estadía.',
       'Cuando llega la segunda consulta, se revisa la disponibilidad y se ofrece otra opción si el lugar se ocupó.',
     ],
-    demoLabel: 'Pedir una demo para mi local',
+    demoLabel: 'Pedir una demo de reservas',
     context: 'Hola, quiero consultar cómo conectar mi sistema de reservas para ofrecer otro horario o fecha cuando se ocupa la última plaza.',
   },
   hub: {
@@ -666,15 +666,15 @@ const comercios: Rubro = {
   title: 'Stock y pedidos por WhatsApp para comercios y distribuidoras',
   description:
     'Conectado a tu stock y tu lista de precios, Atende consulta disponibilidad y registra el pedido por WhatsApp, con mínimos y zonas. Hay arranque sin ERP.',
-  updated: '2026-11-18',
+  updated: '2026-12-11',
   h1: {
-    before: 'WhatsApp para distribuidoras que',
-    accent: 'consulta el stock y registra el pedido.',
+    before: 'Consultá stock y tomá pedidos',
+    accent: 'por WhatsApp.',
   },
   lede:
-    'Con una conexión a pedido a tu sistema de gestión, Atende consulta el stock, aplica la lista mayorista de cada cliente y registra el pedido que entra por WhatsApp. Tu depósito recibe productos y cantidades en el sistema que ya usa.',
+    'Conectado a tu sistema de gestión, Atende consulta el stock y registra el pedido con la lista de cada cliente. Tu equipo ve los productos y las cantidades sin volver a cargarlos.',
   supervision:
-    'Tu equipo ve toda la conversación en la bandeja, y si no tenés ERP hay un [arranque sin sistema](#sin-erp).',
+    'Tu equipo supervisa desde la bandeja. También podés [empezar con una planilla](#sin-erp).',
   chat: {
     caption: 'Con stock y lista de precios conectados',
     messages: [
@@ -751,7 +751,7 @@ const comercios: Rubro = {
         },
         {
           title: 'Después, una planilla ordenada',
-          text: 'Una hoja con código, producto, stock y precio da una base para armar la conexión. Nuestra [demo de concesionaria](/casos-de-uso/concesionarias-e-inmobiliarias) trabaja así, sobre Google Sheets. El trabajo real es mantenerla al día.',
+          text: 'Conectá Google Sheets desde el panel. El asistente consulta producto, stock y precio. Si le das permiso para anotar, registra cada pedido en una fila. Tu equipo mantiene al día las existencias.',
         },
         {
           title: 'Por último, tu sistema de gestión',
@@ -828,7 +828,7 @@ const comercios: Rubro = {
   faq: [
     {
       q: '¿Puedo empezar sin ERP ni sistema de stock?',
-      a: 'Sí. Sin conexión, el asistente junta productos, cantidades y forma de entrega, y tu equipo confirma stock y precio. Cuando tengas una planilla ordenada o un sistema que deje leer y escribir, se arma la conexión a pedido.',
+      a: 'Sí. Sin conexión, el asistente junta productos, cantidades y forma de entrega, y tu equipo confirma stock y precio. Si conectás Google Sheets y le das permiso para anotar, el asistente puede registrar cada pedido en una fila.',
     },
     {
       q: '¿Cómo sabe qué lista de precios le toca a cada cliente?',
@@ -882,21 +882,21 @@ const concesionarias: Rubro = {
   title: 'Chatbot de WhatsApp para concesionarias e inmobiliarias',
   description:
     'Conectado a tu stock y tu agenda, Atende cotiza, calcula cuotas, registra al interesado y reserva la visita. Mirá la demo de motos y qué se arma a pedido.',
-  updated: '2026-11-18',
+  updated: '2026-12-11',
   h1: {
-    before: 'WhatsApp para concesionarias e inmobiliarias que',
-    accent: 'cotiza y registra al interesado.',
+    before: 'Cotizá por WhatsApp',
+    accent: 'y registrá al interesado.',
   },
   lede:
-    'Conectado a tu stock y a tus planes, Atende busca la unidad, calcula la cuota y anota al interesado. Para reservar una visita a una propiedad hace falta conectar también la agenda del corredor. Definimos el alcance con tu negocio.',
+    'Conectado a tu stock y a tus planes de financiación, Atende busca la unidad y calcula las cuotas. Con la agenda del corredor conectada también puede reservar una visita.',
   supervision:
-    'Tenemos una demo de concesionaria de motos que hace hoy las tres primeras tareas. Es una demo, no un cliente. El vendedor ve toda la conversación en la bandeja y cierra la operación.',
+    'En la demo de motos, el interesado queda registrado en Google Sheets. Tu vendedor ve el chat y sigue la negociación.',
   chat: {
     caption: 'Basado en nuestra demo de concesionaria de motos',
     messages: [
-      { from: 'them', text: 'Hola, ¿tienen la 110 en rojo? ¿Cuánto queda en 12 cuotas?' },
-      { from: 'us', text: 'Sí, hay en rojo. En 12 cuotas queda en [cuota según tu planilla], con patente y gastos. Es un valor estimado.' },
-      { from: 'them', text: 'Me interesa. Soy Nico' },
+      { from: 'them', text: 'Hola, ¿tienen la 110 en rojo? ¿Se puede pagar en 12 cuotas?' },
+      { from: 'us', text: 'Sí, hay en rojo y tenés un plan de 12 cuotas. ¿Querés que te anote para que te llame un vendedor?' },
+      { from: 'them', text: 'Sí, anotame. Soy Nico' },
       { from: 'us', text: 'Listo Nico, te anoté como interesado en la 110 roja en 12 cuotas.' },
     ],
     result: {
@@ -1026,7 +1026,7 @@ const concesionarias: Rubro = {
         { title: 'Precios que cambian', text: 'Una lista vieja en las preguntas frecuentes te compromete. Lo que cambia seguido se lee del sistema, y la cuota siempre se presenta como estimada.' },
         { title: 'Fotos del stock o de la cartera', text: 'Subís fotos y videos a la biblioteca y el asistente los manda; eso no necesita conexión. La biblioteca tiene un tope por espacio, así que alcanza para lo que más se consulta, no para toda la cartera. Fichas en PDF no manda.' },
         { title: 'El usado por foto y la ubicación', text: 'Tu vendedor ve las fotos del usado en la bandeja y se ocupa de la tasación. El asistente puede usar la transcripción disponible de una nota de voz. Pedí una dirección escrita si necesitás ubicar la unidad.' },
-        { title: 'Cuando el vendedor quiere seguir', text: 'Responder desde la bandeja no frena al asistente. Hay que marcar el chat como Necesita humano, sobre todo si está negociando.' },
+        { title: 'Cuando el vendedor quiere seguir', text: 'Responder desde la bandeja no frena al asistente. Usá «Atender yo», sobre todo si está negociando.' },
       ],
     },
   ],
@@ -1083,15 +1083,15 @@ const profesionales: Rubro = {
   title: 'WhatsApp para abogados y contadores que filtra consultas',
   description:
     'Conectado a tu CRM, Atende filtra cada consulta por tema y urgencia y la registra para el profesional. Se configura para no asesorar: eso queda en tu estudio.',
-  updated: '2026-11-18',
+  updated: '2026-12-11',
   h1: {
-    before: 'WhatsApp para abogados y contadores que',
-    accent: 'filtra la consulta y la registra.',
+    before: 'Clasificá las consultas',
+    accent: 'y registralas en tu CRM.',
   },
   lede:
-    'Conectado a tu CRM, Atende registra la materia de la consulta, el plazo que informa quien escribe y cuándo prefiere que lo contacten. La conexión se arma a pedido según los campos que usa tu estudio.',
+    'Atende pregunta por WhatsApp el motivo, el plazo y el horario de contacto. Conectado al CRM de tu estudio, registra esos datos en la ficha del interesado.',
   supervision:
-    'Se configura para no asesorar: ordena la consulta y tu equipo la toma desde la bandeja, donde ve toda la conversación.',
+    'Tu equipo revisa el caso en la bandeja y se ocupa del asesoramiento.',
   chat: {
     caption: 'Con el CRM del estudio conectado',
     messages: [
@@ -1108,7 +1108,7 @@ const profesionales: Rubro = {
     },
   },
   fallback:
-    'Sin conexión, el filtro funciona igual, pero el resultado queda en la conversación: el asistente la marca como Necesita humano y tu equipo le pone etiqueta y responsable. Sus notas son memoria interna y no se ven en ninguna pantalla, así que pedile que escriba el resumen en el chat.',
+    'Sin conexión, el filtro funciona igual, pero el resultado queda en la conversación: el asistente la marca como Necesita atención y tu equipo le pone etiqueta y responsable. Sus notas son memoria interna y no se ven en ninguna pantalla, así que pedile que escriba el resumen en el chat.',
   blocks: [
     {
       kind: 'compare',
@@ -1181,7 +1181,7 @@ const profesionales: Rubro = {
         { title: 'La carta documento en PDF', text: 'El documento queda disponible en la bandeja para el profesional. El asistente no interpreta el escrito ni deduce plazos de una foto. Acordá por dónde recibir documentación confidencial.' },
         { title: '“¿Cuánto me cobrás?”', text: 'El asistente dice solo lo que decidiste publicar: el valor de la consulta, que la primera no tiene costo, o que los honorarios los habla el profesional. Nunca estima el costo de un caso.' },
         { title: 'Vencimientos que cambian', text: 'Un estudio contable recibe la misma pregunta en cada vencimiento. Si cargás fechas en las preguntas frecuentes, alguien tiene que actualizarlas cada mes; si no, mejor que pase a una persona.' },
-        { title: 'Cuando el profesional toma el caso', text: 'Contestar desde la bandeja no frena al asistente. Marcá el chat como Necesita humano. Se cierra después de un período sin mensajes y, si vuelve a escribir, responde el asistente.' },
+        { title: 'Cuando el profesional toma el caso', text: 'Contestar desde la bandeja no frena al asistente. Elegí «Atender yo». Se cierra después de un período sin mensajes y, si vuelve a escribir, responde el asistente.' },
       ],
     },
     {

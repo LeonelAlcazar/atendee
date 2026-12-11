@@ -3,6 +3,8 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { ArrowRight, Pause, Play } from 'lucide-react';
+import { Button } from '@/components/ui/Button';
+import { buildDemoLink, demoFormId } from '@/lib/leads';
 import { TaskTicket } from '@/components/ui/TaskTicket';
 
 export type ShowcaseItem = {
@@ -19,6 +21,8 @@ type Props = {
   items: readonly ShowcaseItem[];
   labels: { tablist: string; pause: string; play: string; linkPrefix: string };
   compact?: boolean;
+  initialSlug?: string;
+  onChoose?: (slug: string) => void;
 };
 
 const at = (ms: number) => ({ '--at': ms }) as React.CSSProperties;
@@ -31,31 +35,43 @@ const layouts = {
     selected: 'bg-ink text-white lg:bg-transparent lg:text-ink',
     idle: 'bg-surface text-muted hover:text-ink lg:bg-transparent lg:text-faint',
     card: 'relative grid rounded-4xl bg-surface shadow-card',
-    panel: 'col-start-1 row-start-1 flex min-h-[25rem] flex-col p-5 pt-12 transition-opacity duration-300 sm:p-8 sm:pt-14 lg:min-h-[28rem] lg:p-10 lg:pt-16',
+    panel:
+      'col-start-1 row-start-1 flex min-h-[25rem] flex-col p-5 pt-12 transition-opacity duration-300 sm:p-8 sm:pt-14 lg:min-h-[28rem] lg:p-10 lg:pt-16',
     chat: 'mt-4 flex flex-1 flex-col justify-center gap-2.5 text-[1.0625rem] leading-snug lg:mt-0 lg:text-lg',
-    link: 'mt-5 pr-14',
+    link: 'mt-4 flex flex-wrap items-center gap-x-5 pr-12',
   },
   compact: {
     root: 'grid min-w-0 gap-3 rounded-4xl bg-forest p-3.5 shadow-float sm:p-5',
-    tabs: 'grid grid-cols-2 gap-1.5 min-[360px]:grid-cols-3 sm:gap-2',
+    tabs: 'grid grid-cols-2 gap-1.5 min-[440px]:grid-cols-3 sm:gap-2',
     tab: 'min-h-11 min-w-0 rounded-full px-1.5 py-1 text-center text-xs font-semibold focus-visible:outline-white sm:text-sm',
     selected: 'bg-white text-forest',
     idle: 'bg-white/10 text-white hover:bg-white/20',
     card: 'grid min-w-0 rounded-[1.35rem] bg-forest-tint text-ink',
     panel: 'col-start-1 row-start-1 flex min-w-0 flex-col p-3.5 sm:p-5',
     chat: 'flex flex-1 flex-col justify-center gap-2.5 text-[0.9375rem] leading-snug sm:text-base',
-    link: 'mt-2',
+    link: 'mt-2 flex flex-wrap items-center gap-x-4',
   },
 } as const;
 
 // One rubro at a time: the message comes in, the task ends done. Every panel is
 // in the server HTML. The full layout can advance while it is on screen.
-export function RubroShowcase({ items, labels, compact = false }: Props) {
+export function RubroShowcase({
+  items,
+  labels,
+  compact = false,
+  initialSlug,
+  onChoose,
+}: Props) {
   const layout = compact ? layouts.compact : layouts.full;
   const id = React.useId();
   const rootRef = React.useRef<HTMLDivElement>(null);
   const tabRefs = React.useRef<(HTMLButtonElement | null)[]>([]);
-  const [active, setActive] = React.useState(0);
+  const [active, setActive] = React.useState(() =>
+    Math.max(
+      0,
+      items.findIndex((item) => item.slug === initialSlug),
+    ),
+  );
   const [motion, setMotion] = React.useState(false);
   const [inView, setInView] = React.useState(false);
   const [stopped, setStopped] = React.useState(false);
@@ -74,10 +90,9 @@ export function RubroShowcase({ items, labels, compact = false }: Props) {
     if (compact) return;
     const root = rootRef.current;
     if (!root || !('IntersectionObserver' in window)) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => setInView(entry.isIntersecting),
-      { threshold: 0.45 },
-    );
+    const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), {
+      threshold: 0.45,
+    });
     observer.observe(root);
     return () => observer.disconnect();
   }, [compact]);
@@ -124,12 +139,7 @@ export function RubroShowcase({ items, labels, compact = false }: Props) {
       data-paused={held}
       className={layout.root}
     >
-      <div
-        role="tablist"
-        aria-label={labels.tablist}
-        onKeyDown={onKeyDown}
-        className={layout.tabs}
-      >
+      <div role="tablist" aria-label={labels.tablist} onKeyDown={onKeyDown} className={layout.tabs}>
         {items.map((item, index) => {
           const selected = index === active;
           return (
@@ -192,7 +202,9 @@ export function RubroShowcase({ items, labels, compact = false }: Props) {
               data-active={selected}
               className={`${layout.panel} ${selected ? '' : 'invisible opacity-0'}`}
             >
-              {!compact && <p className="text-sm font-semibold text-muted lg:hidden">{item.name}</p>}
+              {!compact && (
+                <p className="text-sm font-semibold text-muted lg:hidden">{item.name}</p>
+              )}
               <div className={layout.chat}>
                 <p
                   className="seq max-w-[88%] self-start rounded-3xl rounded-bl-md bg-bg px-4 py-2.5 sm:max-w-[75%] lg:px-5 lg:py-3"
@@ -216,14 +228,37 @@ export function RubroShowcase({ items, labels, compact = false }: Props) {
                   style={at(1900)}
                 />
               </div>
-              <Link
-                href={`/casos-de-uso/${item.slug}`}
-                aria-label={compact ? `Ver el caso de ${item.name.toLowerCase()}` : undefined}
-                className={`${layout.link} inline-flex min-h-11 items-center gap-1.5 self-start text-[0.9375rem] font-semibold text-coral-strong underline-offset-4 hover:underline`}
-              >
-                {compact ? 'Ver el caso' : `${labels.linkPrefix} ${item.name.charAt(0).toLowerCase()}${item.name.slice(1)}`}
-                <ArrowRight size={16} aria-hidden="true" />
-              </Link>
+              <div className={layout.link}>
+                {!compact && (
+                  <Button
+                    href={buildDemoLink(item.slug)}
+                    data-cta={`showcase-${item.slug}-demo`}
+                    variant="dark"
+                  >
+                    Pedí una demo
+                  </Button>
+                )}
+                {compact && onChoose && (
+                  <a
+                    href={`#${demoFormId}`}
+                    data-cta="demo-form-link"
+                    className="inline-flex min-h-11 items-center text-[0.9375rem] font-semibold text-forest hover:underline"
+                    onClick={() => onChoose(item.slug)}
+                  >
+                    Usar esta tarea
+                  </a>
+                )}
+                <Link
+                  href={`/casos-de-uso/${item.slug}`}
+                  aria-label={compact ? `Ver el caso de ${item.name.toLowerCase()}` : undefined}
+                  className={`inline-flex min-h-11 items-center gap-1.5 self-start text-[0.9375rem] font-semibold text-coral-strong underline-offset-4 hover:underline`}
+                >
+                  {compact
+                    ? 'Ver el caso'
+                    : `${labels.linkPrefix} ${item.name.charAt(0).toLowerCase()}${item.name.slice(1)}`}
+                  <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+              </div>
             </div>
           );
         })}

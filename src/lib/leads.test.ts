@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   buildDemoLink,
   buildLeadMessage,
+  demoHrefForPath,
   demoSystems,
   demoTasks,
   demoVolumes,
@@ -18,7 +19,7 @@ describe('qualified sales inquiry', () => {
       [
         'Hola, quiero pedir una demo de Atende para mi negocio.',
         'Negocio: Mi comercio',
-        `Tarea que quiero sacarme de encima: ${demoTasks[2]}`,
+        `Quiero automatizar: ${demoTasks[2]}`,
         'Origen: atende.com.ar/demo',
       ].join('\n'),
     );
@@ -49,7 +50,7 @@ describe('qualified sales inquiry', () => {
     expect(url.searchParams.get('text')).toBe(message);
     expect(message).toContain('Negocio: Muñoz & Hijos\n');
     expect(message).toContain(
-      'Tarea que quiero sacarme de encima: Consultar stock y registrar pedidos\n',
+      'Quiero automatizar: Consultar stock y registrar pedidos\n',
     );
     expect(message).toContain('Hoy la llevo en: Una planilla\n');
     expect(message).toContain('Equipo de 3 personas.');
@@ -125,7 +126,7 @@ describe('demo source context', () => {
       source: 'restaurantes-y-hoteles',
     });
     expect(message).toContain(
-      `Tarea que quiero sacarme de encima: ${demoTasks[5]}`,
+      `Quiero automatizar: ${demoTasks[5]}`,
     );
     expect(message).toContain(
       'Referencia: atende.com.ar/casos-de-uso/restaurantes-y-hoteles',
@@ -187,5 +188,23 @@ describe('demo source context', () => {
         new URLSearchParams('desde=precios&rubro=restaurantes-y-hoteles'),
       ),
     ).toEqual({ source: 'precios', path: '/precios' });
+  });
+});
+
+describe('shared demo links', () => {
+  it('keeps an explicit choice and avoids inferring a task from an unrelated URL', () => {
+    for (const { slug } of rubros)
+      expect(demoHrefForPath(`/casos-de-uso/${slug}`)).toBe(buildDemoLink(slug));
+    expect(demoHrefForPath('/servicios/ventas-whatsapp')).toBe('/demo?desde=ventas-whatsapp');
+    expect(demoHrefForPath('/blog/ventas-whatsapp')).toBe('/demo');
+    expect(demoHrefForPath('/demo')).toBe('#demo-a-medida');
+  });
+
+  it('requests a quote for pricing referrals and keeps the actual selected task', () => {
+    expect(demoHrefForPath('/precios')).toBe('/demo?desde=precios');
+    const message = buildLeadMessage({ company: 'Local', task: demoTasks[1], source: 'precios' });
+    expect(message).toContain('presupuesto');
+    expect(message).toContain(demoTasks[1]);
+    expect(message).toContain('Referencia: atende.com.ar/precios');
   });
 });

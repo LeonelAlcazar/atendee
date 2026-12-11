@@ -258,15 +258,6 @@
   }
 }
 
-@keyframes drift {
-  from {
-    transform: translate3d(var(--drift-from, 0%), 0, 0);
-  }
-  to {
-    transform: translate3d(var(--drift-to, -10%), 0, 0);
-  }
-}
-
 @media (prefers-reduced-motion: no-preference) {
   [data-advanced='true'] > .hero-action {
     animation: seq-in 380ms var(--ease-smooth);
@@ -282,15 +273,6 @@
     animation-play-state: paused;
   }
 
-  /* Rows that slide with the scroll. The reader drives them, so nothing moves
-     on its own. Browsers without scroll timelines show the rows still. */
-  @supports (animation-timeline: view()) {
-    .drift {
-      animation: drift 1ms linear both;
-      animation-timeline: view();
-      animation-range: entry 0% exit 100%;
-    }
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

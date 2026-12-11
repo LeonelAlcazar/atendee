@@ -45,8 +45,8 @@ export function createLlmsTxt(posts: BlogPost[]) {
     [
       `Límites:`,
       `- Con la IA activa, el asistente responde las notas de voz a partir de la transcripción disponible. Responde audios y mensajes de texto a cualquier hora mientras el servicio y el WhatsApp del negocio estén conectados. La bandeja recibe fotos, videos, documentos y stickers de chats individuales. Para interpretar imágenes y documentos interviene el equipo.`,
-      `- Cada espacio tiene un chat de prueba para probar el asistente gratis antes de elegir un plan, sin usar las respuestas del plan. Las herramientas conectadas pueden ejecutar acciones reales.`,
-      `- Responder desde la bandeja no pausa al asistente. Lo pausa marcar la conversación como Necesita humano, mientras ese estado siga activo. También se puede apagar el asistente en todo el espacio.`,
+      `- Cada espacio tiene un chat de prueba para probar el asistente gratis antes de elegir un plan, sin usar las respuestas del plan. El chat de prueba consulta planillas sin escribir filas y no reserva turnos. Otras herramientas conectadas pueden ejecutar acciones reales.`,
+      `- Responder desde la bandeja no pausa al asistente. Elegí «Atender yo» para pausarlo en ese chat. El estado pasa a Necesita atención. También se puede apagar el asistente en todo el espacio.`,
       `- El equipo puede programar textos recurrentes desde Contactos. Un aviso por un evento, como un pedido listo, necesita que el sistema del negocio lo dispare con la integración habilitada. El asistente no decide iniciar seguimientos.`,
       `- Los planes vigentes y sus precios están en ${site.url}/precios, sin crear una cuenta. La conexión a pedido se cotiza para cada negocio.`,
     ].join('\n'),

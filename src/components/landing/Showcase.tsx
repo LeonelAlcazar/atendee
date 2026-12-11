@@ -1,8 +1,6 @@
 import { landing } from '@/content/landing';
 import { RubroShowcase } from './RubroShowcase';
 
-// The answer to the flood: for each rubro, the message that comes in and the
-// task that ends done.
 export function Showcase() {
   const { showcase } = landing;
 

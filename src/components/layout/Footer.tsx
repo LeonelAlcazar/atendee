@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Button } from '@/components/ui/Button';
+import { DemoLink } from './DemoLink';
 import { Wordmark } from '@/components/ui/Wordmark';
 import { MetaPixelPreferences } from '@/components/MetaPixelPreferences';
 import { SignupLink } from '@/components/links/SignupLink';
@@ -67,15 +67,7 @@ export function Footer() {
               {shortDefinition}
             </p>
           </div>
-          <Button
-            href="/demo"
-            data-cta="footer-demo"
-            variant="dark"
-            size="md"
-            className="self-start md:self-auto"
-          >
-            Pedí una demo
-          </Button>
+          <DemoLink footer />
         </div>
 
         <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 text-sm md:mt-16 lg:grid-cols-4">

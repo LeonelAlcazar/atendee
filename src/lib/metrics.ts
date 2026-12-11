@@ -138,7 +138,9 @@ export function linkMetric(
     if (
       url.pathname === '/empezar' &&
       (placement === 'footer-signup' ||
-        (page === 'home' && placement === 'hero-signup'))
+        (page === 'home' && placement === 'hero-signup') ||
+        (page === 'demo' && placement === 'demo-trial') ||
+        (page === 'pricing' && (placement === 'pricing-trial' || placement === 'pricing-estimate-trial')))
     )
       metric = 'to_signup';
   } else if (

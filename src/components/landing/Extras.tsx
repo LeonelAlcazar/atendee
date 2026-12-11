@@ -28,21 +28,26 @@ export function Extras() {
         <div className="mt-8 grid gap-4 md:mt-12 md:grid-cols-3 md:gap-5">
           <article className={tile}>
             <div className={stage} aria-hidden="true">
-              <p className="flex flex-wrap gap-2">
-                <span className={chip}>
-                  <Repeat size={14} />
-                  {extras.recurring.rule}
+              <p className="flex w-fit max-w-[90%] items-center gap-3 rounded-[1.25rem] rounded-bl-md bg-surface py-2 pl-2 pr-4 shadow-card">
+                <span className="grid size-9 shrink-0 place-items-center rounded-full bg-ink text-white">
+                  <Play size={14} fill="currentColor" />
                 </span>
-                <span className={chip}>
-                  <TagIcon size={14} />
-                  {extras.recurring.audience}
+                <span className="flex h-7 items-center gap-[3px]">
+                  {wave.map((height, index) => (
+                    <span
+                      key={index}
+                      className={`w-[3px] rounded-full ${index < 6 ? 'bg-ink' : 'bg-ink/25'}`}
+                      style={{ height }}
+                    />
+                  ))}
                 </span>
+                <span className="text-xs tabular-nums text-muted">{extras.voice.length}</span>
               </p>
-              <p className={sent}>{extras.recurring.sample}</p>
+              <p className={sent}>{extras.voice.sample}</p>
             </div>
             <div className={copy}>
-              <h3 className="text-title">{extras.recurring.title}</h3>
-              <p className="mt-2 leading-relaxed text-muted">{extras.recurring.text}</p>
+              <h3 className="text-title">{extras.voice.title}</h3>
+              <p className="mt-2 leading-relaxed text-muted">{extras.voice.text}</p>
             </div>
           </article>
 
@@ -65,26 +70,21 @@ export function Extras() {
 
           <article className={tile}>
             <div className={stage} aria-hidden="true">
-              <p className="flex w-fit max-w-[90%] items-center gap-3 rounded-[1.25rem] rounded-bl-md bg-surface py-2 pl-2 pr-4 shadow-card">
-                <span className="grid size-9 shrink-0 place-items-center rounded-full bg-ink text-white">
-                  <Play size={14} fill="currentColor" />
+              <p className="flex flex-wrap gap-2">
+                <span className={chip}>
+                  <Repeat size={14} />
+                  {extras.recurring.rule}
                 </span>
-                <span className="flex h-7 items-center gap-[3px]">
-                  {wave.map((height, index) => (
-                    <span
-                      key={index}
-                      className={`w-[3px] rounded-full ${index < 6 ? 'bg-ink' : 'bg-ink/25'}`}
-                      style={{ height }}
-                    />
-                  ))}
+                <span className={chip}>
+                  <TagIcon size={14} />
+                  {extras.recurring.audience}
                 </span>
-                <span className="text-xs tabular-nums text-muted">{extras.voice.length}</span>
               </p>
-              <p className={sent}>{extras.voice.sample}</p>
+              <p className={sent}>{extras.recurring.sample}</p>
             </div>
             <div className={copy}>
-              <h3 className="text-title">{extras.voice.title}</h3>
-              <p className="mt-2 leading-relaxed text-muted">{extras.voice.text}</p>
+              <h3 className="text-title">{extras.recurring.title}</h3>
+              <p className="mt-2 leading-relaxed text-muted">{extras.recurring.text}</p>
             </div>
           </article>
         </div>

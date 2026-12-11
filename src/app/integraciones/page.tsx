@@ -47,14 +47,14 @@ export default function IntegracionesPage() {
           <div>
             <SectionHeader
               level="h1"
-              eyebrow="Integraciones a pedido"
+              eyebrow="Integraciones"
               title={
                 <>
                   <span className="block">Reservá turnos y registrá pedidos</span>{' '}
                   <span className="block text-faint">en tu sistema desde WhatsApp.</span>
                 </>
               }
-              sub="Conectamos Atende a tu agenda, stock o CRM a pedido. El asistente consulta disponibilidad, registra lo que pidió tu cliente y le confirma el resultado que devuelve tu sistema. Tu equipo sigue el chat desde la bandeja."
+              sub="Configurá Turnos en tu espacio o conectá una planilla de Google Sheets para registrar pedidos. Tu equipo sigue el chat desde la bandeja."
             />
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Button
@@ -63,7 +63,7 @@ export default function IntegracionesPage() {
                 size="lg"
                 className="w-full sm:w-auto"
               >
-                Contanos qué sistema usás
+                Consultar por mi sistema
               </Button>
               <Button
                 href="#servidor-mcp"
@@ -75,8 +75,7 @@ export default function IntegracionesPage() {
               </Button>
             </div>
             <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted">
-              Hoy no hay conexiones listas para activar. Cada una se arma y se
-              cotiza para un negocio.
+              ¿Usás otro sistema? Revisamos si permite conectarse y cotizamos la integración a medida.
             </p>
           </div>
           <ChatScene
@@ -104,7 +103,7 @@ export default function IntegracionesPage() {
 
       <section className="py-12 md:py-18">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
-          <h2 className={heading}>Qué necesitamos de tu negocio</h2>
+          <h2 className={heading}>Para conectar otro sistema</h2>
           <div className="mt-8 grid gap-4 md:mt-12 md:gap-5 lg:grid-cols-3">
             {needs.map((need, index) => {
               const Icon = needIcons[index % needIcons.length];
@@ -137,7 +136,7 @@ export default function IntegracionesPage() {
 
       <section className="py-12 md:py-18">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
-          <h2 className={heading}>Cómo se arma, paso a paso</h2>
+          <h2 className={heading}>Cómo armamos una conexión a medida</h2>
           <StepCards steps={steps} columns={5} className="mt-8 md:mt-14" />
         </div>
       </section>

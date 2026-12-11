@@ -1,6 +1,6 @@
 import type { PublicPlan } from './public-plans';
 
-export type EstimatePlan = Pick<PublicPlan, 'name' | 'monthlyAgentResponseLimit' | 'automationAllowed'>;
+export type EstimatePlan = Pick<PublicPlan, 'name' | 'priceLabel' | 'monthlyAgentResponseLimit' | 'automationAllowed'>;
 
 export function estimateResponses(chats: number, replies: number, plans: EstimatePlan[]) {
   const total = chats * replies;

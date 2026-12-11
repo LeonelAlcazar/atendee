@@ -17,7 +17,7 @@ import {
   rubroByTopic,
 } from '../src/content/blog-topics.ts';
 import { guideRedirects } from '../next.config.ts';
-import { buildDemoLink, buildLeadMessage, demoFormId, demoTasks, getDemoContext } from '../src/lib/leads.ts';
+import { buildDemoLink, buildLeadMessage, demoFormId, demoHrefForPath, demoTasks, getDemoContext } from '../src/lib/leads.ts';
 import { linkMetric } from '../src/lib/metrics.ts';
 import { nextStepPath } from '../src/lib/blog-closing.ts';
 import { catalogSentence } from '../src/lib/pricing-copy.ts';
@@ -392,6 +392,11 @@ try {
         `${url}: missing sales CTA`,
       );
     }
+    for (const placement of ['header-demo', 'footer-demo', 'mobile-header-demo']) {
+      if (parsed.pathname === '/demo' && placement === 'mobile-header-demo') continue;
+      assert.equal($(`a[data-cta="${placement}"]`).attr('href'), demoHrefForPath(parsed.pathname),
+        `${url}: ${placement} preserves the page context`);
+    }
     const ids = $('[id]')
       .map((_, el) => $(el).attr('id'))
       .get();
@@ -510,12 +515,18 @@ try {
     /^Referencia: atende\.com\.ar\/precios$/m,
   );
   const demo = documents.get('/demo');
-  const demoHeroLinks = demo('main > section').first().find('a[href]');
-  const formLink = demoHeroLinks.eq(0).attr('href');
-  assert.equal(formLink, `#${demoFormId}`, '/demo: primary action opens the tailored demo form');
+  const demoHero = demo('main > section').first();
+  assert.equal(demoHero.find(`#${demoFormId} form button[type="submit"][value="whatsapp"]`).length, 1,
+    '/demo: the tailored demo form is in the first section');
+  assert.equal(demoHero.find('a[data-cta^="demo-assistant-"]').length, 0, '/demo: assistant stays secondary');
+  const exampleLinks = demoHero.find('[data-cta="demo-form-link"]');
+  assert.equal(exampleLinks.length, rubros.length, '/demo: every industry can fill the task');
+  const formLink = `#${demoFormId}`;
+  for (const link of exampleLinks.toArray())
+    assert.equal(demo(link).attr('href'), formLink, '/demo: example links stay on the form');
   const adLanding = `${origin}/demo?rubro=comercios-y-distribuidoras&utm_source=google&utm_medium=cpc`;
   assert.equal(linkMetric('demo', new URL(formLink, adLanding).href), null, '/demo: scroll is not a metric');
-  const assistantLink = demoHeroLinks.eq(1);
+  const assistantLink = demo('a[data-cta="demo-assistant-info"]');
   assert.equal(assistantLink.attr('data-cta'), 'demo-assistant-info', '/demo: assistant stays secondary');
   assert.equal(new URL(assistantLink.attr('href')).pathname, `/${site.onboardingWhatsApp}`);
   assert.equal(linkMetric('demo', assistantLink.attr('href'), 'demo-assistant-info'), 'direct_whatsapp');
@@ -585,7 +596,7 @@ try {
   );
   assert.equal(
     pricing('a[data-cta="pricing-plans"]').text().trim(),
-    'Continuar en la app →',
+    'Ver planes de mi espacio',
   );
   // The opening under the H1 comes from the catalog only.
   const opening = catalogSentence(catalogData, '2026-01-01').replace(
@@ -727,7 +738,15 @@ try {
   assert.equal(heroForm.find('input[name="ref"]').attr('value'), 'home-hero');
   const negocioField = heroForm.find('textarea[name="negocio"]');
   assert.equal(negocioField.attr('maxlength'), '600');
-  assert.ok(negocioField.attr('placeholder')?.startsWith('Contanos de tu negocio'), 'Hero field asks about the business');
+  assert.ok(negocioField.attr('placeholder')?.includes('turnos'), 'Hero shows a concrete business prompt');
+  assert.equal(negocioField.attr('required'), undefined, 'Signup works without describing a business');
+  for (const { slug } of rubros)
+    assert.equal(home(`[data-cta="showcase-${slug}-demo"]`).attr('href'), buildDemoLink(slug));
+  for (const [path, placement] of [['/demo', 'demo-trial'], ['/precios', 'pricing-trial']]) {
+    const href = documents.get(path)(`a[data-cta="${placement}"]`).attr('href');
+    assert.equal(href, buildSignupLink(signupRef(pageRef(path), 'trial')));
+    assert.equal(linkMetric(path === '/demo' ? 'demo' : 'pricing', href, placement), 'to_signup');
+  }
   assert.ok(
     normalize(negocioField.closest('label').text()).startsWith('Contanos de tu negocio'),
     'Hero field label',

@@ -180,7 +180,7 @@ export default async function PostPage({ params }: Props) {
                 size="lg"
                 className="w-full sm:w-auto"
               >
-                Empezá en la app
+                Probar mi asistente gratis
               </Button>
             </div>
           )}
@@ -352,14 +352,10 @@ export default async function PostPage({ params }: Props) {
                 />
                 <div className="relative">
                   <h2 className="blog-heading">
-                    Dejá que Atende termine esa tarea en tu WhatsApp.
+                    {rubro?.cta.title ?? '¿Qué querés automatizar por WhatsApp?'}
                   </h2>
                   <p className="mt-4 leading-relaxed text-white/75">
-                    Contanos qué tarea se repite y qué sistema usás. Conectado a tu
-                    agenda o a tu sistema, Atende reserva, cotiza o registra el
-                    pedido en la conversación, con tu equipo al tanto. Esa conexión
-                    se arma a pedido para tu negocio; sin ella, el asistente junta
-                    los datos y tu equipo confirma.
+                    {rubro?.cta.text ?? 'Conectado a tu agenda o a tu sistema, Atende reserva turnos y registra pedidos. En la demo vemos qué hace falta conectar y cuándo interviene tu equipo.'}
                   </p>
                   <Button
                     href={demoHref}
@@ -367,7 +363,7 @@ export default async function PostPage({ params }: Props) {
                     size="lg"
                     className="mt-8 w-full sm:w-auto"
                   >
-                    Pedí una demo
+                    {rubro?.cta.demoLabel ?? 'Pedí una demo'}
                   </Button>
                   {nextStepLink(true)}
                 </div>

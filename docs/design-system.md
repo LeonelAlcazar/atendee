@@ -162,10 +162,10 @@ text color, the dot in coral). There is no "A" badge anywhere.
   with an inline `--at` in milliseconds. The default state is the finished scene,
   so it is correct without JS and with reduced motion. A sequence plays once and
   ends in under five seconds.
-- `.drift` slides a row with the scroll. Anything that
+- Anything that
   advances on its own needs a visible pause button (`landing/RubroShowcase.tsx`).
-- Paint the H1 immediately. The home headline cycles through its actions while
-  visible. Set the time between phrases with `hero.actionDurationMs` in
+- Paint the H1 immediately. The home headline and its WhatsApp example advance together while
+  visible. Picking an example pauses playback. Set the time between phrases with `hero.actionDurationMs` in
   `src/content/landing.ts`. Reserve space for every phrase, offer a pause
   control and keep the headline still with reduced motion.
 - Server components by default. A client component only for real interaction.
@@ -178,7 +178,7 @@ back; the table says what replaced each one:
 
 | Legacy | Replace with |
 | --- | --- |
-| `shadow-[var(--shadow-brut*)]`, `shadow-[…ink…]`, any offset shadow | `shadow-card` or `shadow-float` |
+| Legacy brut shadows or any offset shadow | `shadow-card` or `shadow-float` |
 | `border-2 border-ink`, `border-b-2 border-ink` between sections | no border, or `border-line`; separate sections with space |
 | `font-mono … uppercase tracking-*` labels | an eyebrow (`text-sm font-semibold text-coral-strong`) or nothing |
 | `font-display`, `font-body` | nothing: there is one typeface |

@@ -36,8 +36,8 @@ export default function NosotrosPage() {
             eyebrow="Nosotros"
             title={
               <>
-                <span className="block">Hacemos Atende en Córdoba,</span>{' '}
-                <span className="block text-faint">para que tu WhatsApp termine tareas.</span>
+                <span className="block">Hacemos Atende en Córdoba</span>{' '}
+                <span className="block text-faint">para que reserves turnos y tomes pedidos por WhatsApp.</span>
               </>
             }
             sub={definition}
@@ -65,21 +65,21 @@ export default function NosotrosPage() {
                 ),
               },
               {
-                label: 'Armamos cada conexión',
+                label: 'Conectamos tu sistema',
                 text: (
                   <>
-                    No vendemos un armador de flujos. Armamos la{' '}
+                    Si usás otro sistema, armamos a pedido la{' '}
                     <Link href="/integraciones" className={link}>
                       conexión con tu sistema
                     </Link>
-                    , para tu negocio. Sin conexión, el asistente junta el pedido y
+                    . Sin conexión, el asistente junta el pedido y
                     tu equipo lo confirma.
                   </>
                 ),
               },
               {
-                label: 'No inventamos clientes',
-                text: 'Las conversaciones del sitio muestran cómo trabaja Atende. No son clientes ni testimonios, y la demo se presenta como demo.',
+                label: 'Mostramos la tarea completa',
+                text: 'En la demo de motos, Atende consulta el stock, calcula las cuotas y registra al interesado en una planilla de Google Sheets.',
               },
               {
                 label: 'Decimos los límites',

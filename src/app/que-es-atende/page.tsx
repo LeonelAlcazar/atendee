@@ -121,7 +121,7 @@ export default function QueEsAtendePage() {
               ]}
               result={{
                 label: 'Turno reservado',
-                detail: 'Conectado a tu agenda. Esa conexión se arma a pedido para tu negocio.',
+                detail: 'El horario quedó ocupado en la agenda conectada.',
               }}
             />
           </div>
@@ -218,7 +218,7 @@ export default function QueEsAtendePage() {
                 'Le contás qué hace tu negocio.',
                 'Creás tu espacio y Atende arma tu asistente.',
                 'Lo probás gratis en el chat de prueba.',
-                'Elegís un plan.',
+                'Verificás si podés vincular tu número y elegís un plan.',
                 'Vinculás tu número desde la pantalla WhatsApp.',
               ].map((step, index) => (
                 <li

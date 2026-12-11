@@ -16,7 +16,8 @@ import { catalogSentence, responseLine } from '@/lib/pricing-copy';
 import { pageGraph } from '@/lib/structured-data';
 import { JsonLd } from '@/components/jsonld';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
-import { Button } from '@/components/ui/Button';
+import { SignupLink } from '@/components/links/SignupLink';
+import { buttonClass, Button } from '@/components/ui/Button';
 import { ChatMockup } from '@/components/ui/ChatMockup';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Tag } from '@/components/ui/Tag';
@@ -45,7 +46,9 @@ const comparison: [string, string, string][] = [
   ['WhatsApp MCP', 'Sí', 'Sí'],
   ['Responder consultas de texto y notas de voz', 'Atiende tu equipo', 'Con el asistente activo'],
   ['Derivar, cerrar, mandar fotos y videos', 'No', 'Sí'],
-  ['Reservar, registrar pedidos, cotizar', 'No', 'A pedido, con una conexión'],
+  ['Reservar y cambiar turnos por WhatsApp', 'No', 'Con Turnos configurado o tu agenda conectada'],
+  ['Consultar stock y anotar pedidos en Google Sheets', 'No', 'Con la planilla conectada y permiso para anotar'],
+  ['Cotizar o registrar un pedido en tu sistema de gestión', 'No', 'Con una conexión a pedido'],
   ['Programar textos recurrentes desde Contactos', 'Sí', 'Sí'],
 ];
 
@@ -56,7 +59,7 @@ const credits = [
   },
   {
     label: 'Límite del plan',
-    text: 'Cada plan con IA trae una cantidad de respuestas por mes. La cantidad figura en su catálogo.',
+    text: 'Compará el total de la calculadora con las respuestas mensuales de cada plan con IA.',
   },
   {
     label: 'Crédito',
@@ -137,7 +140,7 @@ function Availability({ value }: { value: string }) {
 }
 
 const fallbackSub =
-  'Para reservar turnos o registrar pedidos, sumá el plan con IA y la conexión con tu sistema, que se cotiza por separado. Compará los precios publicados y calculá cuántas respuestas usaría tu negocio.';
+  'Para reservar turnos o registrar pedidos por WhatsApp, elegí un plan con IA y configurá la agenda o conectá tu planilla. Las integraciones a medida se cotizan aparte.';
 
 export default async function PricingPage() {
   const catalog = await getCatalog();
@@ -146,68 +149,30 @@ export default async function PricingPage() {
   return (
     <>
       <Breadcrumbs items={breadcrumbs} />
-      <section className="pb-16 pt-8 md:pb-24 md:pt-14">
-        <div
-          className={`${container} grid items-center gap-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:gap-16`}
-        >
-          <div>
-            <SectionHeader
-              level="h1"
-              eyebrow="Precios y planes"
-              title={
-                <>
-                  <span className="block">¿Cuánto cuesta un bot de WhatsApp</span>{' '}
-                  <span className="block text-faint">que reserva, cotiza y toma pedidos?</span>
-                </>
-              }
-              sub={opening ?? fallbackSub}
-            />
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Button href="#planes" size="lg" className="w-full sm:w-auto">
-                Ver planes y precios
-              </Button>
-              <Button
-                href={`${buildDemoLink('precios')}#${demoFormId}`}
-                data-cta="pricing-demo"
-                variant="outline"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                Cotizar mi conexión
-              </Button>
-            </div>
-            <a href="#calculadora" className={`${textLink} mt-3`}>
-              Calcular mis respuestas por mes ↓
-            </a>
-          </div>
-
-          <div className="mx-auto w-full max-w-sm lg:mr-0">
-            <p className="mb-3 flex items-center gap-2 px-1 text-sm font-medium text-muted">
-              <Link2 size={16} aria-hidden="true" />
-              Con la agenda conectada
-            </p>
-            <ChatMockup
-              className="w-full"
-              messages={[
-                { from: 'them', text: 'Necesito turno para el sábado a la mañana' },
-                { from: 'us', text: 'Tengo sábado 9:30 u 11:00. ¿Cuál preferís?' },
-                { from: 'them', text: 'A las 9:30' },
-                { from: 'us', text: 'Listo, te reservé el sábado a las 9:30.' },
-              ]}
-              result={{
-                label: 'Turno reservado con 2 respuestas',
-                detail: 'Se cuentan las respuestas del asistente. Reservar necesita la conexión con tu agenda.',
-              }}
-            />
-          </div>
+      <section className={`${container} grid items-end gap-6 pb-8 pt-6 md:pb-12 md:pt-10 lg:grid-cols-[1fr_auto] lg:gap-12`}>
+        <SectionHeader
+          level="h1"
+          title="Precios para tomar pedidos y reservar turnos por WhatsApp"
+          sub={opening ?? fallbackSub}
+        />
+        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:flex-col">
+          <Button href="#calculadora" data-cta="pricing-calculator" size="lg">
+            Calcular qué plan necesito
+          </Button>
+          <Button
+            href={`${buildDemoLink('precios')}#${demoFormId}`}
+            data-cta="pricing-demo"
+            variant="outline"
+            size="lg"
+          >
+            Cotizar mi conexión
+          </Button>
         </div>
       </section>
 
       <section id="planes" className="scroll-mt-20 pb-16 md:pb-24">
         <div className={container}>
-          <div data-funnel-view="pricing_plans">
-            <SectionHeader title="Planes generales" />
-          </div>
+          <h2 className="text-title" data-funnel-view="pricing_plans">Compará los planes</h2>
           {plans === null ? (
             // No catalog yet (or none published): a calm next step, never an error.
             <div
@@ -230,7 +195,7 @@ export default async function PricingPage() {
               </Button>
             </div>
           ) : (
-            <div className={`mt-8 grid gap-4 md:mt-12 md:gap-5 ${planGrid(plans.length)}`}>
+            <div className={`mt-5 grid gap-4 md:gap-5 ${planGrid(plans.length)}`}>
               {plans.map((plan, index) => (
                 <article
                   key={`${plan.name}-${index}`}
@@ -244,47 +209,46 @@ export default async function PricingPage() {
                       <h3 className="max-w-full text-title">{plan.name}</h3>
                       {plan.recommended && <Tag filled>Recomendado</Tag>}
                     </div>
-                    <p className="mt-4 max-w-full text-[2rem] font-semibold leading-tight tracking-[-0.035em]">
+                    <p className="mt-4 max-w-full text-[1.75rem] font-semibold leading-tight tracking-[-0.035em] text-forest">
                       {plan.priceLabel}
                     </p>
-                    {plan.bestFor && (
-                      <p className="mt-3 max-w-full leading-relaxed text-muted">
-                        {plan.bestFor}
-                      </p>
-                    )}
+                    <p className="mt-3 text-[0.9375rem] font-medium leading-snug">
+                      {responseLine(plan)}
+                    </p>
                   </div>
-                  <p className="mt-6 max-w-full border-t border-line pt-5 text-[0.9375rem] font-medium leading-snug">
-                    {responseLine(plan)}
-                  </p>
+                  {plan.bestFor && (
+                    <p className="mt-5 border-t border-line pt-4 text-sm leading-relaxed text-muted">
+                      {plan.bestFor}
+                    </p>
+                  )}
                 </article>
               ))}
             </div>
           )}
-          <div className="mt-8 flex flex-col gap-x-5 gap-y-3 sm:flex-row sm:items-center">
-            <Button
-              href={appPlansUrl}
-              data-cta="pricing-plans"
-              size="lg"
-              className="w-full sm:w-auto"
-            >
-              Continuar en la app →
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <SignupLink placement="trial" data-cta="pricing-trial" className={buttonClass('primary', 'lg')}>
+              Probar mi asistente gratis
+            </SignupLink>
+            <Button href={appPlansUrl} data-cta="pricing-plans" variant="outline" size="lg">
+              Ver planes de mi espacio
             </Button>
-            <p className="text-sm text-muted">Podés consultar los precios sin crear una cuenta y contratar desde tu espacio.</p>
           </div>
-          <p className="mt-10 flex max-w-3xl gap-4 leading-relaxed text-muted md:mt-12">
-            <span
-              className="grid size-11 shrink-0 place-items-center rounded-full bg-surface text-ink shadow-card"
-              aria-hidden="true"
-            >
-              <Link2 size={20} strokeWidth={1.75} />
-            </span>
-            <span className="self-center">
-              Las conexiones para reservar turnos, registrar pedidos o cotizar en
-              tu sistema se arman y se cotizan para cada negocio. Se usan sobre un
-              plan con IA.
-            </span>
+          <p className="mt-4 text-[0.9375rem] text-muted">
+            Podés probar las respuestas en el panel antes de elegir un plan. Para usar WhatsApp, revisá la conexión de tu número.
           </p>
+        </div>
+      </section>
 
+      <ResponseEstimator plans={(plans ?? []).map(({ name, priceLabel, monthlyAgentResponseLimit, automationAllowed }) => ({
+        name, priceLabel, monthlyAgentResponseLimit, automationAllowed,
+      }))} />
+
+      <section className="pt-16 md:pt-24">
+        <div className={container}>
+          <SectionHeader
+            title="¿Qué puede hacer tu equipo con cada plan?"
+            sub="Con IA, configurá Turnos en tu espacio o conectá tu planilla. Para trabajar con otro sistema, revisamos el acceso y cotizamos la integración por separado."
+          />
           <div className="mt-12 overflow-x-auto rounded-3xl bg-surface shadow-card ring-1 ring-line md:mt-16">
             <table className="w-full table-fixed border-collapse text-left">
               <caption className="border-b border-line px-3 py-5 text-left text-title sm:px-7 sm:py-6">
@@ -336,15 +300,31 @@ export default async function PricingPage() {
         </div>
       </section>
 
-      <ResponseEstimator plans={(plans ?? []).map(({ name, monthlyAgentResponseLimit, automationAllowed }) => ({ name, monthlyAgentResponseLimit, automationAllowed }))} />
-
       <section className="py-16 md:py-24">
-        <div className={container}>
-          <SectionHeader
-            title="Cómo se cuentan las respuestas"
-            sub="Atende cuenta respuestas del asistente, no conversaciones."
-          />
-          <FactRows rows={credits} className="mt-8 md:mt-12" />
+        <div className={`${container} grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]`}>
+          <div>
+            <SectionHeader title="Cómo se cuentan las respuestas" />
+            <FactRows rows={credits} className="mt-8 md:mt-12" />
+          </div>
+          <div className="mx-auto w-full max-w-sm lg:mr-0">
+            <p className="mb-3 flex items-center gap-2 px-1 text-sm font-medium text-muted">
+              <Link2 size={16} aria-hidden="true" />
+              Con la agenda conectada
+            </p>
+            <ChatMockup
+              className="w-full"
+              messages={[
+                { from: 'them', text: 'Necesito turno para el sábado a la mañana' },
+                { from: 'us', text: 'Tengo sábado 9:30 u 11:00. ¿Cuál preferís?' },
+                { from: 'them', text: 'A las 9:30' },
+                { from: 'us', text: 'Listo, te reservé el sábado a las 9:30.' },
+              ]}
+              result={{
+                label: 'Turno reservado con 2 respuestas',
+                detail: 'Una para ofrecer horarios y otra para confirmar el turno.',
+              }}
+            />
+          </div>
         </div>
       </section>
 

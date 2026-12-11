@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { HeaderDemo } from './HeaderDemo';
+import { DemoLink } from './DemoLink';
 import { Wordmark } from '@/components/ui/Wordmark';
 import { MobileMenu } from './MobileMenu';
 import { site } from '@/content/site';
@@ -49,7 +49,7 @@ export function Header() {
           >
             Entrar
           </a>
-          <HeaderDemo />
+          <DemoLink />
         </div>
 
         <MobileMenu nav={nav} />

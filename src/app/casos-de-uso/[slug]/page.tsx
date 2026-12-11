@@ -61,9 +61,8 @@ export default async function RubroPage({ params }: Props) {
             eyebrow={rubro.name}
             title={
               <>
-                {/* The action is the point of the page, so it gets the ink tone. */}
-                <span className="block text-faint">{rubro.h1.before}</span>{' '}
-                <span className="block">{rubro.h1.accent}</span>
+                <span className="block">{rubro.h1.before}</span>{' '}
+                <span className="block text-faint">{rubro.h1.accent}</span>
               </>
             }
             sub={rubro.lede}
@@ -79,7 +78,7 @@ export default async function RubroPage({ params }: Props) {
               <RichText text={rubro.supervision} />
             </span>
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button
               href={buildDemoLink(rubro.slug)}
               data-cta={`rubro-${rubro.slug}-hero-demo`}
@@ -91,6 +90,9 @@ export default async function RubroPage({ params }: Props) {
             <Button href="#prueba" variant="outline" size="lg" className="w-full sm:w-auto">
               Qué probar en la demo
             </Button>
+            <Link href="/precios" data-cta="rubro-pricing" className="inline-flex min-h-11 items-center justify-center px-3 font-semibold hover:underline">
+              Ver precios
+            </Link>
           </div>
         </div>
         <RubroScene chat={rubro.chat} fallback={rubro.fallback} />

@@ -11,6 +11,19 @@ export const demoTasks = [
   'Todavía no lo sé',
 ] as const;
 
+// Compact labels fit the native selector on a 360 px screen. The message
+// still uses the full task so the team knows exactly what to show.
+export const demoTaskLabels = {
+  [demoTasks[0]]: 'Reservar o cambiar turnos',
+  [demoTasks[1]]: 'Tomar reservas',
+  [demoTasks[2]]: 'Ver stock y tomar pedidos',
+  [demoTasks[3]]: 'Cotizar o calcular cuotas',
+  [demoTasks[4]]: 'Registrar interesados',
+  [demoTasks[5]]: 'Responder y derivar',
+  [demoTasks[6]]: 'Enviar recordatorios',
+  [demoTasks[7]]: 'Todavía no lo sé',
+} as const;
+
 type DemoSource = {
   path: string;
   task?: (typeof demoTasks)[number];
@@ -63,6 +76,10 @@ function knownDemoSource(source?: string | null): DemoSource | undefined {
     : undefined;
 }
 
+export function demoTaskForSource(source: string) {
+  return knownDemoSource(source)?.task;
+}
+
 export function getDemoContext(
   search: URLSearchParams,
 ): (DemoSource & { source: string }) | undefined {
@@ -82,6 +99,13 @@ export function buildDemoLink(source?: string): string {
   if (!source || !context) return '/demo';
   const parameter = context.path.startsWith('/casos-de-uso/') ? 'rubro' : 'desde';
   return `/demo?${parameter}=${encodeURIComponent(source)}`;
+}
+
+// The shared navigation follows the same allowlist as the page buttons.
+// Stay on the current document on /demo to preserve both its query and edits.
+export function demoHrefForPath(pathname: string): string {
+  if (pathname === '/demo') return `#${demoFormId}`;
+  return buildDemoLink(Object.keys(demoSources).find(key => demoSources[key].path === pathname));
 }
 
 export const demoSystems = [
@@ -120,9 +144,11 @@ export function buildLeadMessage({
 }: LeadDetails): string {
   const context = knownDemoSource(source);
   return [
-    'Hola, quiero pedir una demo de Atende para mi negocio.',
+    source === 'precios'
+      ? 'Hola, quiero una demo de Atende y un presupuesto para conectar mi sistema.'
+      : 'Hola, quiero pedir una demo de Atende para mi negocio.',
     `Negocio: ${company.trim().slice(0, 100)}`,
-    `Tarea que quiero sacarme de encima: ${task}`,
+    `Quiero automatizar: ${task}`,
     ...(system?.trim() ? [`Hoy la llevo en: ${system.trim()}`] : []),
     ...(volume?.trim()
       ? [`Consultas por WhatsApp al mes: ${volume.trim()}`]

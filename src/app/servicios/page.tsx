@@ -44,7 +44,7 @@ export default function ServiciosPage() {
                 <span className="block text-faint">resolvé consultas por WhatsApp.</span>
               </>
             }
-            sub="Elegí la tarea que más tiempo le lleva a tu equipo. Para reservar un turno o cargar un pedido en tu sistema, armamos una conexión a pedido. Las respuestas a preguntas frecuentes y la derivación a una persona vienen con los planes con IA."
+            sub="Configurá Turnos o conectá una planilla de Google Sheets desde tu espacio. Si usás otro sistema, vemos cómo conectarlo. Tu equipo supervisa desde la bandeja."
           />
           <nav aria-label="Tareas" className="mt-10 md:mt-14">
             <ul className="grid gap-3 md:gap-4 lg:grid-cols-3">

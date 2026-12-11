@@ -3,7 +3,7 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { buildDemoLink } from '@/lib/leads';
+import { demoHrefForPath } from '@/lib/leads';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Wordmark } from '@/components/ui/Wordmark';
@@ -22,8 +22,7 @@ const iconButton =
 
 export function MobileMenu({ nav }: { nav: Nav }) {
   const pathname = usePathname();
-  const source = /^\/(?:servicios\/|casos-de-uso\/)?([^/]+)$/.exec(pathname)?.[1];
-  const demoHref = buildDemoLink(source);
+  const demoHref = demoHrefForPath(pathname);
   const [open, setOpen] = React.useState(false);
   const triggerRef = React.useRef<HTMLButtonElement>(null);
   const closeRef = React.useRef<HTMLButtonElement>(null);

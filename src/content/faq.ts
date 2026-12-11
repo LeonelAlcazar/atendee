@@ -3,16 +3,20 @@ export type FaqItem = {
   a: string;
 };
 
-// The home answers the five objections that stop a demo request. The long list
+// The home answers the questions that come up before signup or a demo. The long list
 // lives in /preguntas-frecuentes.
 export const faq: FaqItem[] = [
   {
+    q: '¿Qué puedo probar gratis?',
+    a: 'Creá tu espacio y escribile al asistente como si fueras un cliente. Podés ajustar sus respuestas antes de elegir un plan o conectar WhatsApp. En el chat de prueba puede consultar tu planilla, pero no agrega filas ni reserva turnos.',
+  },
+  {
     q: '¿Tengo que cambiar de número?',
-    a: 'Seguís con el número que ya usa tu negocio y tus clientes te escriben al mismo WhatsApp. Lo vinculás desde el panel.',
+    a: 'Podés usar tu número de WhatsApp Business si cumple los requisitos de conexión. Antes de contratar, consultanos por tu número y las opciones disponibles en tu espacio.',
   },
   {
     q: '¿Cómo hace Atende para reservar un turno o tomar un pedido?',
-    a: 'Lo conectamos con tu agenda, tu stock o tu CRM. La conexión la armamos a pedido, para tu negocio: en la demo nos contás qué sistema usás y qué tarea querés sacarte de encima.',
+    a: 'Activá Turnos y cargá servicios y horarios para que Atende reserve en la agenda de tu espacio. Para registrar pedidos, conectá tu planilla de Google Sheets y dale permiso para anotar. Si usás otro sistema, vemos cómo conectarlo a pedido.',
   },
   {
     q: '¿Qué hace Atende sin conectar mi sistema?',
@@ -20,10 +24,10 @@ export const faq: FaqItem[] = [
   },
   {
     q: '¿Y si quiero contestar yo?',
-    a: 'Marcá la conversación como Necesita humano y el asistente deja de responder en ese chat. Para apagarlo en todo el espacio, pasá a Modo CRM.',
+    a: 'Tocá «Atender yo» en el chat. El asistente queda en pausa y tu equipo puede seguir la conversación. Cuando quieras que vuelva a responder, elegí «Devolver al asistente».',
   },
   {
     q: '¿Cuánto cuesta?',
-    a: 'Los planes están publicados en la página de precios y los ves sin crear una cuenta. La conexión con tu agenda o tu sistema se cotiza aparte, según lo que necesite tu negocio.',
+    a: 'Los planes están publicados en la página de precios y los ves sin crear una cuenta. Las integraciones a medida se cotizan aparte. Si usás la API oficial, Meta te cobra sus mensajes por separado.',
   },
 ];
