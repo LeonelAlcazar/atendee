@@ -45,6 +45,8 @@ Topics live in `src/content/blog-topics.ts`. To introduce a new topic, add a slu
 
 ## Content and attribution
 
+`messageCount` optionally adds a message picker under the title. Set it to the number of examples in the guide. Each example uses a plain-text H3 followed by a single plain-text blockquote paragraph. The build checks the count and the original examples stay readable without JavaScript.
+
 `salesIntro` optionally supplies two or three short plain-text lines under the H1. Lead with an action, state the custom connection and show the team's role. The default buttons after the pitch are **Pedí una demo** and **Empezá en la app**. To offer a WhatsApp conversation instead, set `lead.label` to the primary button text and `lead.message` to the draft the reader can send to Atende's sales number. **Pedí una demo** becomes the secondary button. Using `lead` with `salesIntro` keeps the sales pitch at the top of the article. The description supplies the search excerpt and the opening for posts without `salesIntro`. The summary answers the search question directly.
 
 Articles are attributed to Equipo Atende, with the organization and editorial policy at `/blog/editorial`. The policy states that guides are drafted with AI assistance and reviewed by the team before publishing, so keep that true. Examples are labeled "Ejemplo ilustrativo"; they are not customer records or measured outcomes. Comparisons include official sources with consultation dates, disclose that Atende publishes them and say when a rival fits better. Do not invent rankings, migration compatibility, prices, customer results or product capabilities. Prices are confirmed through the existing buying flow.
