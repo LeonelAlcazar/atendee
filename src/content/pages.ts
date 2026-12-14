@@ -2,10 +2,10 @@
 export const pages = {
   home: {
     path: '/',
-    title: 'Bot de WhatsApp para empresas en Argentina que reserva y toma pedidos',
+    title: 'Bot de WhatsApp para empresas en Argentina | Turnos y pedidos',
     description:
-      'Atende reserva turnos y registra pedidos por WhatsApp con tu agenda o planilla conectada. Probá las respuestas gratis en el panel. Tu equipo supervisa.',
-    updated: '2026-12-11',
+      'Reservá turnos y tomá pedidos por WhatsApp con IA. Conectá tu agenda o Google Sheets y seguí cada chat con tu equipo. Probá las respuestas gratis en el panel.',
+    updated: '2026-12-14',
   },
   what: {
     path: '/que-es-atende',

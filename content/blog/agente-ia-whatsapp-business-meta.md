@@ -1,9 +1,9 @@
 ---
-title: 'Agente de IA de WhatsApp Business: si llegó a Argentina, cuánto cuesta y cómo desactivarlo'
-seoTitle: 'Agente de IA de WhatsApp Business: costo y cómo desactivarlo'
+title: '¿El agente de IA de WhatsApp Business puede reservar turnos en Argentina?'
+seoTitle: 'Meta Business Agent en WhatsApp: acceso y costo en Argentina'
 description: >-
-  Qué dicen Meta y WhatsApp sobre su agente de IA en Argentina: cómo ver si lo
-  tenés, lista de espera, si es gratis, cómo quitarlo y cuándo te alcanza.
+  Fijate si tenés el agente de IA de WhatsApp Business, dónde buscar la opción
+  de reservar citas y qué incluye el acceso gratuito de Meta en Argentina.
 summary: >-
   El agente de IA de WhatsApp Business (Meta Business Agent) contesta a tus
   clientes dentro de la app. La prensa argentina lo dio por lanzado acá, pero la
@@ -13,7 +13,7 @@ summary: >-
   Se pausa o se elimina desde el celular. Si vendés por catálogo y atendés vos,
   puede alcanzarte sin sumar otra herramienta.
 publishedAt: '2026-11-06'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-14'
 category: bot-de-whatsapp
 tags:
   - agente de IA
@@ -114,7 +114,9 @@ sources:
     checkedAt: '2026-11-06'
 ---
 
-Son las once de la noche y alguien te escribe para sacar un turno. ¿El agente de IA de WhatsApp Business lo puede reservar solo? La [ayuda de WhatsApp](https://faq.whatsapp.com/1474886260686868) explica cómo conectarle un calendario para que programe citas, así que la función existe. Lo que ninguna nota te puede decir es si esa opción aparece en tu cuenta.
+Para reservar un turno, buscá **Reservar citas** en **Tu agente de IA** y revisá qué calendario te deja conectar. La [ayuda de WhatsApp](https://faq.whatsapp.com/1474886260686868) describe esa función. Que te aparezca el agente en el celular, por sí solo, no alcanza para saber si puede reservar en tu cuenta.
+
+Si ya lo activaste y querés frenar las respuestas, andá directo a [cómo desactivar Meta Business Agent en WhatsApp](/blog/como-desactivar-meta-business-agent). Si no lo encontrás en Herramientas, revisá [qué hacer cuando el agente no aparece](/blog/meta-business-agent-no-aparece-en-whatsapp-business).
 
 Leímos las páginas de Meta y WhatsApp el 6 de noviembre de 2026 y las comparamos con lo que publicó la prensa argentina. Acá separamos qué dice cada fuente, cómo comprobarlo en tu teléfono, qué cuesta y cómo sacarlo. Atende compite con este agente, así que también te decimos cuándo no necesitás Atende.
 
@@ -194,7 +196,9 @@ Si esto describe tu negocio, activalo y listo.
 
 ## Cuándo la tarea tiene que terminar en tu sistema
 
-La cuenta cambia cuando la consulta termina con algo que hay que hacer en otro lado: descontar stock, cargar un pedido, anotar un interesado en tu CRM o mover un turno en la agenda que ya usa tu consultorio. Conectado a tu sistema, Atende registra el pedido en la conversación, y tu equipo ve toda la conversación en una bandeja compartida. Esa conexión se arma a pedido para tu negocio.
+Hacé una prueba con tu equipo. Pedí un turno, elegí un horario y revisá la agenda desde recepción. Si el chat dice «Listo, te reservé el jueves a las 16», buscá esa reserva y comprobá que el horario quedó ocupado. Con [Turnos de Atende configurado](/servicios/turnos-whatsapp), el asistente confirma después de guardar la reserva y tu equipo sigue el chat desde la bandeja.
+
+Si vendés por WhatsApp, probá con un pedido que puedas verificar. Atende puede [consultar stock y registrar pedidos](/servicios/ventas-whatsapp) en una planilla de Google Sheets conectada con permiso para anotar. Si usás otro sistema, armamos la conexión a pedido para tu negocio.
 
 Ejemplo ilustrativo, con el stock y los pedidos conectados:
 

@@ -16,6 +16,7 @@ import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { JsonLd } from '@/components/jsonld';
 import { Button } from '@/components/ui/Button';
 import { PostCard } from '@/components/blog/PostCard';
+import { MessagePicker } from '@/components/blog/MessagePicker';
 import { getCatalog } from '@/lib/pricing-catalog';
 import { catalogSentence } from '@/lib/pricing-copy';
 
@@ -130,6 +131,7 @@ export default async function PostPage({ params }: Props) {
             {getBlogTopic(post.category)!.name}
           </Link>
           <h1 className="mt-1 text-balance text-headline">{post.title}</h1>
+          {post.messages && <MessagePicker key={post.slug} messages={post.messages} />}
           {post.salesIntro ? (
             <div
               className="mt-6 max-w-3xl space-y-1 text-pretty text-lead text-muted"

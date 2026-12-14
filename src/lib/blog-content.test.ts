@@ -65,6 +65,16 @@ function tempBlog() {
 }
 
 describe('Markdown publication boundary', () => {
+  it('keeps copyable messages in sync with the visible examples, only on request', () => {
+    const article = body + '\n\n### Confirmar & avisar\n\n> Hola, [nombre]. Somos A & B. ¿Venís?\n\n> Otra cita.';
+    const parse = (messageCount?: number) =>
+      parsePost(matter.stringify(article, { ...frontmatter, ...(messageCount && { messageCount }) }), 'guide.md');
+    expect(parse().messages).toBeUndefined();
+    expect(parse(1).messages).toEqual([
+      { label: 'Confirmar & avisar', text: 'Hola, [nombre]. Somos A & B. ¿Venís?' },
+    ]);
+    expect(() => parse(2)).toThrow(/expected 2 plain message examples/);
+  });
   it('renders readable tables, links, lists and stable distinct heading anchors', () => {
     const { html, headings } = renderMarkdown(
       '## ¿Cómo empezar?\n\nUna **respuesta** y [guía](/blog).\n\n## ¿Cómo empezar?\n\n- Paso uno\n- Paso dos\n\n| Dato | Uso |\n| --- | --- |\n| Modelo | Consulta |',
