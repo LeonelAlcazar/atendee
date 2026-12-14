@@ -1,17 +1,17 @@
 ---
-title: 'Cómo desactivar Meta Business Agent en WhatsApp Business'
-seoTitle: 'Cómo desactivar Meta Business Agent en Android y iPhone'
-description: 'Los pasos en el teléfono para pausar o eliminar Meta Business Agent, qué pasa con los chats nuevos y cuándo alcanza con atender una sola conversación.'
+title: 'Cómo desactivar o quitar Meta Business Agent de WhatsApp Business'
+seoTitle: 'Cómo desactivar Meta Business Agent en WhatsApp'
+description: 'Pausá la IA en chats nuevos, quitá el agente de un solo chat o eliminalo de WhatsApp Business. Seguí los pasos para Android o iPhone desde el celular.'
 summary: 'Para desactivar Meta Business Agent, abrí Herramientas en la app WhatsApp Business del celular y entrá a los ajustes de respuesta del agente. En Android tocá Desconectar IA. En iPhone buscá Eliminar tu agente de IA. Ahí elegís entre pausar las respuestas en chats nuevos o eliminar el agente. Para atender un solo chat, entrá directamente a esa conversación.'
 publishedAt: '2026-11-20'
-updatedAt: '2026-11-20'
+updatedAt: '2026-12-14'
 category: guias
 tags: ['Meta Business Agent', 'WhatsApp Business', 'Android', 'iPhone']
 salesIntro:
-  - '«Guardame dos». Conectado a tu sistema, Atende deja ese pedido cargado.'
-  - 'Armamos la conexión a pedido. Tu equipo ve qué encargó cada cliente.'
+  - 'Para pausar las respuestas, abrí Herramientas en el celular, elegí Meta Business Agent y entrá a Ajustes de respuesta.'
+  - 'En Android tocá Desconectar IA. En iPhone, Eliminar tu agente de IA. En ambos casos todavía podés elegir la pausa.'
 lead:
-  label: 'Quiero cambiar de agente'
+  label: 'Consultar por Atende'
   message: 'Hola, estoy viendo cómo desactivar Meta Business Agent. Quiero saber qué hace falta para registrar pedidos con Atende en mi negocio.'
 related:
   - alternativas-a-meta-business-agent
@@ -59,4 +59,4 @@ Ahora fijate en **la opción final**. Para interrumpir las respuestas en los cha
 
 Si elegiste pausar, pedile a alguien de tu equipo que escriba desde un número con el que el negocio nunca haya conversado. Una charla vieja sirve para comprobar quién la atiende ahora, pero la prueba de la pausa requiere un chat nuevo. Si elegiste eliminar y más adelante querés volver, WhatsApp te pedirá configurar otra vez el agente. Guardá antes una copia de las instrucciones de atención que te interesen.
 
-Si estás probando un reemplazo, usá una consulta con un resultado fácil de verificar. **Ejemplo ilustrativo**, en una ferretería con su sistema de pedidos conectado a Atende. Un cliente pide dos rodillos de 22 cm para retirar el viernes. Cuando el sistema acepta el pedido, recibe «Quedaron registrados los dos rodillos de 22 cm para retirar el viernes». El equipo busca ese pedido y verifica cantidad y fecha. Sin la conexión, el asistente reúne esos datos y la ferretería confirma el pedido.
+Si estás probando un reemplazo, usá una consulta con un resultado fácil de verificar. **Ejemplo ilustrativo** en una ferretería con su [planilla de pedidos conectada a Atende](/servicios/ventas-whatsapp). Un cliente pide dos rodillos de 22 cm para retirar el viernes. Cuando la planilla guarda el pedido, recibe «Quedaron registrados los dos rodillos de 22 cm para retirar el viernes». El equipo busca esa fila y verifica cantidad y fecha. Sin permiso para anotar, el asistente reúne esos datos y la ferretería confirma el pedido.

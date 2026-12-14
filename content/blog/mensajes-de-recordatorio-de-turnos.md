@@ -1,13 +1,14 @@
 ---
-title: 'Recordá turnos por WhatsApp con cuatro mensajes para copiar'
-seoTitle: '4 mensajes de recordatorio de turnos para copiar en WhatsApp'
-description: 'Cuatro textos de recordatorio de turnos para adaptar y enviar por WhatsApp. Elegí qué escribir si necesitás confirmar, indicar una sede o recordar una videollamada.'
-summary: 'Un mensaje de recordatorio de turno tiene que decir quién escribe, para qué día y hora es la cita y dónde se atiende. Si necesitás una confirmación, hacé una sola pregunta. Si la persona ya confirmó, mandale la indicación que le falta para llegar y explicale cómo avisar si tiene un imprevisto.'
+title: 'Recordá y confirmá turnos por WhatsApp con 6 mensajes para copiar'
+seoTitle: 'Recordatorio de turnos por WhatsApp: 6 mensajes para copiar'
+description: 'Copiá un mensaje para confirmar un turno, recordar la dirección, avisar un cambio de horario o enviar el enlace de una videollamada por WhatsApp.'
+summary: 'Para confirmar un turno por WhatsApp, indicá el negocio, la fecha, la hora y el lugar. Cerrá con una pregunta que se pueda responder con un «sí». Si ya te confirmaron, mandá el dato que falta para llegar o el enlace de la videollamada.'
+messageCount: 6
 salesIntro:
-  - 'Conectado a tu agenda, a pedido, Atende manda el aviso por vos.'
-  - 'Tu agenda indica cuándo y tu equipo ve las respuestas.'
+  - 'Atende envía los avisos cuando tu agenda lo indica. Armamos la conexión a pedido.'
+  - 'Tu equipo ve las respuestas en la bandeja compartida.'
 publishedAt: '2026-11-26'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-14'
 category: recordatorio-de-turnos
 tags: ['mensajes de recordatorio', 'turnos por WhatsApp', 'modelos de mensajes']
 related:
@@ -27,7 +28,7 @@ sources:
     checkedAt: '2026-11-26'
 ---
 
-## Cuatro modelos de recordatorio según el turno
+## Seis modelos de recordatorio según el turno
 
 Copiá el texto que corresponda y reemplazá lo que está entre corchetes. Escribí el día junto con la fecha completa. Quien abre un mensaje después de medianoche puede interpretar «mañana» de una manera distinta a la que pensaste cuando lo mandaste.
 
@@ -41,7 +42,7 @@ Usalo cuando recepción necesite saber quién tiene previsto venir. Una sola pre
 
 > Hola, [nombre]. Te escribimos de [negocio] por tu turno del [día y fecha] a las [hora]. Te esperamos en [dirección]. Si se te complica, podés avisarnos por acá.
 
-### Para una primera visita a una sede con dos entradas
+### Para una primera visita
 
 > Hola, [nombre]. El [día y fecha] a las [hora] te esperamos en [negocio], sede [barrio]. Entrá por [calle y número] y anunciate en [recepción o piso]. Si necesitás indicaciones, escribinos acá.
 
@@ -50,6 +51,18 @@ Si te preguntan seguido «¿por qué calle entro?», copiá la dirección de esa
 ### Para un turno por videollamada
 
 > Hola, [nombre]. Somos [negocio]. Tu videollamada es el [día y fecha] a las [hora], hora de [ciudad]. Podés entrar desde [enlace de este turno]. Si tenés problemas para ingresar, avisanos por acá.
+
+### Para confirmar un cambio
+
+> Hola, [nombre]. Somos [negocio]. Como acordamos, tu turno pasó al [día y fecha] a las [hora] en [sede]. Ya quedó agendado. Te esperamos ahí.
+
+Usalo después de guardar el cambio en la agenda. Verificá que el horario anterior haya quedado libre y que ya no salga el aviso para esa fecha. Si todavía estás ofreciendo otro horario, preguntá primero si le sirve.
+
+### Para una visita a domicilio
+
+> Hola, [nombre]. Te escribimos de [negocio]. El [día y fecha] vamos a pasar entre las [hora de inicio] y las [hora de fin]. ¿Va a haber alguien para recibirnos?
+
+Si el recorrido tiene un margen de llegada, pasá la franja completa. Antes de salir, revisá si el cliente pidió un cambio y avisale a quien hace la visita.
 
 ## Qué revisar antes de enviarlo
 
@@ -63,4 +76,4 @@ Ejemplo ilustrativo. Un estudio de fotografía usa el primer modelo para recorda
 
 Una vez que la agenda guarda la confirmación, la clienta recibe «Listo, quedó confirmado tu turno del martes 1 de diciembre a las 16 en el estudio». Recepción puede cotejar ese horario con la conversación en la bandeja. Hasta que se conecte esa acción, el asistente junta la respuesta y el equipo registra y confirma el turno.
 
-Si al copiar un modelo te queda pendiente decidir cuándo mandarlo, mirá [cuándo enviar un recordatorio de turnos](/blog/cuando-enviar-recordatorio-de-turnos). Para preparar el circuito completo, seguí con la [guía de recordatorios por WhatsApp](/blog/recordatorios-de-turnos-por-whatsapp).
+Si al copiar un modelo te queda pendiente decidir cuándo mandarlo, mirá [cuándo enviar un recordatorio de turnos](/blog/cuando-enviar-recordatorio-de-turnos). Si ya llevás los turnos en una planilla, podés [preparar los avisos desde Google Sheets](/blog/recordatorio-de-turnos-desde-una-planilla). Para reservar o cambiar horarios en el chat, mirá [cómo funciona el sistema de turnos por WhatsApp](/servicios/turnos-whatsapp).

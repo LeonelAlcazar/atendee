@@ -1,9 +1,9 @@
 ---
-title: 'Bot de WhatsApp: qué es, cómo funciona y cuál necesita tu negocio'
-seoTitle: 'Bot de WhatsApp: qué es, cómo funciona y cómo elegir'
+title: 'Cómo elegir un bot de WhatsApp para reservar turnos o tomar pedidos'
+seoTitle: 'Bot de WhatsApp: qué es y cómo funciona con ejemplos'
 description: >-
-  Qué es un bot de WhatsApp, qué cambia entre uno que responde y uno que reserva
-  el turno o registra el pedido, y qué mirar entre Business, API y QR.
+  Compará cómo un bot de WhatsApp reserva un turno, toma un pedido o calcula
+  una cuota. Mirá ejemplos de chats y qué conectar en tu negocio para cada tarea.
 summary: >-
   Un bot de WhatsApp es un programa que atiende mensajes automáticamente:
   responde, pide datos y deriva a una persona. Lo que más importa es si termina
@@ -13,7 +13,7 @@ summary: >-
   sale cada dato y cuándo entra tu equipo. WhatsApp Business, la API y el QR son
   cosas distintas: tener un bot no prueba una integración ni una conexión oficial.
 publishedAt: '2026-11-04'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-14'
 category: bot-de-whatsapp
 tags:
   - bot de WhatsApp
@@ -104,7 +104,9 @@ Así se ve el final de la tarea cuando la conexión existe:
 >
 > **Asistente:** Listo, te reservé el jueves a las 16:00.
 
-Conectado a tu agenda, Atende reserva el turno mientras vos atendés; esa conexión se arma a pedido para tu negocio. Sin conexión, el asistente junta el pedido y tu equipo lo confirma. Lo que no debería pasar nunca es que un bot diga “reservado” sin que el sistema lo haya confirmado. El asistente de Atende está armado para informar una acción solo cuando la herramienta devuelve un resultado correcto.
+Con [Turnos de Atende](/servicios/turnos-whatsapp), configurás los servicios, la duración y los horarios de cada profesional. Tu equipo puede abrir la agenda y verificar que el jueves a las 16 quedó ocupado. Si usás otro sistema, primero hay que conectarlo. Hasta entonces, el asistente reúne los datos y tu equipo confirma.
+
+Para [tomar pedidos por WhatsApp](/servicios/ventas-whatsapp), probá con «Guardame dos remeras negras en M». Con Google Sheets conectado y permiso para anotar, Atende puede registrar el pedido en una fila y contestar «Listo, anoté dos remeras negras talle M». Abrí la planilla y verificá que coincidan el color, el talle y la cantidad.
 
 Si querés ver acción por acción qué necesita cada una, seguí con [qué puede hacer un agente de IA en WhatsApp](/blog/agente-de-ia-para-whatsapp).
 
