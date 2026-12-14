@@ -7,7 +7,7 @@ export const landing = {
     pause: 'Pausar los ejemplos',
     play: 'Reproducir los ejemplos',
     description:
-      'Conectado a tu agenda o a tu sistema, Atende confirma turnos y pedidos en el chat. Tu equipo supervisa desde la bandeja compartida.',
+      'Atende es un bot de WhatsApp con IA para empresas. Conectado a tu agenda o planilla, reserva turnos y registra pedidos. Tu equipo supervisa cada chat.',
     start: {
       label: 'Contanos de tu negocio',
       placeholder: 'Ej. Doy turnos en mi peluquería',
@@ -211,13 +211,14 @@ export const landing = {
   links: {
     title: 'Más sobre Atende',
     items: [
-      { href: '/servicios/turnos-whatsapp', label: 'Turnos y reservas' },
-      { href: '/servicios/ventas-whatsapp', label: 'Pedidos y ventas' },
+      { href: '/servicios/turnos-whatsapp', label: 'Sistema de turnos por WhatsApp' },
+      { href: '/servicios/ventas-whatsapp', label: 'Toma de pedidos por WhatsApp' },
       { href: '/servicios/atencion-automatica-whatsapp', label: 'Atención automática' },
       { href: '/precios', label: 'Precios' },
       { href: '/integraciones', label: 'Integraciones' },
       { href: '/blog/bot-de-whatsapp', label: 'Qué es un bot de WhatsApp' },
       { href: '/blog/recordatorios-de-turnos-por-whatsapp', label: 'Recordatorios de turnos' },
+      { href: '/blog/mensajes-de-recordatorio-de-turnos', label: 'Mensajes para confirmar turnos' },
       { href: '/blog/cuanto-cuesta-automatizar-whatsapp', label: 'Cuánto cuesta automatizar WhatsApp' },
     ],
   },
