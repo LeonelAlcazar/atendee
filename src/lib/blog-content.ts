@@ -33,6 +33,8 @@ const schema = z
     publishedAt: date,
     updatedAt: date,
     showPlanPrices: z.boolean().optional(),
+    // Opt in to the message picker. The count must match the published examples.
+    messageCount: z.number().int().positive().optional(),
     category: z.enum(blogTopics.map((topic) => topic.slug)),
     // The /casos-de-uso page this guide belongs to, when its topic's default
     // (rubroByTopic) is wrong or missing. Drives the rubro link and the demo CTAs.
@@ -82,6 +84,7 @@ const schema = z
 export type Heading = { id: string; text: string; depth: number };
 export type BlogPost = z.infer<typeof schema> & {
   slug: string;
+  messages?: { label: string; text: string }[];
   html: string;
   headings: Heading[];
   wordCount: number;
@@ -193,6 +196,18 @@ export function parsePost(raw: string, filename: string): BlogPost {
   const result = schema.safeParse(data);
   if (!result.success) throw new Error(`${filename}: ${result.error.message}`);
   const rendered = renderMarkdown(content);
+  // Pick only plain, single-paragraph quotes right after an H3 in sanitized
+  // HTML. The picker and the article share one editorial source.
+  let messages: BlogPost['messages'];
+  if (result.data.messageCount) {
+    const example = /<h3 id="[^"]+">([^<]+)<\/h3>\s*<blockquote>\s*<p>([^<]+)<\/p>\s*<\/blockquote>/g;
+    messages = Array.from(rendered.html.matchAll(example), ([, label, text]) => ({
+      label: decodeHTML(label),
+      text: decodeHTML(text),
+    }));
+    if (messages.length !== result.data.messageCount)
+      throw new Error(`${filename}: expected ${result.data.messageCount} plain message examples, found ${messages.length}`);
+  }
   if (result.data.showPlanPrices && !rendered.html.startsWith('<p>'))
     throw new Error(`${filename}: plan prices require an opening paragraph`);
   if (
@@ -205,7 +220,7 @@ export function parsePost(raw: string, filename: string): BlogPost {
   }
   if (result.data.category === 'alternativas' && !result.data.sources.length)
     throw new Error(`${filename}: comparisons require sources`);
-  return { ...result.data, slug: postSlug, ...rendered };
+  return { ...result.data, slug: postSlug, ...rendered, messages };
 }
 
 const postsDirectory = () => path.join(process.cwd(), 'content/blog');
