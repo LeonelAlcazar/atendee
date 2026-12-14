@@ -834,6 +834,18 @@ try {
       `${path}: visible summary`,
     );
     assert.equal($('h1').text(), post.title);
+    if (post.messages) {
+      const picker = $('article header section[aria-label="Mensajes para copiar"]');
+      assert.deepEqual(
+        picker.find('option').map((_, option) => $(option).text()).get(),
+        post.messages.map(({ label }) => label),
+        `${path}: message choices match the guide`,
+      );
+      assert.equal(picker.find('p').text(), post.messages[0].text, `${path}: initial message`);
+      assert.equal(picker.find('button[type="button"]').length, 1, `${path}: copy button`);
+      for (const { text } of post.messages)
+        assert.ok($('.blog-prose').text().includes(text), `${path}: template readable without JS`);
+    }
     // A per-post rubro wins over the topic default; demo CTAs keep it.
     const rubroSlug =
       post.rubro === 'ninguno' ? undefined : (post.rubro ?? rubroByTopic[post.category]);
