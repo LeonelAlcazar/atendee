@@ -7,7 +7,7 @@ import { postBreadcrumbs, postGraph, postMetadata } from '@/lib/blog-seo';
 import { getBlogTopic, rubroByTopic } from '@/content/blog-topics';
 import { rubros } from '@/content/rubros';
 import { servicios } from '@/content/servicios';
-import { buildDemoLink } from '@/lib/leads';
+import { accountingGuide, buildDemoLink } from '@/lib/leads';
 import { closingServiceByTopic } from '@/lib/blog-closing';
 import { faqAnchors } from '@/lib/faq-anchors';
 import { buildSignupLink, pageRef, signupRef } from '@/lib/signup';
@@ -74,7 +74,8 @@ export default async function PostPage({ params }: Props) {
     post.rubro === NO_RUBRO ? undefined : (post.rubro ?? rubroByTopic[post.category]);
   const rubro = rubros.find((item) => item.slug === rubroSlug);
   // /demo?rubro=… when the rubro is known, so the form opens on that trade.
-  const demoHref = buildDemoLink(rubro?.slug);
+  const accounting = path === accountingGuide;
+  const demoHref = buildDemoLink(accounting ? 'guia-comprobantes' : rubro?.slug);
   // Without a rubro page, the next step is the closest service page.
   const closingService = rubro
     ? undefined
@@ -354,10 +355,10 @@ export default async function PostPage({ params }: Props) {
                 />
                 <div className="relative">
                   <h2 className="blog-heading">
-                    {rubro?.cta.title ?? '¿Qué querés automatizar por WhatsApp?'}
+                    {accounting ? 'Programá el pedido de comprobantes' : rubro?.cta.title ?? '¿Qué querés automatizar por WhatsApp?'}
                   </h2>
                   <p className="mt-4 leading-relaxed text-white/75">
-                    {rubro?.cta.text ?? 'Conectado a tu agenda o a tu sistema, Atende reserva turnos y registra pedidos. En la demo vemos qué hace falta conectar y cuándo interviene tu equipo.'}
+                    {accounting ? 'Conectá Google Sheets para pedir solo lo que falta. Tu estudio revisa los archivos y supervisa las respuestas.' : rubro?.cta.text ?? 'Conectado a tu agenda o a tu sistema, Atende reserva turnos y registra pedidos. En la demo vemos qué hace falta conectar y cuándo interviene tu equipo.'}
                   </p>
                   <Button
                     href={demoHref}

@@ -56,12 +56,24 @@ export const pages = {
       'Atende se hace en Córdoba, Argentina, para que los negocios terminen tareas por WhatsApp. Qué hacemos, cómo trabajamos, qué publicamos y cómo contactarnos.',
     updated: '2026-12-11',
   },
+  dental: {
+    path: '/odontologia',
+    title: 'Turnos por WhatsApp para clínicas odontológicas',
+    description: 'Reservá y reprogramá turnos por WhatsApp con la agenda de cada odontólogo conectada. Recepción supervisa las conversaciones de tu clínica.',
+    updated: '2026-12-17',
+  },
+  accounting: {
+    path: '/estudios-contables',
+    title: 'Pedidos de comprobantes por WhatsApp para estudios contables',
+    description: 'Programá pedidos mensuales por WhatsApp según los pendientes de Google Sheets. Tu estudio revisa las respuestas y los comprobantes en una sola bandeja.',
+    updated: '2026-12-17',
+  },
   demo: {
     path: '/demo',
     title: 'Pedí una demo de Atende para tu negocio por WhatsApp o email',
     description:
       'Mirá cómo Atende reserva turnos, registra pedidos y cotiza por WhatsApp con tus sistemas conectados. Explorá seis rubros o pedí una demo para tu negocio.',
-    updated: '2026-12-11',
+    updated: '2026-12-17',
   },
 } as const;
 

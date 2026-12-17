@@ -67,6 +67,8 @@ export function createLlmsTxt(posts: BlogPost[]) {
     ]),
     section('Rubros', [
       pageLink(pages.cases),
+      pageLink(pages.dental),
+      pageLink(pages.accounting),
       ...rubros.map((rubro) => ({
         name: rubro.title,
         path: `/casos-de-uso/${rubro.slug}`,

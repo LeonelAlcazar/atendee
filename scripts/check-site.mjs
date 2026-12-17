@@ -849,7 +849,9 @@ try {
     // A per-post rubro wins over the topic default; demo CTAs keep it.
     const rubroSlug =
       post.rubro === 'ninguno' ? undefined : (post.rubro ?? rubroByTopic[post.category]);
-    const demoHref = buildDemoLink(rubroSlug);
+    const demoHref = path === '/blog/pedir-documentacion-clientes-estudio-contable-whatsapp'
+      ? '/demo?desde=guia-comprobantes'
+      : buildDemoLink(rubroSlug);
     if (post.category === 'recordatorio-de-turnos') {
       assert.equal($('article header [data-sales-intro] p').length, 2, `${path}: two pitch lines`);
       assert.equal($('article [data-cta="blog-demo"]').length, 0, `${path}: no second pitch after the guide`);

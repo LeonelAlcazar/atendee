@@ -11,7 +11,7 @@ summary: >-
   responde, el asistente puede guardar una nota sobre lo que informa; tu equipo
   revisa los documentos y confirma si la entrega está completa.
 publishedAt: '2026-11-14'
-updatedAt: '2026-11-14'
+updatedAt: '2026-12-17'
 category: servicios-profesionales
 sector: Estudios contables
 tags:
@@ -48,7 +48,7 @@ faq:
       real.
 sources: []
 ---
-Programá con Atende el pedido mensual de documentación por WhatsApp y dejá de escribir el mismo mensaje a cada cliente. Tu equipo elige qué pedir, a quién y cuándo, y supervisa las respuestas desde la bandeja compartida. [Pedí una demo](/demo) y armemos el primer pedido de tu estudio.
+Programá con Atende el pedido mensual de documentación por WhatsApp y dejá de escribir el mismo mensaje a cada cliente. Tu equipo elige qué pedir, a quién y cuándo, y supervisa las respuestas desde la bandeja compartida. [Pedí una demo](/demo?desde=guia-comprobantes) y armemos el primer pedido de tu estudio.
 
 ## Qué resuelve un pedido mensual programado
 
@@ -98,4 +98,4 @@ Después del envío, mirá su registro y las respuestas: qué mensajes se enviar
 
 Antes del próximo período, ajustá el texto y los destinatarios. La regla no excluye automáticamente a quien ya contestó. Si necesitás ejecutar una regla activa fuera de su fecha, **Enviar ahora** usa la versión guardada y mantiene el calendario previsto.
 
-Empezá por un pedido concreto y un grupo conocido. En la [demo de Atende](/demo) podemos recorrer el mensaje, la respuesta del cliente y el punto en el que tu equipo revisa los papeles.
+Mirá cómo [programar pedidos según los pendientes de Google Sheets](/estudios-contables). Empezá por un pedido concreto y un grupo conocido. En la [demo de Atende](/demo?desde=guia-comprobantes) podemos recorrer el mensaje, la respuesta del cliente y el punto en el que tu equipo revisa los papeles.

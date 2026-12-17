@@ -28,6 +28,8 @@ const columns: { title: string; links: FooterLink[] }[] = [
     title: 'Rubros',
     links: [
       { href: '/casos-de-uso', label: 'Todos los rubros' },
+      { href: '/odontologia', label: 'Centros odontológicos' },
+      { href: '/estudios-contables', label: 'Estudios contables' },
       ...rubros.map((rubro) => ({
         href: `/casos-de-uso/${rubro.slug}`,
         label: rubro.name,

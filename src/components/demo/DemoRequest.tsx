@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { campaigns } from '@/content/campaigns';
+import { ChatMockup } from '@/components/ui/ChatMockup';
 import { RubroShowcase } from '@/components/landing/RubroShowcase';
 import { buildWaLink, waRef } from '@/lib/wa';
 import { site } from '@/content/site';
@@ -32,9 +34,13 @@ export function DemoRequest() {
 
   const pricing = context?.source === 'precios';
   const task = choice?.task ?? context?.task ?? '';
+  const source = context?.source === 'guia-comprobantes' ? 'estudios-contables' : context?.source;
+  const campaign = (source === 'odontologia' || source === 'estudios-contables') && context?.task === task && !choice?.slug
+    ? campaigns[source]
+    : undefined;
   const title = pricing
     ? 'Cotizá la conexión con tu sistema.'
-    : titles[task] ?? 'Reservá turnos o tomá pedidos por WhatsApp.';
+    : campaign?.demoTitle ?? titles[task] ?? 'Reservá turnos o tomá pedidos por WhatsApp.';
   // Two industries can share a task. Keep the exact one the visitor picked.
   const exampleSlug =
     choice?.slug ??
@@ -52,6 +58,7 @@ export function DemoRequest() {
         </p>
       </div>
       <div id={demoFormId} className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+        <div id="demo-consent" />
         <DemoForm
           ready={ready}
           context={context}
@@ -62,7 +69,7 @@ export function DemoRequest() {
           Sin formulario
           <a
             href={buildWaLink(
-              'Hola, quiero pedir una demo de Atende para mi negocio.',
+              campaign?.request ?? 'Hola, quiero pedir una demo de Atende para mi negocio.',
               waRef('/demo', 'directo'),
             )}
             target="_blank"
@@ -82,7 +89,9 @@ export function DemoRequest() {
         </p>
       </div>
       <div className="min-w-0">
-        <RubroShowcase
+        {campaign ? (
+          <ChatMockup messages={campaign.messages} result={campaign.result} className="mx-auto lg:mx-0" />
+        ) : <RubroShowcase
           key={exampleSlug}
           initialSlug={exampleSlug}
           compact
@@ -97,7 +106,7 @@ export function DemoRequest() {
             play: showcase.play,
             linkPrefix: showcase.linkPrefix,
           }}
-        />
+        />}
       </div>
     </section>
   );

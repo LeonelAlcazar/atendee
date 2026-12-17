@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { site } from '@/content/site';
@@ -59,13 +60,17 @@ export function MetaPixelPreferences() {
   const [editing, setEditing] = useState(false);
   // Starts out of sight until measured, so it never flashes over the form.
   const [place, setPlace] = useState<Place>('aside');
+  const [inlineSlot, setInlineSlot] = useState<HTMLElement | null>(null);
   const card = useRef<HTMLElement>(null);
   const initialized = useRef(false);
   const lastPage = useRef<string | null>(null);
   const asking = choice === null && !editing;
 
   useLayoutEffect(() => {
-    if (!asking) {
+    // On the demo page keep the notice in the flow, clear of both title and form.
+    const slot = asking && pathname === '/demo' ? document.getElementById('demo-consent') : null;
+    setInlineSlot(slot);
+    if (slot || !asking) {
       setPlace('bottom');
       return;
     }
@@ -178,22 +183,15 @@ export function MetaPixelPreferences() {
   }
 
   if (choice === undefined) return null;
-  return (
+  const notice = (
     <>
       {choice === 'granted' && pathname && <FunnelViews pathname={pathname} />}
-      <button
-        type="button"
-        className="inline-flex min-h-11 items-center hover:text-ink"
-        onClick={() => setEditing(true)}
-      >
-        Cookies publicitarias
-      </button>
       {(choice === null || editing) && (
         <section
           ref={card}
           aria-label="Preferencias de cookies publicitarias"
           data-place={place}
-          className={`fixed inset-x-3 z-50 mx-auto max-w-lg rounded-2xl bg-surface p-5 text-base text-ink shadow-float ${
+          className={inlineSlot ? 'mb-4 rounded-2xl bg-surface p-3 text-sm text-ink shadow-card' : `fixed inset-x-3 z-50 mx-auto max-w-lg rounded-2xl bg-surface p-3 text-sm text-ink shadow-float ${
             place === 'top' ? 'top-[72px]' : 'bottom-3'
           } ${
             place === 'aside'
@@ -202,13 +200,12 @@ export function MetaPixelPreferences() {
           }`}
         >
           <p>
-            ¿Aceptás cookies para medir anuncios con Meta y Google y grabar
-            cómo navegás por el sitio con Microsoft Clarity?{' '}
+            ¿Aceptás cookies de Meta y Google para medir anuncios y de Microsoft Clarity para grabar tu navegación?{' '}
             <Link href="/politica-de-privacidad#cookies" className="underline">
-              Ver política de privacidad
+              Privacidad
             </Link>
           </p>
-          <div className="mt-4 flex gap-3">
+          <div className="mt-2 flex flex-wrap gap-3">
             <button
               type="button"
               className="min-h-11 rounded-full px-5 font-semibold ring-1 ring-line-strong"
@@ -226,6 +223,14 @@ export function MetaPixelPreferences() {
           </div>
         </section>
       )}
+    </>
+  );
+  return (
+    <>
+      <button type="button" className="inline-flex min-h-11 items-center hover:text-ink" onClick={() => setEditing(true)}>
+        Cookies publicitarias
+      </button>
+      {inlineSlot ? createPortal(notice, inlineSlot) : notice}
     </>
   );
 }

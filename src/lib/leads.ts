@@ -1,3 +1,7 @@
+import { pages } from '../content/pages';
+
+export const accountingGuide = '/blog/pedir-documentacion-clientes-estudio-contable-whatsapp';
+
 export const demoFormId = 'demo-a-medida';
 
 export const demoTasks = [
@@ -30,6 +34,9 @@ type DemoSource = {
 };
 
 const demoSources: Record<string, DemoSource> = {
+  odontologia: { path: pages.dental.path, task: demoTasks[0] },
+  'estudios-contables': { path: pages.accounting.path, task: demoTasks[6] },
+  'guia-comprobantes': { path: accountingGuide, task: demoTasks[6] },
   'clinicas-y-consultorios': {
     path: '/casos-de-uso/clinicas-y-consultorios',
     task: demoTasks[0],
@@ -149,6 +156,12 @@ export function buildLeadMessage({
       : 'Hola, quiero pedir una demo de Atende para mi negocio.',
     `Negocio: ${company.trim().slice(0, 100)}`,
     `Quiero automatizar: ${task}`,
+    ...(task === demoTasks[6] && (source === 'estudios-contables' || source === 'guia-comprobantes')
+      ? ['Quiero pedir los comprobantes del mes a quienes figuran con pendientes en mi planilla.']
+      : []),
+    ...(task === demoTasks[0] && source === 'odontologia'
+      ? ['Quiero ver cómo se reserva con la agenda de cada odontólogo.']
+      : []),
     ...(system?.trim() ? [`Hoy la llevo en: ${system.trim()}`] : []),
     ...(volume?.trim()
       ? [`Consultas por WhatsApp al mes: ${volume.trim()}`]

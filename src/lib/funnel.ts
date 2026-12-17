@@ -2,7 +2,7 @@ import { googleAnalyticsId, sendGoogleEventBeforeNavigation } from './google-ads
 import { getDemoContext } from './leads';
 import type { Conversion } from './conversions';
 
-export type FunnelView = 'signup_hero' | 'demo_page' | 'demo_form' | 'pricing_plans' | 'pricing_calculator';
+export type FunnelView = 'campaign_example' | 'signup_hero' | 'demo_page' | 'demo_form' | 'pricing_plans' | 'pricing_calculator';
 export type DemoChannel = 'whatsapp' | 'email';
 export type DemoField = 'company' | 'task' | 'system' | 'volume' | 'notes';
 

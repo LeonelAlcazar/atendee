@@ -208,3 +208,20 @@ describe('shared demo links', () => {
     expect(message).toContain('Referencia: atende.com.ar/precios');
   });
 });
+
+describe('B2B campaigns', () => {
+  it.each([
+    ['/estudios-contables', 'estudios-contables', 6, 'comprobantes'],
+    ['/blog/pedir-documentacion-clientes-estudio-contable-whatsapp', 'guia-comprobantes', 6, 'comprobantes'],
+    ['/odontologia', 'odontologia', 0, 'odontólogo'],
+  ] as const)('keeps the task and source from %s through the draft', (path, source, index, text) => {
+    const href = demoHrefForPath(path);
+    expect(href).toBe('/demo?desde=' + source);
+    const task = demoTasks[index];
+    expect(getDemoContext(new URL(href, 'https://www.atende.com.ar').searchParams)).toEqual({ path, source, task });
+    const draft = buildLeadMessage({ company: 'Prueba', task, source });
+    expect(draft).toContain(text);
+    expect(draft).toContain(path);
+    expect(buildLeadMessage({ company: 'Prueba', task: demoTasks[1], source })).not.toContain(text);
+  });
+});
