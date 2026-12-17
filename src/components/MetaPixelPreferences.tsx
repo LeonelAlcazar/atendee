@@ -4,10 +4,12 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { site } from '@/content/site';
+import { updateClarityConsent } from '@/lib/clarity';
 import { loadMetaPixel } from '@/lib/meta-pixel';
 import type { Conversion } from '@/lib/conversions';
 import {
   adsConsentKey as storageKey,
+  previousConsentKey,
   isGoogleAdsLead,
   sendGoogleAdsLead,
   updateGoogleConsent,
@@ -15,13 +17,14 @@ import {
 import { setFunnelConsent, trackFunnelConversion } from '@/lib/funnel';
 import { FunnelViews } from './FunnelViews';
 
-// One card for Meta, Google Ads and detailed funnel measurement in GA4.
+// One card for Meta, Google Ads, GA4 and Microsoft Clarity.
 type Choice = 'granted' | 'denied';
 
 function readChoice(): Choice | null {
   try {
     const saved = localStorage.getItem(storageKey);
     if (saved === 'granted' || saved === 'denied') return saved;
+    if (localStorage.getItem(previousConsentKey) === 'denied') return 'denied';
   } catch {
     // Visitors can still choose for this page when storage is unavailable.
   }
@@ -145,6 +148,7 @@ export function MetaPixelPreferences() {
 
   useEffect(() => {
     if (choice !== undefined) {
+      updateClarityConsent(choice === 'granted');
       shareRegistrationChoice(choice);
       updateGoogleConsent(choice === 'granted');
     }
@@ -198,9 +202,8 @@ export function MetaPixelPreferences() {
           }`}
         >
           <p>
-            ¿Aceptás que compartamos con Meta y Google tus visitas y los pasos
-            para escribirnos, pedir una demo o crear tu cuenta, para medir
-            nuestros anuncios?{' '}
+            ¿Aceptás cookies para medir anuncios con Meta y Google y grabar
+            cómo navegás por el sitio con Microsoft Clarity?{' '}
             <Link href="/politica-de-privacidad#cookies" className="underline">
               Ver política de privacidad
             </Link>

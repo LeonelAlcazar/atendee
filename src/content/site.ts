@@ -2,6 +2,7 @@ export const site = {
   name: 'Atende',
   domain: 'atende.com.ar',
   url: 'https://www.atende.com.ar',
+  clarityProjectId: 'zup5fxgebd',
   metaPixelId: '5211765862383241',
   appUrl: 'https://app.atende.com.ar',
   tagline: 'Conectado a tu agenda, Atende reserva el turno mientras vos atendés.',

@@ -6,9 +6,9 @@ import type { Conversion } from './conversions';
 // after the visitor accepts advertising cookies. Consent mode keeps Google's ad
 // cookies off until then.
 
-// The cookie card's saved choice. The name predates Google; keeping it keeps
-// every answer already given.
-export const adsConsentKey = 'atende:meta-pixel-consent';
+// Earlier grants did not cover Clarity. Keep honoring earlier refusals.
+export const previousConsentKey = 'atende:meta-pixel-consent';
+export const adsConsentKey = 'atende:cookie-consent:v2';
 
 // The "Submit lead form" conversion action.
 export const googleAdsLead = {

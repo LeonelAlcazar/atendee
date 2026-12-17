@@ -3,7 +3,7 @@ import { LegalDocument } from '@/components/legal/LegalDocument';
 import { site } from '@/content/site';
 import { createPageMetadata } from '@/lib/metadata';
 
-const lastUpdated = '11 de diciembre de 2026';
+const lastUpdated = '17 de diciembre de 2026';
 const linkClass =
   'font-medium text-ink underline decoration-ink/30 underline-offset-4 transition-colors duration-200 hover:decoration-ink';
 
@@ -293,6 +293,14 @@ const sections = [
           escribís en los formularios. Con tu permiso, Google Ads también puede
           asociar tus acciones a un anuncio. Google recibe información de la
           página y del navegador, además de tu dirección IP.
+        </p>
+        <p>
+          Si aceptás las cookies publicitarias, Microsoft Clarity registra cómo
+          navegás por el sitio, incluidos los clics y desplazamientos. Usamos
+          las grabaciones de sesiones y los mapas de calor para detectar
+          dificultades de uso. Microsoft puede usar cookies para reconocer
+          visitas sucesivas. Podés retirar tu permiso en «Cookies publicitarias»
+          al pie del sitio.
         </p>
         <p>
           Podés configurar tu navegador para bloquear o eliminar cookies, aunque
