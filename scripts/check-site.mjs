@@ -519,6 +519,8 @@ try {
   assert.equal(demoHero.find(`#${demoFormId} form button[type="submit"][value="whatsapp"]`).length, 1,
     '/demo: the tailored demo form is in the first section');
   assert.equal(demoHero.find('a[data-cta^="demo-assistant-"]').length, 0, '/demo: assistant stays secondary');
+  assert.equal(demoHero.find(`#${demoFormId} > [data-consent-slot]:last-child`).length, 1,
+    '/demo: the first cookie notice follows the form and its direct contact links');
   const exampleLinks = demoHero.find('[data-cta="demo-form-link"]');
   assert.equal(exampleLinks.length, rubros.length, '/demo: every industry can fill the task');
   const formLink = `#${demoFormId}`;
@@ -725,6 +727,7 @@ try {
   );
   const heroForm = home('main form[data-consent-avoid]');
   assert.equal(heroForm.length, 1, 'Home hero form');
+  assert.equal(heroForm.next('[data-consent-slot]').length, 1, 'Home cookie notice follows all hero actions');
   assert.equal(heroForm.attr('action'), `${appOrigin}/empezar`, 'Hero form opens the sign-up door');
   assert.equal(heroForm.attr('method')?.toLowerCase(), 'get', 'Hero form is a plain GET');
   assert.deepEqual(
@@ -843,15 +846,15 @@ try {
       );
       assert.equal(picker.find('p').text(), post.messages[0].text, `${path}: initial message`);
       assert.equal(picker.find('button[type="button"]').length, 1, `${path}: copy button`);
+      assert.equal(picker.children('[data-consent-slot]:last-child').length, 1,
+        `${path}: the cookie notice follows the copy control`);
       for (const { text } of post.messages)
         assert.ok($('.blog-prose').text().includes(text), `${path}: template readable without JS`);
     }
     // A per-post rubro wins over the topic default; demo CTAs keep it.
     const rubroSlug =
       post.rubro === 'ninguno' ? undefined : (post.rubro ?? rubroByTopic[post.category]);
-    const demoHref = path === '/blog/pedir-documentacion-clientes-estudio-contable-whatsapp'
-      ? '/demo?desde=guia-comprobantes'
-      : buildDemoLink(rubroSlug);
+    const demoHref = demoHrefForPath(path, rubroSlug);
     if (post.category === 'recordatorio-de-turnos') {
       assert.equal($('article header [data-sales-intro] p').length, 2, `${path}: two pitch lines`);
       assert.equal($('article [data-cta="blog-demo"]').length, 0, `${path}: no second pitch after the guide`);
@@ -956,6 +959,14 @@ try {
         `${path}: related article`,
       );
   }
+  const directory = documents.get('/blog');
+  assert.deepEqual(
+    directory('[data-guide-directory] li a').map((_, el) => directory(el).attr('href')).get().sort(),
+    posts.map((post) => `/blog/${post.slug}`).sort(),
+    'The directory lists every published guide exactly once without JavaScript',
+  );
+  assert.match(home('title').text(), /^Atende — /);
+  assert.equal(documents.get('/precios')('main [data-consent-slot]').length, 1);
   const feedResponse = await fetch(base + '/blog/feed.xml');
   assert.equal(feedResponse.status, 200);
   assert.match(

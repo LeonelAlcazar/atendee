@@ -15,6 +15,7 @@ export function PostCard({ post }: { post: BlogPost }) {
       </p>
       <h3 className="mt-3 text-balance text-xl font-semibold leading-snug tracking-[-0.02em]">
         <Link
+          prefetch={false}
           href={`/blog/${post.slug}`}
           className="after:absolute after:inset-0 after:rounded-3xl"
         >
@@ -28,18 +29,14 @@ export function PostCard({ post }: { post: BlogPost }) {
         Actualizado el{' '}
         <time dateTime={post.updatedAt}>{formatBlogDate(post.updatedAt)}</time>
       </p>
-      <Link
-        href={`/blog/${post.slug}`}
-        aria-label={`Leer: ${post.title}`}
-        className="relative mt-2 inline-flex min-h-11 w-fit items-center gap-1.5 text-[0.9375rem] font-semibold text-coral-strong underline-offset-4 hover:underline"
-      >
+      <span aria-hidden="true" className="pointer-events-none mt-2 inline-flex min-h-11 w-fit items-center gap-1.5 text-[0.9375rem] font-semibold text-coral-strong">
         Leer guía
         <ArrowRight
           size={16}
           aria-hidden="true"
           className="transition-transform duration-200 ease-smooth group-hover:translate-x-0.5"
         />
-      </Link>
+      </span>
     </article>
   );
 }

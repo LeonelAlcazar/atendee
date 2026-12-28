@@ -119,7 +119,7 @@ const clinicas: Rubro = {
   title: 'WhatsApp para clínicas, consultorios y veterinarias: turnos',
   description:
     'Conectado a tu agenda, Atende reserva y reprograma turnos por WhatsApp según obra social y tipo de consulta. Lo clínico siempre pasa a una persona.',
-  updated: '2026-12-11',
+  updated: '2026-12-28',
   h1: {
     before: 'Reservá y reprogramá turnos',
     accent: 'por WhatsApp.',
@@ -241,7 +241,7 @@ const clinicas: Rubro = {
         },
         {
           title: 'Recordatorio del día anterior',
-          text: 'Tu agenda puede iniciar un aviso de texto cuando se acerca un turno si se conecta a Atende a pedido. Definí el horario y cómo verificar que el turno siga vigente. [Cómo preparar los recordatorios](/blog/recordatorios-de-turnos-por-whatsapp).',
+          text: 'Con Turnos en Atende, recepción puede activar avisos por WhatsApp para las citas confirmadas con teléfono. El mensaje incluye fecha y hora, sin datos clínicos. Si el paciente pide otro día, el equipo puede seguir el cambio desde la bandeja. [Cómo activar los recordatorios](/blog/recordatorios-de-turnos-por-whatsapp).',
         },
         {
           title: 'Cuando recepción quiere seguir',
@@ -298,7 +298,7 @@ const peluquerias: Rubro = {
   title: 'WhatsApp para peluquerías, estética y gimnasios: turnos y cupos',
   description:
     'Conectado a tu agenda, Atende reserva el lugar según duración del servicio y profesional, o el cupo de la clase. La seña la confirma tu equipo.',
-  updated: '2026-12-11',
+  updated: '2026-12-28',
   h1: {
     before: 'Reservá turnos por WhatsApp',
     accent: 'mientras atendés.',
@@ -451,7 +451,7 @@ const peluquerias: Rubro = {
     },
     {
       q: '¿Manda recordatorios para que no falten?',
-      a: 'Para recordar un turno puntual, tu agenda tiene que iniciar el aviso con una conexión a pedido. Para un texto en un día fijo, como el recordatorio semanal de una clase, tu equipo puede programar un mensaje recurrente a los contactos que elija.',
+      a: 'Sí. Si agendás el turno de color en Atende y activás los recordatorios en Contactos, la clienta puede recibir el aviso el día anterior. Hace falta que el turno esté confirmado y tenga teléfono. Si usás otra agenda, vemos a pedido cómo conectarla.',
     },
   ],
   guides: [

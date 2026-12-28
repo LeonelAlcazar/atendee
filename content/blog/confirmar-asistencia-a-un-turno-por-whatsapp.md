@@ -4,10 +4,10 @@ seoTitle: 'Cómo confirmar asistencia a un turno por WhatsApp'
 description: 'Qué preguntar en WhatsApp para confirmar un turno y qué anotar en la agenda cuando contestan «voy», llega un mensaje ambiguo o la persona cambia de idea.'
 summary: 'Pedí que la persona confirme una fecha y una hora concretas. Cuando responde que va, verificá que el turno siga vigente y registrá la confirmación sobre esa reserva. Una consulta, un «gracias» o un mensaje leído dejan la asistencia pendiente. Al llegar la persona, recepción puede registrar que efectivamente vino.'
 salesIntro:
-  - 'Conectado a tu agenda, a pedido, Atende anota el «sí, voy».'
-  - 'Tu equipo lo ve en la agenda y sigue los cambios desde la bandeja.'
+  - 'Confirmá por WhatsApp quién piensa venir al turno. Tu equipo puede leer el «sí, voy» en la bandeja de Atende.'
+  - 'Para guardar esa respuesta en una agenda externa, hace falta una conexión a pedido que permita anotarla.'
 publishedAt: '2026-11-26'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-28'
 category: recordatorio-de-turnos
 tags: ['confirmación de asistencia', 'turnos por WhatsApp', 'recepción']
 related:
@@ -27,7 +27,7 @@ faq:
 
 «¿Vas a venir o querés que te cambiemos el turno?» parece una buena pregunta hasta que te responden «sí». Para confirmar asistencia, nombrá el turno y hacé una pregunta sobre una sola decisión. Podés dejar aparte la opción de pedir un cambio. Por ejemplo, «¿Contamos con vos para el jueves 3 de diciembre a las 10 en la sede Centro? Si necesitás otro horario, escribinos por acá».
 
-La confirmación registra que la persona tiene previsto asistir. La llegada se anota cuando se presenta. Conservar esos dos momentos por separado permite ver cuántas personas confirmaron el día anterior y cuántas finalmente vinieron.
+En Turnos de Atende, «confirmado» significa que la cita está reservada. El [recordatorio de la agenda](/blog/recordatorios-de-turnos-por-whatsapp) incluye el día y la hora e invita a escribir para pedir un cambio. Si necesitás un «sí, voy», recepción puede preguntarlo en el chat. La respuesta queda en la bandeja. Para saber cuántas personas finalmente vinieron, tu equipo tiene que registrar las llegadas por separado.
 
 ## Cómo leer las respuestas que quedan a mitad de camino
 
@@ -43,7 +43,7 @@ Si te escribe desde un número compartido, preguntá por cuál fecha y hora cons
 
 ## De «gracias» a una confirmación guardada en la agenda
 
-Ejemplo ilustrativo. Una academia de música recibe a una persona para una clase de prueba. Su sistema inició el recordatorio por WhatsApp mediante el envío de Atende habilitado a pedido. La conexión a la agenda de la academia permite registrar la confirmación de esa clase.
+Ejemplo ilustrativo. Una academia de música usa una agenda externa que distingue entre reservar una clase de prueba y confirmar que la persona piensa venir. La conexión a pedido permite iniciar el aviso por WhatsApp y registrar la respuesta en esa agenda.
 
 > «Gracias, ¿es donde está el timbre azul?»
 >

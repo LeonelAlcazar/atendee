@@ -17,7 +17,7 @@ export const blogTopics = [
     description:
       'Elegí un texto para recordar la cita, decidí cuándo enviarlo y encontrá ejemplos para tu consultorio, tu peluquería o tus visitas a domicilio.',
     intro:
-      'Si hoy avisás a mano, empezá por [los mensajes que podés copiar](/blog/mensajes-de-recordatorio-de-turnos). Para que el aviso salga desde tu agenda, mirá [cómo funciona el envío a pedido](/blog/recordatorios-de-turnos-por-whatsapp).',
+      'Para avisar a mano, elegí [un mensaje para copiar](/blog/mensajes-de-recordatorio-de-turnos). Si ya usás Turnos en Atende, podés [activar los recordatorios](/blog/recordatorios-de-turnos-por-whatsapp) para que salgan el día anterior. Tu equipo supervisa las respuestas. Para otra agenda, consultá por la conexión a medida.',
   },
   {
     slug: 'guias',
@@ -49,7 +49,7 @@ export const blogTopics = [
     description:
       'Reservar o reprogramar el turno por WhatsApp en clínicas, odontología y veterinarias. Solo consultas administrativas: lo clínico sigue siempre con una persona.',
     intro:
-      'Recepción repite lo mismo toda la mañana: dar el turno, pasarlo de fecha, preguntar la obra social. Conectado a tu agenda, Atende [reserva o reprograma el turno](/servicios/turnos-whatsapp) en el chat; esa conexión se arma a pedido para tu consultorio, y sin ella toma el pedido y recepción lo confirma. Cómo queda en cada especialidad, en [clínicas y consultorios](/casos-de-uso/clinicas-y-consultorios).',
+      'Para [reservar y reprogramar turnos](/servicios/turnos-whatsapp), configurá la agenda de cada profesional en Atende o consultá por la conexión con tu sistema. Sin agenda, recepción confirma la solicitud. Mirá cómo trabaja el equipo en [clínicas y consultorios](/casos-de-uso/clinicas-y-consultorios) y [centros odontológicos](/odontologia).',
   },
   {
     slug: 'belleza-y-bienestar',
@@ -112,7 +112,7 @@ export const blogTopics = [
 export type BlogTopicSlug = (typeof blogTopics)[number]['slug'];
 export const buyerLinkByTopic: Record<BlogTopicSlug, { href: string; label: string }> = {
   'bot-de-whatsapp': { href: '/servicios', label: 'Ver qué tareas puede terminar Atende' },
-  'recordatorio-de-turnos': { href: '/demo', label: 'Pedí una demo de recordatorios' },
+  'recordatorio-de-turnos': { href: buildDemoLink('recordatorios'), label: 'Pedí una demo de recordatorios' },
   guias: { href: '/precios#calculadora', label: 'Estimar las respuestas de mi negocio' },
   alternativas: { href: '/precios', label: 'Comparar los planes de Atende' },
   automotor: { href: '/casos-de-uso/concesionarias-e-inmobiliarias#demo', label: 'Ver cómo la demo calcula cuotas y registra al interesado' },

@@ -11,7 +11,7 @@ summary: >-
   recepción confirma. Sobre coberturas contesta con lo que cargaste; síntomas,
   resultados y órdenes siguen en manos de una persona.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-28'
 category: salud
 sector: Clínicas y consultorios
 tags:
@@ -26,9 +26,10 @@ related:
 faq:
   - q: ¿Atende puede reservar turnos en la agenda de la clínica?
     a: >-
-      Sí, con la agenda conectada: ofrece horarios, reserva o reprograma y lo
-      confirma en el chat. Esa conexión se arma a pedido para cada clínica. Sin
-      ella, el asistente junta el pedido y recepción confirma el turno.
+      Sí. Con Turnos configurado en Atende, el asistente activo en WhatsApp
+      ofrece horarios libres, reserva o reprograma y confirma el cambio.
+      Si la clínica usa otra agenda, la conexión se arma a pedido. Sin acceso
+      a esa agenda, el asistente toma el pedido y recepción confirma.
   - q: ¿Qué pasa si un paciente manda la foto de la orden por WhatsApp?
     a: >-
       La foto llega a la bandeja. El asistente recibe el texto al pie y sabe
@@ -65,7 +66,7 @@ Si buscás un chatbot de WhatsApp para tu clínica o consultorio, esa es la part
 | "¿Me explicás este resultado?" | No opina y deriva | El profesional |
 | "Tengo un dolor fuerte en el pecho" | No evalúa y pasa el teléfono de guardia | Guardia o emergencias |
 
-La última fila necesita una decisión previa. Cuando el asistente deriva, el chat queda en "Necesita humano" dentro de la bandeja y nadie recibe una alerta especial. A las tres de la mañana esa marca no ayuda a nadie, así que el "Contexto del asistente" tiene que decir qué contestar ante cualquier síntoma: el teléfono de guardia o la indicación de ir a una emergencia. Redactalo con la dirección médica y no lo dejes librado a lo que el asistente deduzca.
+La última fila necesita una decisión previa. Cuando el asistente deriva, el chat queda en «Necesita atención» dentro de la bandeja. Si nadie del equipo está de guardia, la persona necesita saber a quién acudir. Acordá con la dirección médica qué canal de guardia informar y dejalo escrito en las instrucciones del asistente.
 
 ## Primera consulta, control y sobreturno no entran en el mismo hueco
 
@@ -113,17 +114,17 @@ Ejemplo ilustrativo de una clínica con su agenda conectada:
 >
 > Asistente: Te reservé el martes a las 9:30 con cardiología en sede Centro. Traé DNI, credencial y orden.
 
-El "te reservé" sale únicamente porque la agenda devolvió el turno confirmado. Esa conexión se arma a pedido para tu clínica, según el sistema que usen. Contamos [cómo se encara la conexión con tu agenda](/integraciones), y [turnos y reservas](/servicios/turnos-whatsapp) repasa cada acción.
+El «te reservé» sale cuando la agenda confirma el turno. Podés [configurar los servicios y horarios de cada profesional en Atende](/servicios/turnos-whatsapp). Si tu clínica ya trabaja con otro sistema, consultá [cómo conectar esa agenda](/integraciones).
 
 Sin agenda conectada, la última línea es otra: "Anoté cardiología, primera vez, martes a la mañana en sede Centro. El turno todavía no está reservado: recepción te confirma el horario por acá." Recepción lo cierra desde la bandeja, donde ves toda la conversación.
 
 ## Cuando recepción quiere seguir el chat a mano
 
-Una autorización complicada suele llevar varios mensajes, y responderle al paciente desde la bandeja, o anotarte como responsable con "Asignarme", deja al asistente activo. Para que no se meta en ese chat, pasalo a "Necesita humano". Tampoco eso es definitivo: cuando el paciente lleva 12 horas sin escribir la conversación se cierra sola, y su siguiente mensaje lo recibe otra vez el asistente. Lo que tenga que sobrevivir de un día para otro va en "Notas internas", que ve solo tu equipo.
+Una autorización complicada suele llevar varios mensajes. Responder desde la bandeja o elegir «Asignarme» deja al asistente activo. Para seguir vos, tocá «Atender yo». Mientras el chat esté en «Necesita atención», el asistente no responde y se omiten los recordatorios de Turnos.
 
 ## Antes de vincular el número de la clínica
 
-El asistente queda activo desde que el número se conecta y atiende a cualquier paciente. Por eso esta lista se completa antes de conectarlo, y se ensaya en el chat de prueba de tu espacio, que es gratis antes de elegir un plan y no le escribe a nadie. Una prueba desde otro celular, con los pacientes ya escribiendo, usa respuestas del plan. La línea de la clínica entra por la API oficial de Meta. Cada espacio lleva un solo número, así que si cada sede tiene su propio WhatsApp, cada una necesita su espacio.
+Antes de activar el asistente en WhatsApp, ensayá las respuestas con ejemplos ficticios en el chat de prueba gratuito de tu espacio. Ahí no se reservan turnos de Atende. Otras herramientas conectadas pueden ejecutar acciones reales. Si cada sede tiene su propio número, cada una necesita su espacio.
 
 Dejá listo esto:
 
@@ -133,4 +134,4 @@ Dejá listo esto:
 4. La respuesta exacta ante síntomas, con el teléfono de guardia.
 5. Requisitos de cada estudio, tal como los aprobó la dirección médica.
 
-Los recordatorios del turno también se arman a pedido. Atende no escribe primero por su cuenta, y mandar mensajes que el paciente no espera puede traer restricciones de WhatsApp; lo desarrollamos en [recordatorios de turnos por WhatsApp](/blog/recordatorios-de-turnos-por-whatsapp).
+Si llevás la agenda en Atende, recepción puede [activar los recordatorios de turnos por WhatsApp](/blog/recordatorios-de-turnos-por-whatsapp) desde Contactos → Mensajes recurrentes. Verificá primero que cada persona haya aceptado recibirlos. El aviso lleva fecha y hora, sin el motivo de la consulta. Con Meta, la plantilla necesita aprobación.

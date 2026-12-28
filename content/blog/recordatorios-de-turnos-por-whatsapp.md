@@ -2,20 +2,19 @@
 title: 'Cómo enviar recordatorios de turnos por WhatsApp desde tu agenda'
 seoTitle: 'Cómo enviar recordatorios de turnos por WhatsApp desde tu agenda'
 description: >-
-  Qué necesita tu agenda para mandar un recordatorio de turno por WhatsApp,
-  cómo pedir permiso y cuándo podés registrar una confirmación o mover la cita.
+  Activá los recordatorios de turnos por WhatsApp en Atende. Mirá cuándo sale el aviso, qué recibe tu cliente y cómo cambiar la cita desde el chat.
 summary: >-
-  Para enviar un recordatorio por cada cita, tu agenda verifica que el turno
-  siga vigente y le indica a Atende cuándo avisar a la persona que aceptó
-  recibirlo. El envío desde tu sistema se habilita a pedido. Para reprogramar
-  por chat, la agenda también tiene que aceptar cambios. Si llevás los turnos
-  en una planilla de Google Sheets conectada, podés programar una regla que
-  lea las filas que corresponde avisar.
+  Si llevás la agenda en Atende, entrá en Contactos → Mensajes recurrentes y
+  elegí «Activar recordatorios». Atende revisa los turnos confirmados con teléfono
+  y programa el aviso unas 24 horas antes, entre las 9 y las 20 h locales.
+  Tu equipo puede pausar los envíos. Si usás otra agenda compatible, la conexión
+  se arma a pedido. Para Google Sheets, podés programar una regla que lea las filas
+  de tu planilla.
 salesIntro:
-  - 'Conectado a tu agenda, a pedido, Atende avisa cada turno.'
-  - 'Si los turnos están en Google Sheets, tu equipo programa el aviso desde la planilla.'
+  - 'Recordá el turno de mañana por WhatsApp desde la agenda de Atende.'
+  - 'Tu equipo activa los avisos y sigue las respuestas. Si el cliente pide otro día, el asistente activo puede cambiar la cita en el chat.'
 publishedAt: '2026-11-06'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-28'
 category: recordatorio-de-turnos
 tags:
   - recordatorios
@@ -24,151 +23,110 @@ tags:
   - consentimiento
   - WhatsApp
 related:
-  - como-automatizar-whatsapp-clinicas
-  - como-automatizar-whatsapp-odontologicas
-  - como-automatizar-whatsapp-peluquerias
-  - agente-de-ia-para-whatsapp
+  - mensajes-de-recordatorio-de-turnos
+  - cuando-enviar-recordatorio-de-turnos
+  - reprogramar-turnos-desde-el-recordatorio
+  - evitar-recordatorios-de-turnos-duplicados
 faq:
-  - q: ¿Atende manda recordatorios de turnos?
+  - q: ¿Puedo cambiar el texto o elegir la hora de cada aviso?
     a: >-
-      Sí. Una agenda conectada a pedido puede indicar cuándo enviar cada aviso.
-      Si usás Google Sheets, una regla programada puede leer las filas de tu
-      planilla habilitada y mandar el texto con el horario. Para mover la cita
-      desde el chat, la agenda tiene que permitir ese cambio.
-  - q: ¿Pueden bloquear mi número por mandar recordatorios?
+      La opción Recordatorios de turnos usa un texto y una franja horaria
+      definidos por Atende. Podés activarla o pausarla. Para un aviso semanal
+      a una clase, por ejemplo, podés crear otro mensaje recurrente y elegir
+      el texto, los destinatarios y el horario.
+  - q: ¿Qué pasa si el cliente cancela después de recibir el mensaje?
     a: >-
-      Hay riesgo, por cualquier ruta. WhatsApp pide que cuentes con el permiso de
-      cada persona, y puede limitar o suspender cuentas que reciben quejas o mandan
-      mensajes no solicitados. Nadie te puede garantizar que no restrinja un
-      número.
-  - q: ¿Necesito la API oficial para mandar recordatorios?
+      Si el asistente está activo y puede cancelar en tu agenda, libera el
+      horario y confirma el cambio en el chat cuando queda guardado.
+      Si hace falta que intervenga recepción, tu equipo revisa la solicitud.
+      El mensaje que ya recibió el cliente queda en la conversación.
+  - q: ¿Hace falta una plantilla de WhatsApp para enviar el recordatorio?
     a: >-
-      Atende ya conecta tu número con la API oficial de Meta. Fuera de las 24
-      horas desde el último mensaje de la persona, esa plataforma exige una
-      plantilla aprobada, y Meta le cobra esos mensajes directo a tu negocio.
-  - q: ¿Qué dato no debería ir en un recordatorio de un consultorio?
+      Si tu espacio usa la API oficial de Meta, los recordatorios de Atende
+      requieren una plantilla aprobada. Podés verificar el estado en Mensajes
+      recurrentes. La aprobación depende de Meta.
+  - q: ¿Pueden restringir mi número por mandar recordatorios?
     a: >-
-      Lo que revele información de salud: diagnóstico, tratamiento o una
-      especialidad sensible. Alcanza con fecha, hora, lugar y una forma de cambiar
-      el turno. Las consultas clínicas van a una persona, y las reglas de tu
-      actividad las tiene que revisar quien te asesore.
+      Sí. WhatsApp puede limitar una cuenta que recibe quejas o manda mensajes
+      sin permiso. Escribile solo a quien aceptó recibir los avisos y respetá
+      los pedidos de baja.
+  - q: ¿Qué datos conviene evitar en un recordatorio de un consultorio?
+    a: >-
+      Evitá incluir diagnósticos, tratamientos o el motivo de la consulta.
+      El aviso de Turnos incluye el día y la hora. Derivá las consultas
+      clínicas a una persona del equipo.
 sources:
-  - title: 'WhatsApp Business: Política de mensajes (última actualización 23 de septiembre de 2026)'
+  - title: 'WhatsApp Business: Política de mensajes'
     url: 'https://whatsappbusiness.com/es-la/policy/'
-    checkedAt: '2026-11-06'
+    checkedAt: '2026-12-28'
   - title: 'Meta for Developers: categorización de plantillas'
     url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization'
-    checkedAt: '2026-11-06'
+    checkedAt: '2026-12-28'
   - title: 'Meta for Developers: obtener el consentimiento para WhatsApp'
     url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in'
-    checkedAt: '2026-11-06'
+    checkedAt: '2026-12-28'
   - title: 'Meta for Developers: precios de la Plataforma de WhatsApp Business'
     url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing'
-    checkedAt: '2026-11-26'
+    checkedAt: '2026-12-28'
   - title: 'Ley 25.326 de Protección de los Datos Personales (texto actualizado)'
-    url: 'https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm'
-    checkedAt: '2026-11-06'
+    url: 'https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion'
+    checkedAt: '2026-12-28'
 ---
 
-El martes a la tarde, una paciente recibe el recordatorio de su turno del miércoles. Contesta "no llego", el asistente le ofrece otro horario y el turno queda movido. El miércoles a las 10:30 queda libre para otra persona. Un recordatorio de turnos por WhatsApp vale eso: el aviso importa, y lo que pasa cuando la persona contesta importa más.
+El martes a la mañana, una clienta recibe por WhatsApp el recordatorio de su turno del miércoles. Pide pasarlo al viernes. Con Turnos configurado en Atende y el asistente activo, puede elegir un horario libre en ese mismo chat. Cuando la agenda guarda el cambio, recepción ya puede ofrecerle el miércoles a otra persona.
 
-Para avisar desde tu agenda, tu sistema de turnos verifica la cita e inicia el envío mediante una integración que se arma a pedido. Si recepción lleva los turnos en Google Sheets, también puede [programar la lectura de las citas vigentes desde una planilla](/blog/recordatorio-de-turnos-desde-una-planilla). En ese caso, la persona recibe los datos de la fila que cumple el filtro.
+## Cómo activar los recordatorios en Atende
 
-Ejemplo ilustrativo, con la agenda conectada y el recordatorio armado para ese consultorio:
+1. **Revisá tu agenda en Turnos.** Comprobá que las citas estén confirmadas y tengan el teléfono correcto. Antes de activar los envíos, verificá que las personas hayan aceptado recibir los avisos de tu negocio.
+2. **Entrá en Contactos → Mensajes recurrentes.** Buscá «Recordatorios de turnos» y elegí «Activar recordatorios». Atende toma las citas de tu agenda, sin que tengas que armar una lista cada día.
+3. **Revisá el estado.** Si usás la API oficial de Meta, esperá a que apruebe la plantilla. Mantené WhatsApp conectado. Desde Mensajes recurrentes podés consultar los envíos y pausar los avisos.
 
-> Consultorio: Hola, Ana. Te recordamos tu turno del miércoles a las 10:30 en el consultorio de Nueva Córdoba. Si no podés venir, avisanos por acá y lo cambiamos.
->
-> Paciente: No llego, ¿tenés algo el viernes?
->
-> Asistente: Tengo viernes 9:00 o 12:15. ¿Cuál te queda mejor?
->
-> Paciente: 12:15
->
-> Asistente: Listo, pasé tu turno al viernes a las 12:15. El del miércoles quedó libre.
+Si tu sistema ya manda un mensaje por la misma cita, elegí cuál de los dos vas a dejar activo. Así [evitás que lleguen dos recordatorios](/blog/evitar-recordatorios-de-turnos-duplicados).
 
-Esa última línea sale solo si la agenda confirmó el cambio. Esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta el pedido y tu equipo lo confirma.
+## Cuándo sale el aviso
 
-## Las cinco piezas de un recordatorio que sirve
+Atende programa el recordatorio unas 24 horas antes, entre las 9 y las 20 h de la zona horaria del turno. El horario de salida puede variar. Por ejemplo, si el turno es el miércoles a las 8, el aviso se programa para el martes a partir de las 9. Para una cita el miércoles a las 16, se programa cerca de las 16 del martes.
 
-**1. Una agenda al día.** Si recepción canceló un turno a las 9 y el mensaje sale a las 10, le recordás a alguien un turno que ya no existe. Revisá la fecha y el estado al preparar el aviso. Solo hace falta permiso para escribir en la agenda si además querés registrar la respuesta o mover la cita.
+Antes del envío, Atende vuelve a verificar la fecha, la hora y el teléfono. Si la cita se canceló o cambió, descarta el aviso del horario anterior. Si anotaste el turno después del momento previsto para avisar, revisá con tu equipo si hace falta escribirle a la persona.
 
-**2. El momento de envío.** Tu agenda decide cuándo corresponde avisar y le pide a Atende que envíe el texto. Probá qué pasa si hay feriados, si recién se reservó el turno o si se canceló antes del aviso.
+## Qué recibe tu cliente y cómo cambia el turno
 
-**3. Consentimiento.** La [política de WhatsApp](https://whatsappbusiness.com/es-la/policy/) dice que solo podés contactar a alguien si te dio su número y tenés su permiso para mandarle mensajes. Pedilo al dar el turno, en palabras simples: "¿Te avisamos por WhatsApp el día antes?". [Meta pide](https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in) que quede claro quién va a escribir y que la persona acepte recibir esos mensajes.
+Ejemplo ilustrativo. Una peluquería usa la agenda de Atende. La clienta tiene un turno para el miércoles 6 de enero y recibe el texto de Recordatorios de turnos con la fecha y la hora de su cita.
 
-**4. El texto.** Fecha, hora, lugar y qué hacer si no puede. Más abajo hay un ejemplo de qué dejar afuera.
+> Hola, te recordamos tu turno del 06/01 a las 10:30. Si necesitás cambiarlo, escribinos por acá.
 
-**5. Un plan para cada respuesta.** Sin esto, solo mandaste un mensaje y le sumaste trabajo a recepción.
+**Clienta** — No llego, ¿tenés algo el viernes?
 
-Si estás armando el primer aviso, podés elegir [un mensaje de recordatorio listo para adaptar](/blog/mensajes-de-recordatorio-de-turnos) y decidir [con cuánta anticipación mandarlo](/blog/cuando-enviar-recordatorio-de-turnos). Si ya recibís respuestas, fijate [cómo registrar un «sí, voy» en la agenda](/blog/confirmar-asistencia-a-un-turno-por-whatsapp).
+**Asistente** — Tengo el viernes a las 9 o a las 12:15. ¿Cuál te queda mejor?
 
-## Por qué la gente falta, y qué arregla un recordatorio
+**Clienta** — A las 12:15.
 
-No tenemos una cifra para prometerte. Cuánto baja el ausentismo depende de tu rubro y de tu agenda, y cualquier número que veas sin fuente es una suposición. Lo que sí podemos hacer es separar los motivos:
+**Asistente** — Listo, pasé tu turno al viernes 08/01 a las 12:15. El del miércoles quedó libre.
 
-- **Se olvidó.** Acá el recordatorio ayuda directo.
-- **No podía y no tenía cómo avisar.** Acá ayuda si puede responder y cambiar el turno en el mismo chat. Si tiene que llamar a un teléfono ocupado, no avisa.
-- **Le faltaba algo.** La orden, la autorización de la obra social, los estudios previos. Sirve si el aviso lo menciona con tiempo, no la noche anterior.
-- **No le importa perder el lugar.** Un recordatorio no lo arregla. Ahí juegan la seña o la política de cancelación que tengas.
+El asistente confirma el cambio recién cuando la agenda lo acepta. Si el cliente responde «sí, voy», esa respuesta queda en el chat. El turno ya estaba reservado y la agenda de Atende no registra si la persona finalmente asistió. Para medir las faltas, tu equipo puede [llevar un registro de asistencia](/blog/medir-ausentismo-con-recordatorios-de-turnos).
 
-Compará los turnos que se mantuvieron hasta la hora de atención y contá cuántas personas faltaron. Anotá también qué lugares se liberaron con tiempo y cuántos volviste a ocupar. Podés seguir [el cálculo de ausentismo paso a paso](/blog/medir-ausentismo-con-recordatorios-de-turnos).
+## Por qué puede faltar un recordatorio
 
-## Cómo escribir el recordatorio
-
-Corto, con quién escribe y con una salida fácil:
-
-- **Mejor:** "Hola, Ana. Te recordamos tu turno del miércoles a las 10:30 en el consultorio de Nueva Córdoba. Si no podés venir, avisanos por acá y lo cambiamos."
-- **Peor:** "Recordatorio de tu sesión de control de tratamiento psiquiátrico. Aprovechá la promo en tu próxima consulta."
-
-El segundo tiene dos problemas. Expone un dato de salud en una pantalla de bloqueo, y la [Ley 25.326](https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm) trata la información de salud como dato sensible. La [política de WhatsApp](https://whatsappbusiness.com/es-la/policy/) también limita enviar información sobre salud donde las normas lo prohíban. Además mete una promoción: un recordatorio con oferta deja de ser un recordatorio. Esto es orientación general, no asesoramiento legal: revisalo con quien te asesore, sobre todo si sos una institución de salud.
-
-## Qué pasa con cada respuesta
-
-| Si la persona responde | Qué tiene que pasar | Qué necesita |
-| --- | --- | --- |
-| "Sí, voy" | Marcar el turno como confirmado | Permiso para escribir en la agenda |
-| "No llego" o "cambiámelo" | Ofrecer horarios y mover el turno | Leer y escribir en la agenda |
-| "Cancelá" | Liberar el turno. Si tenés una lista de espera, recepción puede ofrecer el horario | Permiso para cancelar en la agenda |
-| "No me escriban más" | Dejar de mandarle y anotarlo | La política de WhatsApp pide [respetar esas solicitudes](https://whatsappbusiness.com/es-la/policy/) |
-| Una duda clínica | Pasarla a una persona | Regla en el contexto del asistente y estado **Necesita humano** |
-| Un audio o una foto | El asistente usa la transcripción disponible o pide aclaración. La foto la revisa tu equipo | Consultas clínicas y documentación sensible van a una persona |
-| Nada | Definir si se insiste o se llama | Tu criterio. Insistir por WhatsApp suma riesgo |
-
-La respuesta entra como cualquier otro mensaje de texto, así que de ahí en adelante el asistente trabaja igual que siempre. Si la agenda está conectada, puede mover el turno. Si no, junta el pedido y lo deja para tu equipo. En [turnos y reservas](/servicios/turnos-whatsapp) está cómo funciona esa parte.
-
-## Escribir primero: qué cambia entre la API oficial y el QR
-
-Cuando un contacto te escribe y el asistente responde, la conversación la empezó esa persona. Con un recordatorio la empezás vos, y eso cambia las cosas. Atende conecta tu número con la API oficial de Meta, que es la vía pensada para escribir primero. Mandar mensajes no solicitados desde un número vinculado por QR puede hacer que WhatsApp restrinja ese número, y por ninguna de las dos rutas te pueden prometer que no va a pasar.
-
-La [política de WhatsApp](https://whatsappbusiness.com/es-la/policy/) dice que las personas pueden bloquear o reportar empresas, que sus sistemas pueden limitar los mensajes según esos comentarios y que WhatsApp puede limitar tu acceso si recibís demasiados comentarios negativos. Meta no publica un número de mensajes seguro.
-
-Para bajar el riesgo, sin eliminarlo:
-
-- Mandale solo a quien aceptó, y solo por un turno que pidió.
-- Un mensaje por turno. Nada de insistir tres veces.
-- Sin promociones.
-- Sacá de la lista a quien pida no recibir más mensajes.
-- Arrancá con una parte de la agenda y mirá cómo responde la gente.
-
-## Qué vía mirar según tu agenda
-
-| Tu situación | Qué mirar |
+| Qué revisar | Qué puede haber pasado |
 | --- | --- |
-| Tu sistema de turnos ya manda recordatorios | Usá eso. No sumes otro aviso para el mismo turno |
-| Pocos turnos por día y personas que ya te escriben | Mandalos a mano, o pedí un armado para tu agenda |
-| Muchos turnos por día, o gente que nunca te escribió | Usá plantillas de la API oficial de Meta |
-| Ese número no puede quedar fuera de servicio | Separá los avisos en otro canal |
+| La cita | Falta un teléfono válido, hay una modificación pendiente o Atende no pudo verificar el horario. |
+| La conversación | Los chats restringidos o en estado Necesita atención quedan fuera del envío. |
+| Las preferencias del contacto | Si respondió BAJA a un mensaje recurrente, deja de recibirlos hasta que responda ALTA. |
+| Otros avisos al mismo número | Si varias citas comparten teléfono, los límites de envío y los avisos recientes pueden impedir que salga otro mensaje. |
+| La conexión | Revisá si WhatsApp está conectado, si los recordatorios siguen activos y, con Meta, si la plantilla ya está aprobada. |
 
-En la plataforma oficial, si pasaron más de 24 horas desde el último mensaje de la persona, necesitás una plantilla aprobada. Un recordatorio sobre una cita que la persona pidió puede corresponder a la categoría de utilidad. Meta define la categoría y establece la tarifa según el tipo de mensaje entregado y el país del destinatario. [Política de mensajes](https://whatsappbusiness.com/es-la/policy/), [criterios para las plantillas](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization) y [tarifas vigentes](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).
+## Si usás otra agenda o una planilla
 
-## Si hoy no tenés nada armado
+**Otra agenda.** Si tu sistema puede iniciar el aviso, evaluamos [la conexión a pedido](/integraciones). Para [reprogramar desde WhatsApp](/blog/reprogramar-turnos-desde-el-recordatorio) también tiene que permitir consultar horarios y guardar cambios. Sin esa conexión, el asistente recoge el pedido y tu equipo confirma la nueva fecha.
 
-Tu equipo puede seguir mandando recordatorios a mano desde el teléfono, y es una buena forma de aprender qué responde la gente antes de automatizar. Desde la bandeja de Atende, una conversación Finalizada hay que reabrirla para escribir.
+**Google Sheets.** Con una planilla conectada, podés programar una regla que vuelva a leer las filas cada mañana y seleccione las citas del día siguiente. Si alguien mueve el turno, actualizá la fila antes del próximo envío. Mirá [cómo preparar la planilla y el filtro](/blog/recordatorio-de-turnos-desde-una-planilla).
 
-Cuando la persona contesta, el asistente activo puede tomar el pedido de cambio aunque la agenda todavía no esté conectada. Tu equipo revisa la reserva, hace el cambio y confirma el horario. [Qué acciones se pueden conectar a tu sistema](/integraciones).
+**Envío manual.** Si preferís escribirle a cada persona, elegí [un mensaje para copiar y adaptar](/blog/mensajes-de-recordatorio-de-turnos) y decidí [con cuánta anticipación mandarlo](/blog/cuando-enviar-recordatorio-de-turnos).
 
-## Qué cambia según tu rubro
+## Cómo pedir permiso y cuidar la privacidad
 
-- Si un teléfono familiar recibe varios avisos, identificá la cita por su horario. [Recordatorio de turnos odontológicos](/blog/recordatorio-de-turnos-odontologicos).
-- Si una clienta pide otro día para un color, buscá un bloque que alcance para todo el trabajo. [Recordatorios para peluquerías](/blog/recordatorio-de-turnos-para-peluquerias).
-- Si el técnico hace varias visitas, indicá el rango de llegada y comprobá que alguien pueda abrir. [Recordatorio de visitas a domicilio](/blog/recordatorio-de-turnos-para-servicio-tecnico-a-domicilio).
+Al reservar, podés preguntar «¿Querés que te mandemos un recordatorio por WhatsApp desde Peluquería del Parque el día anterior al turno?». Dejá constancia de la respuesta y respetá cualquier pedido de baja. Así la persona sabe quién va a escribirle y para qué, como indica la [guía de consentimiento de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in).
+
+En un consultorio, pensá en lo que se ve en la pantalla bloqueada del teléfono. La [Ley 25.326](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion) considera sensibles los datos de salud. Mantené el aviso en lo administrativo y pasá las preguntas clínicas a una persona. Acá tenés [ejemplos para consultorios odontológicos](/blog/recordatorio-de-turnos-odontologicos).
+
+En la API oficial, fuera de las 24 horas desde el último mensaje del contacto, la [política de WhatsApp](https://whatsappbusiness.com/es-la/policy/) exige una plantilla aprobada. Ese plazo se cuenta desde el mensaje del cliente. La anticipación del recordatorio se calcula desde la cita. Si preparás tu propia plantilla, evitá mezclar el aviso con una promoción. Meta determina [la categoría](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization) y [el costo según el destino y el tipo de mensaje](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing).

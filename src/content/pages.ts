@@ -2,31 +2,31 @@
 export const pages = {
   home: {
     path: '/',
-    title: 'Bot de WhatsApp para empresas en Argentina | Turnos y pedidos',
+    title: 'Bot de WhatsApp para reservar turnos y tomar pedidos',
     description:
-      'Reservá turnos y tomá pedidos por WhatsApp con IA. Conectá tu agenda o Google Sheets y seguí cada chat con tu equipo. Probá las respuestas gratis en el panel.',
-    updated: '2026-12-14',
+      'Atende reserva turnos y anota pedidos por WhatsApp con tu agenda o Google Sheets. Tu equipo supervisa cada chat. Probá gratis el asistente para PyMEs argentinas.',
+    updated: '2026-12-28',
   },
   what: {
     path: '/que-es-atende',
     title: '¿Qué es Atende? El asistente de WhatsApp que termina la tarea',
     description:
       'Atende reserva turnos y registra pedidos por WhatsApp con una conexión a tu sistema. Conocé qué incluye el plan, cómo se vincula tu número y cómo interviene tu equipo.',
-    updated: '2026-12-11',
+    updated: '2026-12-28',
   },
   services: {
     path: '/servicios',
     title: 'Automatizar WhatsApp en tu empresa: turnos, pedidos y ventas',
     description:
       'Elegí qué tarea querés que Atende termine en WhatsApp: reservar turnos, tomar pedidos o calificar consultas. Conectado a tu sistema y con tu equipo al tanto.',
-    updated: '2026-12-11',
+    updated: '2026-12-28',
   },
   integrations: {
     path: '/integraciones',
     title: 'Integraciones de WhatsApp para turnos, pedidos y ventas',
     description:
       'Reservá turnos y registrá pedidos por WhatsApp. Mirá cómo configurar Turnos, conectar Google Sheets o pedir una integración con tu sistema.',
-    updated: '2026-12-11',
+    updated: '2026-12-28',
   },
   cases: {
     path: '/casos-de-uso',
@@ -47,7 +47,7 @@ export const pages = {
     title: 'Preguntas frecuentes de Atende: WhatsApp, Meta, planes y límites',
     description:
       'Cómo reservar con tu agenda, recibir pedidos por audio, programar mensajes y pasar un chat a una persona. Consultá los planes y las opciones para tu número.',
-    updated: '2026-12-11',
+    updated: '2026-12-28',
   },
   about: {
     path: '/nosotros',
@@ -73,7 +73,7 @@ export const pages = {
     title: 'Pedí una demo de Atende para tu negocio por WhatsApp o email',
     description:
       'Mirá cómo Atende reserva turnos, registra pedidos y cotiza por WhatsApp con tus sistemas conectados. Explorá seis rubros o pedí una demo para tu negocio.',
-    updated: '2026-12-17',
+    updated: '2026-12-28',
   },
 } as const;
 

@@ -16,6 +16,7 @@ export function HomeLinks() {
           {links.items.map((item) => (
             <li key={item.href}>
               <Link
+                prefetch={false}
                 href={item.href}
                 className="inline-flex min-h-11 items-center text-ink underline decoration-ink/20 underline-offset-4 transition-colors duration-200 hover:decoration-ink"
               >

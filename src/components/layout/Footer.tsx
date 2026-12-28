@@ -60,7 +60,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-5 pb-6 pt-14 md:px-8 md:pt-20">
         <div className="flex flex-col gap-7 md:flex-row md:items-end md:justify-between">
           <div>
-            <Link href="/" className="inline-flex min-h-11 items-center rounded-lg">
+            <Link prefetch={false} href="/" className="inline-flex min-h-11 items-center rounded-lg">
               <Wordmark className="text-4xl" />
               <span className="sr-only">Inicio</span>
             </Link>
@@ -79,7 +79,7 @@ export function Footer() {
               <ul>
                 {column.links.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className={linkClass}>
+                    <Link prefetch={false} href={link.href} className={linkClass}>
                       {link.label}
                     </Link>
                   </li>
@@ -130,12 +130,14 @@ export function Footer() {
           </span>
           <div className="flex flex-wrap gap-x-6">
             <Link
+              prefetch={false}
               href="/terminos-y-condiciones"
               className="inline-flex min-h-11 items-center transition-colors duration-200 hover:text-ink"
             >
               Términos
             </Link>
             <Link
+              prefetch={false}
               href="/politica-de-privacidad"
               className="inline-flex min-h-11 items-center transition-colors duration-200 hover:text-ink"
             >

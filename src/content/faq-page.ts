@@ -162,7 +162,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Puede mandar recordatorios o seguimientos?',
-        a: 'Sí. Tu equipo programa en Contactos un mensaje para cada día, semana o mes, a una etiqueta o a los contactos que elija. Con una planilla de Google Sheets conectada, la regla vuelve a leer las filas antes de cada envío y le escribe solo a quien cumple el filtro. Para avisar a la hora exacta de cada turno, el envío lo inicia tu agenda con una conexión que armamos a pedido. Quien responde BAJA deja de recibir esos mensajes hasta que responda ALTA. El asistente no elige por su cuenta a quién volver a escribirle.',
+        a: 'Sí. Si usás Turnos en Atende, activá los recordatorios en Contactos → Mensajes recurrentes. Atende avisa el día anterior a quienes tienen un turno confirmado con teléfono. Con Meta, la plantilla necesita aprobación. Si usás otra agenda, evaluamos la conexión a pedido. También podés programar textos diarios, semanales o mensuales para contactos, etiquetas o filas de una planilla de Google Sheets conectada. Quien responde BAJA deja de recibir mensajes recurrentes hasta que responda ALTA. Tu equipo decide a quién volver a escribirle.',
       },
       {
         q: '¿Tienen alguna conexión funcionando?',

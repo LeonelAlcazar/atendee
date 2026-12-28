@@ -22,7 +22,7 @@ export function Header() {
         aria-hidden="true"
       />
       <div className="relative mx-auto flex h-14 max-w-7xl items-center justify-between gap-2 px-5 md:h-16 md:px-8">
-        <Link href="/" className="flex min-h-11 items-center rounded-lg">
+        <Link prefetch={false} href="/" className="flex min-h-11 items-center rounded-lg">
           <Wordmark className="text-[1.625rem] md:text-[1.75rem]" />
           <span className="sr-only">Inicio</span>
         </Link>
@@ -33,6 +33,7 @@ export function Header() {
         >
           {nav.map((item) => (
             <Link
+              prefetch={false}
               key={item.href}
               href={item.href}
               className="inline-flex min-h-11 items-center rounded-full px-3.5 text-ink/75 transition-colors duration-200 hover:bg-ink/5 hover:text-ink"

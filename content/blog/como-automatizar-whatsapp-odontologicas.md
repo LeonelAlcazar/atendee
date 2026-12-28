@@ -1,30 +1,32 @@
 ---
 title: Cómo automatizar el WhatsApp de un consultorio odontológico sin perder sesiones de tratamiento
-seoTitle: 'Cómo automatizar WhatsApp en una clínica odontológica: sesiones'
+seoTitle: 'Cómo dar y reprogramar turnos odontológicos por WhatsApp'
 description: >-
-  Conectado a tu agenda, Atende mueve sesiones y da primeras consultas por
-  WhatsApp. Qué hacer con el dolor fuera de horario y los pedidos de presupuesto.
+  Reservá primeras consultas y cambiá turnos por WhatsApp con la agenda de cada
+  odontólogo. Mirá qué puede resolver recepción y qué pasa al profesional.
 summary: >-
   En un consultorio odontológico, Atende puede reservar la primera consulta y
   reprogramar una sesión respetando profesional y tiempo de sillón, siempre
-  conectado a tu agenda. Sin conexión toma el pedido y recepción confirma. No
-  evalúa dolor ni arma presupuestos de tratamiento: ante un dolor da el camino
-  que definiste y ante "¿cuánto sale?" ofrece la evaluación.
+  conectado a tu agenda. Sin conexión toma el pedido y recepción confirma.
+  Las preguntas clínicas y los presupuestos de tratamiento quedan en manos
+  del profesional.
 salesIntro:
-  - "Reprogramá una sesión por WhatsApp sin perder el tiempo de sillón que necesita. Con una conexión a pedido a tu agenda, Atende puede dejar el cambio registrado."
-  - "Recepción supervisa los cambios. Sin conexión, confirma el horario a mano. Las consultas clínicas pasan a un profesional."
+  - "Reprogramá una sesión por WhatsApp con la misma odontóloga y el mismo tiempo de sillón. Configurá la agenda de cada profesional en Turnos de Atende."
+  - "Recepción supervisa los cambios y deriva las consultas clínicas a un profesional."
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-28'
 category: salud
 sector: Consultorios odontológicos
 tags:
   - WhatsApp
   - Consultorios odontológicos
+  - Odontología
+  - Dentistas
   - Turnos
   - Presupuestos
 related:
   - como-automatizar-whatsapp-clinicas
-  - como-automatizar-whatsapp-centros-de-estetica
+  - recordatorio-de-turnos-odontologicos
   - cotizaciones-por-whatsapp-automaticas
 faq:
   - q: ¿El asistente puede pasarle un presupuesto de tratamiento a un paciente?
@@ -34,14 +36,14 @@ faq:
       publicar, como la primera consulta, y ofrece reservarla.
   - q: ¿Qué contesta si alguien escribe con dolor un domingo a la noche?
     a: >-
-      Lo que hayas dejado escrito: el teléfono de la guardia odontológica, o
-      cuándo abre el consultorio y adónde recurrir si no puede esperar. No
-      evalúa el dolor, y la derivación marca el chat sin alertar a nadie.
+      Indicá en las instrucciones que derive la consulta a una persona y
+      comparta el canal de guardia que definió el consultorio. Aclarale al
+      paciente cuándo hay alguien disponible para leer el chat.
   - q: ¿Se puede reprogramar una sesión con la misma odontóloga desde WhatsApp?
     a: >-
-      Sí, conectado a tu agenda y si la conexión contempla profesional y tiempo
-      de sesión. Se arma a pedido para cada consultorio. Sin ella, el asistente
-      toma el pedido y recepción hace el cambio.
+      Sí. Con Turnos configurado y el asistente activo en WhatsApp, Atende
+      busca horarios libres para la misma profesional y la misma duración.
+      Si usás una agenda externa, consultá por la conexión a tu sistema.
   - q: ¿Atende recibe las radiografías que mandan los pacientes?
     a: >-
       La recepción puede abrir un archivo que le envíen al chat. El asistente
@@ -50,20 +52,13 @@ faq:
 ---
 Un paciente avisa que no llega el jueves y, con tu agenda conectada, Atende le pasa la sesión al lunes, con la misma odontóloga y el mismo tiempo de sillón, sin que recepción levante el teléfono. En un consultorio eso pesa, porque los turnos vienen encadenados y perder uno atrasa un tratamiento entero.
 
-Si querés automatizar WhatsApp en tu consultorio odontológico, ordená primero tres mensajes que piden respuestas muy distintas: el de quien tiene dolor, el de quien pide presupuesto y el de quien está en medio de un tratamiento. Si el grueso de tu día son turnos sueltos de varias especialidades, la [guía para clínicas](/blog/como-automatizar-whatsapp-clinicas) te va a quedar más cerca.
+Para [dar turnos por WhatsApp en tu consultorio odontológico](/odontologia), cargá en Turnos los servicios, la duración y los horarios de cada profesional. Si en recepción también coordinás otras especialidades, mirá la [guía para clínicas](/blog/como-automatizar-whatsapp-clinicas).
 
 ## "Me duele una muela": decidí hoy qué se contesta el domingo a la noche
 
-El asistente contesta a esa hora, siempre que el servicio y tu WhatsApp estén conectados. Que no evalúe dolor lo escribís vos en el contexto, porque ningún filtro automático se lo impide: que no pregunte cuánto duele ni desde cuándo para decidir si es urgente, que no sugiera qué tomar y que no opine sobre una hinchazón. Su trabajo es administrativo y depende de cómo te organizás:
+Pedile al asistente que derive las preguntas sobre síntomas a una persona, sin evaluar el dolor, recomendar medicación ni pedir antecedentes. Dejá por escrito el canal de guardia que indica el consultorio y el horario en que recepción vuelve a leer los mensajes.
 
-| Cómo trabaja el consultorio | Qué contesta el asistente |
-| --- | --- |
-| Guarda huecos para urgencias | Conectado a tu agenda, ofrece el primero libre y lo reserva |
-| No guarda huecos, pero recepción acomoda | Deja el chat marcado para buscar lugar a primera hora |
-| Fuera de horario, con guardia | Pasa el teléfono de la guardia odontológica que cargaste |
-| Fuera de horario, sin guardia | Dice cuándo abren y adónde recurrir si no puede esperar |
-
-La segunda fila tiene un problema. Cuando el asistente deriva, el chat queda marcado en la bandeja, pero a nadie le suena una alarma. Y la marca no aguanta un fin de semana: si el paciente no vuelve a escribir, el chat se cierra solo a las 12 horas, así que el lunes un dolor del sábado a la noche ya no figura entre los pendientes. Por eso la respuesta de fin de semana tiene que decir la verdad: que hoy no hay nadie en el consultorio y qué hacer mientras tanto. Un "ya te contactamos" a esa hora deja a la persona esperando algo que no va a pasar.
+Probá qué recibe alguien que escribe un domingo. Si el consultorio tiene guardia, verificá que el teléfono sea el vigente. Si a esa hora nadie atiende el chat, evitá prometer una respuesta inmediata. Acordá quién revisa las conversaciones derivadas al volver.
 
 ## ¿Cuánto sale un implante? El presupuesto sale del sillón
 
@@ -79,7 +74,7 @@ Un presupuesto de tratamiento no se arma por chat, porque depende de lo que vea 
 
 Si alguien manda una panorámica o una foto, el archivo queda en la bandeja para tu equipo. El asistente se limita a la coordinación administrativa. Indicá cómo pedir una evaluación profesional, sin pedir placas ni interpretar síntomas por WhatsApp.
 
-El camino inverso tampoco existe: Atende manda fotos y videos de tu biblioteca, no documentos. El presupuesto en PDF lo entregás en la consulta o lo manda recepción desde el teléfono.
+Si el profesional prepara un presupuesto, acordá con el paciente por qué canal va a recibirlo.
 
 ## Un tratamiento en varias sesiones no se reprograma como una limpieza
 
@@ -100,19 +95,19 @@ Ejemplo ilustrativo, con la agenda conectada:
 >
 > Asistente: Pasé tu sesión al lunes a las 18:00 con la doctora. El jueves quedó libre.
 
-Ese cierre aparece solo después de que la agenda confirmó el cambio. La conexión se arma a pedido para tu consultorio, con las reglas de arriba; contamos [cómo se conecta la agenda del consultorio](/integraciones). Sin ella, el asistente toma el pedido, aclara que el turno del jueves sigue en pie hasta que recepción lo cambie y tu equipo lo resuelve desde la bandeja. En [turnos y reservas](/servicios/turnos-whatsapp) están las dos formas de trabajar lado a lado, y en [WhatsApp para clínicas y consultorios](/casos-de-uso/clinicas-y-consultorios) ves qué incluye el armado y cómo pedir una demo.
+Ese cierre aparece después de que la agenda confirmó el cambio. Si la fecha depende del laboratorio o de una indicación clínica, dejá la decisión en manos de recepción. Si usás otra agenda, la [conexión con tu sistema](/integraciones) se arma a pedido. Hasta que esté lista, el asistente toma la solicitud y el turno del jueves sigue en pie hasta que tu equipo lo cambie.
 
 ## Preguntas cortas que igual son clínicas
 
 "¿Puedo comer después de la extracción?", "me sangra un poco, ¿es normal?", "¿sigo con el antibiótico?", "se me salió un bracket". Parecen consultas de un minuto y no le corresponden al asistente: las pasa a una persona. Dejá escrito, además, que no junte alergias, medicación ni antecedentes por chat y que no los guarde en sus notas. Esa ficha se completa en el consultorio.
 
-Cuando alguien de recepción quiera seguir uno de esos chats, tiene que cambiar el estado a "Necesita humano". Responder desde la bandeja no alcanza, porque el asistente sigue activo. Y si al día siguiente el paciente escribe "sigo igual", el chat ya se cerró y le contesta otra vez el asistente, sin la charla anterior a la vista, salvo lo que haya guardado en sus notas. Por eso a un paciente en seguimiento conviene llamarlo.
+Cuando recepción tenga que intervenir, pausá al asistente en esa conversación. Revisá en la bandeja los chats que figuran como «Necesita atención» y acordá con el profesional quién retoma cada consulta.
 
 ## Presupuestos sin respuesta y controles que nadie retoma
 
-El paciente que pidió presupuesto y desapareció, y el que debía volver al control periódico, son dos seguimientos que todo consultorio deja pasar. De entrada, Atende solo contesta: no abre conversaciones. Esos dos avisos se pueden armar a pedido para tu consultorio, con el acuerdo del paciente, y tienen un costado delicado: si escribís en frío, WhatsApp puede restringir la línea. Antes de pedirlos, leé [cómo funcionan los recordatorios](/blog/recordatorios-de-turnos-por-whatsapp).
+Si alguien pidió un presupuesto o quedó en volver para un control sin fecha, recepción decide cuándo retomar el contacto y verifica que la persona haya aceptado recibir el mensaje. El asistente no inicia ese seguimiento por su cuenta.
 
-Para una cita ya reservada, recepción puede avisar la fecha y la sede sin incluir el motivo de la visita. Si dos pacientes comparten el teléfono, verificá qué turno te están confirmando. [Modelo de recordatorio de turno odontológico](/blog/recordatorio-de-turnos-odontologicos).
+Para una cita confirmada en Turnos con teléfono, tu equipo puede activar los [recordatorios de WhatsApp](/blog/recordatorios-de-turnos-por-whatsapp). Si dos pacientes comparten el teléfono, verificá qué horario te están confirmando. Mirá [cómo recordar un turno odontológico sin mencionar el tratamiento](/blog/recordatorio-de-turnos-odontologicos).
 
 ## Qué dejar cargado en un consultorio odontológico
 

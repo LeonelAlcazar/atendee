@@ -10,6 +10,7 @@ export type ActionStatusRow = {
 
 export const actionStatus: ActionStatusRow[] = [
   { action: 'Reservar, reprogramar y cancelar turnos en Atende', status: 'included', label: 'Con Turnos activo, servicios y horarios configurados, y el asistente activo en WhatsApp' },
+  { action: 'Enviar recordatorios de turnos por WhatsApp', status: 'included', label: 'Con Turnos en Atende y los avisos activos desde Contactos. Para citas confirmadas con teléfono. Con Meta, la plantilla requiere aprobación' },
   { action: 'Registrar pedidos en Google Sheets', status: 'included', label: 'Con el asistente activo y la planilla conectada con permiso para anotar' },
   { action: 'Responder mensajes de texto a cualquier hora', status: 'included', label: 'Incluido en los planes con IA' },
   { action: 'Responder una nota de voz desde su transcripción', status: 'included', label: 'Incluido con el asistente activo' },

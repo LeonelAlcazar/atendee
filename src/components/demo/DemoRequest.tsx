@@ -7,7 +7,7 @@ import { RubroShowcase } from '@/components/landing/RubroShowcase';
 import { buildWaLink, waRef } from '@/lib/wa';
 import { site } from '@/content/site';
 import { landing } from '@/content/landing';
-import { demoFormId, demoTaskForSource, demoTasks, getDemoContext } from '@/lib/leads';
+import { demoFormId, demoTaskForSource, demoTasks, getDemoContext, isAppointmentReminderSource } from '@/lib/leads';
 import { DemoForm } from './DemoForm';
 
 const { showcase } = landing;
@@ -38,9 +38,12 @@ export function DemoRequest() {
   const campaign = (source === 'odontologia' || source === 'estudios-contables') && context?.task === task && !choice?.slug
     ? campaigns[source]
     : undefined;
+  const reminder = task === demoTasks[6] && isAppointmentReminderSource(source);
   const title = pricing
     ? 'Cotizá la conexión con tu sistema.'
-    : campaign?.demoTitle ?? titles[task] ?? 'Reservá turnos o tomá pedidos por WhatsApp.';
+    : reminder
+      ? 'Recordá los turnos del día siguiente por WhatsApp.'
+      : campaign?.demoTitle ?? titles[task] ?? 'Reservá turnos o tomá pedidos por WhatsApp.';
   // Two industries can share a task. Keep the exact one the visitor picked.
   const exampleSlug =
     choice?.slug ??
@@ -54,11 +57,12 @@ export function DemoRequest() {
         <p className="mt-4 max-w-xl text-pretty text-lead text-muted">
           {pricing
             ? 'Contanos qué querés registrar por WhatsApp y dónde. Revisamos qué se puede conectar y te pasamos un presupuesto.'
-            : 'En la demo te mostramos qué necesitás conectar, cuánto cuesta y cómo tu equipo supervisa cada chat.'}
+            : reminder
+              ? 'Activá los avisos en la agenda de Atende. Tu equipo sigue las respuestas y el asistente puede reprogramar la cita en el chat.'
+              : 'En la demo te mostramos qué necesitás conectar, cuánto cuesta y cómo tu equipo supervisa cada chat.'}
         </p>
       </div>
       <div id={demoFormId} className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
-        <div id="demo-consent" />
         <DemoForm
           ready={ready}
           context={context}
@@ -69,7 +73,8 @@ export function DemoRequest() {
           Sin formulario
           <a
             href={buildWaLink(
-              campaign?.request ?? 'Hola, quiero pedir una demo de Atende para mi negocio.',
+              reminder ? 'Quiero ver cómo enviar recordatorios de turnos por WhatsApp.'
+                : campaign?.request ?? 'Hola, quiero pedir una demo de Atende para mi negocio.',
               waRef('/demo', 'directo'),
             )}
             target="_blank"
@@ -87,9 +92,22 @@ export function DemoRequest() {
             Email
           </a>
         </p>
+        <div data-consent-slot />
       </div>
       <div className="min-w-0">
-        {campaign ? (
+        {reminder ? (
+          <ChatMockup
+            className="mx-auto lg:mx-0"
+            messages={[
+              { from: 'us', text: 'Hola, te recordamos tu turno del 06/01 a las 10:30. Si necesitás cambiarlo, escribinos por acá.' },
+              { from: 'them', text: '¿Puedo ir el viernes a la tarde?' },
+              { from: 'us', text: 'El viernes tengo libre a las 16. ¿Te sirve?' },
+              { from: 'them', text: 'Sí, pasalo al viernes.' },
+              { from: 'us', text: 'Listo, pasé tu turno al viernes 08/01 a las 16.' },
+            ]}
+            result={{ label: 'Turno reprogramado', detail: 'Viernes 08/01 · 16:00' }}
+          />
+        ) : campaign ? (
           <ChatMockup messages={campaign.messages} result={campaign.result} className="mx-auto lg:mx-0" />
         ) : <RubroShowcase
           key={exampleSlug}

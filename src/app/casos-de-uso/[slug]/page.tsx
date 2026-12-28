@@ -46,6 +46,10 @@ export default async function RubroPage({ params }: Props) {
     { name: rubro.name, path },
   ];
   const related = [
+    ...(slug === 'clinicas-y-consultorios' ? [
+      { href: '/odontologia', label: 'Reservar con la agenda de cada odontólogo' },
+      { href: '/blog/como-dar-turnos-por-whatsapp', label: 'Mensajes para dar turnos por WhatsApp' },
+    ] : []),
     ...rubro.guides.map((guide) => ({ href: `/blog/${guide.slug}`, label: guide.label })),
     rubro.service,
     { href: '/integraciones', label: 'Qué se puede conectar y qué hace falta' },
@@ -94,6 +98,7 @@ export default async function RubroPage({ params }: Props) {
               Ver precios
             </Link>
           </div>
+          <div data-consent-slot />
         </div>
         <RubroScene chat={rubro.chat} fallback={rubro.fallback} />
       </section>

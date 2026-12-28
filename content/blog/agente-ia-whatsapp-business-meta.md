@@ -13,7 +13,7 @@ summary: >-
   Se pausa o se elimina desde el celular. Si vendés por catálogo y atendés vos,
   puede alcanzarte sin sumar otra herramienta.
 publishedAt: '2026-11-06'
-updatedAt: '2026-12-14'
+updatedAt: '2026-12-28'
 category: bot-de-whatsapp
 tags:
   - agente de IA
@@ -145,21 +145,19 @@ En febrero, La Nación pedía usar la app en español y tener al menos un produc
 
 ## Antes de activarlo, mirá estos efectos
 
-- **Se cortan los dispositivos vinculados.** "Si activas Meta Business Agent, se desconectarán todos los dispositivos vinculados", dice la [ayuda](https://faq.whatsapp.com/291930066973116). Después podés volver a vincular la mayoría, excepto WhatsApp para Windows, tablets con Android y WearOS. Una herramienta conectada por QR es un dispositivo vinculado, así que contá con que se desconecte igual. Es nuestra lectura de esa ayuda: no lo probamos.
-- **Se apagan la bienvenida y la ausencia.** Se [desactivan automáticamente](https://faq.whatsapp.com/1060682242241308), y para recuperarlas "tendrás que eliminar Meta Business Agent". También pueden verse afectadas las listas de difusión y los mensajes temporales.
+- **Se cierran las sesiones de los dispositivos vinculados.** Según la [ayuda de WhatsApp](https://faq.whatsapp.com/291930066973116), después podés volver a vincular la mayoría, salvo WhatsApp para Windows, las tabletas con Android y WearOS. Si en el mostrador te aparece un QR, mirá [cómo volver a entrar a WhatsApp Web después de activar el agente](/blog/whatsapp-web-desconectado-meta-business-agent).
+- **Se apagan la bienvenida y la ausencia.** WhatsApp explica que se [desactivan automáticamente](https://faq.whatsapp.com/1060682242241308). Si dependés del aviso de local cerrado, revisá [cómo recuperar el mensaje de ausencia](/blog/recuperar-mensaje-de-ausencia-whatsapp-business).
 - **Meta recibe esos chats.** Tus clientes ven un [aviso](https://faq.whatsapp.com/6485307734928964) de que la IA de Meta recibe los chats, y Meta puede usar tu información y los mensajes de esos chats para mejorar su IA. Cuando eliminás el agente, dejás de compartirlos para ese fin.
 
-## ¿Es gratis? Hay tres precios y conviene no mezclarlos
+## ¿Qué incluye el acceso gratuito y qué se cobra aparte?
 
 | Dónde lo usás | Qué dice Meta | Qué falta saber |
 | --- | --- | --- |
 | App WhatsApp Business | "[Meta Business Agent es gratuito para usar cada mes hasta una cantidad permitida](https://whatsappbusiness.com/es-la/products/business-app-meta-one/), y hay más respuestas disponibles a través de los planes de Meta One." | La cantidad. No figura en las páginas que leímos |
-| Meta One para empresas | [Planes](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) desde US$ 14,99 por mes (Essential), US$ 49,99 (Advanced), US$ 149 (Expert) y US$ 499 (Max). [Se compra por perfil o número](https://whatsappbusiness.com/es-la/products/business-app-meta-one/) | Tu precio. Meta avisa que puede variar "by region, by app, and by account", y su [ayuda](https://faq.whatsapp.com/975910528178219) dice que Meta One no está en todas las ubicaciones |
-| API (Plataforma de WhatsApp Business) | [US$ 2 por millón de tokens](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages) desde el 1 de agosto de 2026. Meta estima 20.000 a 25.000 tokens por mensaje típico, unos 4 o 5 centavos de dólar | Es otro producto. Meta aclara que Meta One no cambia las funciones ni los precios de la Plataforma |
+| Meta One para empresas | Los [planes de Meta One](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) se contratan por perfil o número | Revisá la [disponibilidad](https://faq.whatsapp.com/975910528178219) y el precio que figura en tu cuenta antes de contratar |
+| API de WhatsApp Business | La Plataforma tiene sus propias [condiciones de facturación](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages) | Si un proveedor te cotiza la conexión, pedile que separe su servicio de los cargos de Meta |
 
-Si alguien te pasa el número de los tokens para la app, está mezclando dos productos. Lo mismo con el cambio de tarifas de octubre de 2026: es de la Plataforma. Sobre la app gratuita, Meta aclara [al presentar Meta One](https://whatsappbusiness.com/es-la/products/business-app-meta-one/) que "no habrá cambios en los mensajes, la administración de perfiles y las herramientas básicas".
-
-Si arrancás una prueba gratuita de Meta One, anotate la fecha. Al terminar, "la suscripción se iniciará automáticamente, a menos que se cancele".
+Si arrancás una prueba gratuita de Meta One, anotá cuándo termina y revisá las condiciones de renovación en tu cuenta.
 
 ## Qué hace hoy y dónde se queda corto
 
@@ -214,9 +212,9 @@ Sin esa conexión, el asistente junta el pedido y tu equipo lo confirma. Mirá [
 
 | | Agente de Meta | Atende |
 | --- | --- | --- |
-| Dónde vive | Adentro de la app WhatsApp Business | En el panel de Atende, con tu número conectado por la API oficial de Meta |
+| Dónde se usa | En la app WhatsApp Business | En el panel de Atende, con el WhatsApp de tu negocio conectado. Consultá qué opciones hay para tu número |
 | Cómo accedés | Por cuenta, con lista de espera | Creás tu [espacio](/que-es-atende), lo probás gratis y elegís un plan |
-| Acciones | Las que tu cuenta tenga habilitadas | Las conectadas a tu sistema, a pedido |
-| Si respondés a mano | La IA se frena en ese chat | El asistente sigue. Para frenarlo, marcás **Necesita humano** |
+| Acciones | Las que tu cuenta tenga habilitadas | Reservar con Turnos configurado o registrar pedidos en una planilla conectada con permiso para anotar. Otras conexiones se arman a pedido |
+| Si querés atender vos | La IA se frena en ese chat cuando respondés a mano | Pausá al asistente en la conversación que vas a tomar |
 
 Con Atende, una nota de voz puede servir para pedir un turno si hay una transcripción disponible. Las fotos llegan a la bandeja para que tu equipo las revise.

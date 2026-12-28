@@ -63,3 +63,16 @@ it('lets signup navigation wait for GA4 to process its event', async () => {
   await Promise.resolve();
   expect(navigate).toHaveBeenCalledOnce();
 });
+
+it('measures successful template copies without the message or query parameters', () => {
+  const path = '/blog/como-dar-turnos-por-whatsapp';
+  const gtag = browser(path, '?utm_content=private');
+  expect(trackFunnel('atende_message_copy', { template_number: 2 })).toBe(false);
+  setFunnelConsent(true);
+  trackFunnel('atende_message_copy', { template_number: 2 });
+  expect(gtag.mock.calls).toEqual([['event', 'atende_message_copy', {
+    send_to: 'G-6WRH41HYEP',
+    page_location: 'https://www.atende.com.ar' + path,
+    template_number: 2,
+  }]]);
+});

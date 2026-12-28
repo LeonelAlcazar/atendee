@@ -15,7 +15,7 @@ export function createPageMetadata({
   description,
   path,
 }: PageMetadata): Metadata {
-  const socialTitle = `${title} — ${site.name}`;
+  const socialTitle = path === '/' ? `${site.name} — ${title}` : `${title} — ${site.name}`;
 
   return {
     title: { absolute: socialTitle },

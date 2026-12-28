@@ -11,7 +11,7 @@ summary: >-
   foto de referencia en la bandeja y acordar una evaluación. Alguien del
   equipo coteja las señas.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-28'
 category: belleza-y-bienestar
 sector: Peluquerías
 tags:
@@ -26,9 +26,9 @@ related:
 faq:
   - q: ¿Atende respeta que un color lleva más tiempo que un corte?
     a: >-
-      Sí, si tu agenda guarda la duración de cada servicio y está conectada;
-      esa conexión se arma a pedido para tu salón. Atende no reemplaza tu
-      agenda: reserva sobre lo que ella dice que está libre.
+      Sí. En Turnos de Atende, cargá cuánto dura cada servicio y quién lo
+      hace. Con esos datos, el asistente activo en WhatsApp ofrece horarios que
+      alcanzan para ese trabajo. Para otra agenda, la conexión se arma a pedido.
   - q: ¿Qué pasa si una clienta manda una foto del color que quiere?
     a: >-
       La colorista puede abrir la foto en la bandeja. El asistente recibe el
@@ -61,7 +61,7 @@ Un sistema que reparte lugares parejos no le sirve a una peluquería. Lo que el 
 | Decoloración o cambio grande | Nada más: lo pasa a una persona | Primero alguien mira el pelo |
 | Novia o peinado de evento | Fecha y cuántas son | Lo toma alguien del salón |
 
-Después está el tiempo de pose. Mientras el color actúa, la colorista puede cortarle a otra clienta. Si trabajás así, la conexión tiene que saber que esa hora no está ocupada del todo. De lo contrario, la agenda se ve llena y el asistente contesta que no hay lugar cuando en realidad hay. Atende no reemplaza tu agenda, reserva sobre lo que ella dice que está libre, así que si las duraciones ahí están mal, los turnos van a salir mal.
+Después está el tiempo de pose. Mientras el color actúa, la colorista puede cortarle a otra clienta. Si trabajás así, la conexión tiene que saber que esa hora no está ocupada del todo. De lo contrario, la agenda se ve llena y el asistente contesta que no hay lugar cuando en realidad hay. Antes de dejar que el asistente reserve, comprobá con la colorista cuánto dura el bloque que necesita y qué horarios quedan libres en la agenda.
 
 ## "Con Caro o con quien esté": la pregunta que va antes que la hora
 
@@ -100,7 +100,7 @@ Ejemplo ilustrativo, con la agenda del salón conectada:
 >
 > Asistente: Listo, te reservé el jueves a las 15:00 con Caro, raíz y corte.
 
-Esa conexión se arma a pedido para tu peluquería, sobre la agenda que ya usás: mirá [cómo conectar tu agenda](/integraciones) y, para el detalle de cada acción, [turnos y reservas](/servicios/turnos-whatsapp). Sin conexión, el asistente junta servicio, profesional y día, aclara que falta confirmar y alguien del salón lo cierra entre clienta y clienta.
+Podés [llevar los turnos en Atende](/servicios/turnos-whatsapp) o pedir que revisemos [cómo conectar la agenda de tu peluquería](/integraciones). Sin acceso a la agenda, el asistente junta servicio, profesional y día, aclara que falta confirmar y alguien del salón lo cierra entre clienta y clienta.
 
 También ilustrativo, un chat que no debería terminar en reserva:
 
@@ -112,7 +112,7 @@ También ilustrativo, un chat que no debería terminar en reserva:
 
 Vos le contestás a tu clienta desde el celular o la bandeja, y el asistente sigue activo: si ella escribe de nuevo, le puede responder él. Tocar "Asignarme" tampoco lo frena.
 
-Para seguir vos, marcá la conversación como "Necesita humano" y el asistente deja de responder en ese chat. Eso vale mientras siga abierto: pasadas 12 horas desde lo último que escribió la clienta se cierra solo, y si ella vuelve, vuelve el asistente. Y si un día preferís contestar todo a mano, por ejemplo un sábado de fiestas con el salón lleno, el botón "Modo CRM" lo apaga para todo el espacio.
+Para seguir vos, tocá «Atender yo». Mientras la conversación esté en «Necesita atención», el asistente no responde en ese chat y se omiten los recordatorios de Turnos.
 
 ## Lo que un salón tiene que dejar escrito
 
@@ -122,6 +122,6 @@ Para seguir vos, marcá la conversación como "Necesita humano" y el asistente d
 - Qué hace cada profesional y qué días.
 - Dirección, cómo llegar y si atienden sin turno.
 
-Para recordar el turno de mañana, la agenda del salón indica a Atende cuándo mandar el texto mediante la conexión a pedido. Escribile a la clienta que aceptó el aviso. Podés incluir quién la atiende y cuánto dura el trabajo. [Mensajes de recordatorio para corte y color](/blog/recordatorio-de-turnos-para-peluquerias).
+Para recordar el turno de mañana, [activá los avisos de Turnos en Atende](/blog/recordatorios-de-turnos-por-whatsapp) desde Contactos → Mensajes recurrentes. El texto trae la fecha y la hora de la cita confirmada. Verificá que tenga teléfono y que la clienta haya aceptado el aviso. Si escribís a mano y querés sumar quién la atiende o cuánto dura el trabajo, usá estos [mensajes de recordatorio para corte y color](/blog/recordatorio-de-turnos-para-peluquerias).
 
 Si además hacés estética, la guía de [centros de estética](/blog/como-automatizar-whatsapp-centros-de-estetica) cubre evaluaciones y sesiones. Para ver el armado completo y pedir una demo, entrá a [WhatsApp para peluquerías y estética](/casos-de-uso/peluquerias-y-estetica).

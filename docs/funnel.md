@@ -17,6 +17,7 @@ Los eventos llegan a `G-6WRH41HYEP` mediante la etiqueta de Google del sitio. No
 | `atende_demo_validation` | El navegador marcó un campo al validar | `field_name`, `validation_reason` |
 | `atende_demo_prepared` | Los campos requeridos pasaron la validación y el borrador quedó listo | `channel` |
 | `atende_demo_channel` | La web intentó abrir un canal de contacto | `channel`, `contact_method` con `draft`, `reopen`, `direct` o `assistant`, y `placement` para enlaces |
+| `atende_message_copy` | El navegador confirmó que copió un modelo de la guía al portapapeles | `template_number` según el orden de la guía, desde 1. No se envía el texto |
 | `atende_pricing_estimate` | La calculadora produjo su primera estimación válida | |
 
 Los eventos en Demo también tienen `demo_source` cuando llegaron con un rubro o procedencia reconocida por la web. Los eventos personalizados usan la ruta canónica y parámetros acotados. Los textos de los borradores y del registro quedan fuera de esos eventos.
@@ -30,6 +31,12 @@ Los eventos en Demo también tienen `demo_source` cuando llegaron con un rubro o
 En GA4, registrá las dimensiones personalizadas de alcance Evento que vayas a usar, por ejemplo `funnel_step`, `placement`, `destination`, `field_name`, `validation_reason`, `channel`, `contact_method` y `signup_outcome`. Marcá `sign_up` como evento clave para informar altas. La acción de conversión que ya usa Google Ads conserva su señal de intención. El evento anterior de GA4 `generate_lead` deja de emitirse desde estos recorridos.
 
 [Exploración de embudos](https://support.google.com/analytics/answer/9327974) · [Dimensiones personalizadas](https://support.google.com/analytics/answer/14240153) · [Eventos recomendados](https://developers.google.com/analytics/devguides/collection/ga4/reference/events)
+
+## Guías de turnos
+
+El contenedor de Google solo carga en el origen público de la web. Los eventos de copia requieren consentimiento. Para distinguir los modelos, cruzá la página de la guía con `template_number`. Una copia no demuestra que se haya enviado un mensaje. El buscador filtra títulos, temas y etiquetas en el navegador y no registra el texto de búsqueda.
+
+Las referencias `dar-turnos`, `mensajes-turnos`, `guia-recordatorios` y `recordatorios` identifican las páginas de origen de las demos. Compará los clics de esas páginas con los formularios iniciados y borradores preparados por `demo_source`. Si el visitante cambia de tarea, el borrador conserva la referencia y describe la nueva elección.
 
 ## Recorridos de venta
 

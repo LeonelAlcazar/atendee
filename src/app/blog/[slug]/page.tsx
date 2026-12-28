@@ -7,7 +7,7 @@ import { postBreadcrumbs, postGraph, postMetadata } from '@/lib/blog-seo';
 import { getBlogTopic, rubroByTopic } from '@/content/blog-topics';
 import { rubros } from '@/content/rubros';
 import { servicios } from '@/content/servicios';
-import { accountingGuide, buildDemoLink } from '@/lib/leads';
+import { accountingGuide, demoHrefForPath } from '@/lib/leads';
 import { closingServiceByTopic } from '@/lib/blog-closing';
 import { faqAnchors } from '@/lib/faq-anchors';
 import { buildSignupLink, pageRef, signupRef } from '@/lib/signup';
@@ -73,9 +73,9 @@ export default async function PostPage({ params }: Props) {
   const rubroSlug =
     post.rubro === NO_RUBRO ? undefined : (post.rubro ?? rubroByTopic[post.category]);
   const rubro = rubros.find((item) => item.slug === rubroSlug);
-  // /demo?rubro=… when the rubro is known, so the form opens on that trade.
+  // Keep an article-specific task when available, otherwise use its industry.
   const accounting = path === accountingGuide;
-  const demoHref = buildDemoLink(accounting ? 'guia-comprobantes' : rubro?.slug);
+  const demoHref = demoHrefForPath(path, rubro?.slug);
   // Without a rubro page, the next step is the closest service page.
   const closingService = rubro
     ? undefined
@@ -93,6 +93,7 @@ export default async function PostPage({ params }: Props) {
     nextStep && (
       <p className="mt-6">
         <Link
+          prefetch={false}
           href={nextStep.href}
           data-cta={`blog-${post.slug}-${nextStep.cta}`}
           className={`group inline-block min-h-11 py-2.5 font-semibold underline-offset-4 hover:underline ${
@@ -110,6 +111,7 @@ export default async function PostPage({ params }: Props) {
       {nextStepLink(false) ?? (
         <p className="mt-6">
           <Link
+            prefetch={false}
             href={demoHref}
             data-cta={`blog-${post.slug}-closing-demo`}
             className="group inline-block min-h-11 py-2.5 font-semibold text-coral-strong underline-offset-4 hover:underline"
@@ -126,6 +128,7 @@ export default async function PostPage({ params }: Props) {
       <article className="mx-auto max-w-7xl px-5 pb-20 pt-8 md:px-8 md:pb-28 md:pt-14">
         <header className="max-w-4xl">
           <Link
+            prefetch={false}
             href={`/blog/tema/${post.category}`}
             className="inline-flex min-h-11 items-center text-[0.9375rem] font-semibold text-coral-strong underline-offset-4 hover:underline"
           >
@@ -190,6 +193,7 @@ export default async function PostPage({ params }: Props) {
           <div className="mt-6">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-muted">
             <Link
+              prefetch={false}
               href="/blog/editorial"
               rel="author"
               className="inline-flex min-h-11 items-center font-semibold text-ink underline-offset-4 hover:underline"
@@ -217,6 +221,7 @@ export default async function PostPage({ params }: Props) {
             Esta guía la publica Atende, un asistente de WhatsApp para PyMEs
             argentinas hecho en Córdoba.{' '}
             <Link
+              prefetch={false}
               href="/que-es-atende"
               className="font-semibold text-ink underline decoration-ink/30 underline-offset-4 hover:decoration-ink"
             >
@@ -386,6 +391,7 @@ export default async function PostPage({ params }: Props) {
             ))}
           </div>
           <Link
+            prefetch={false}
             href="/blog"
             className="group mt-6 inline-block min-h-11 py-2.5 font-semibold text-coral-strong underline-offset-4 hover:underline"
           >

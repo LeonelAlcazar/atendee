@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Instrument_Sans } from 'next/font/google';
 import Script from 'next/script';
+import { GoogleTagManager } from '@/components/GoogleTagManager';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { site } from '@/content/site';
@@ -21,7 +22,7 @@ const instrument = Instrument_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${pages.home.title} — ${site.name}`,
+    default: `${site.name} — ${pages.home.title}`,
     template: `%s — ${site.name}`,
   },
   description: site.description,
@@ -75,11 +76,7 @@ export default function RootLayout({
             (G-6WRH41HYEP) and the Google Ads tag (AW-18594488483); its ad
             cookies wait for the cookie card. Meta's pixel loads from code
             (MetaPixelPreferences), never from a container. */}
-        <Script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-TR42C4SG"
-          strategy="afterInteractive"
-        />
+        <GoogleTagManager />
         <JsonLd />
         <ConversionEvents />
         <SignupAttribution />

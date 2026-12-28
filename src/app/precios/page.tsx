@@ -168,6 +168,7 @@ export default async function PricingPage() {
             Cotizar mi conexión
           </Button>
         </div>
+        <div className="empty:hidden lg:col-span-2" data-consent-slot />
       </section>
 
       <section id="planes" className="scroll-mt-20 pb-16 md:pb-24">

@@ -41,79 +41,19 @@ function shareRegistrationChoice(choice: Choice | null) {
   }
 }
 
-// A first-visit card is always shown, but never over the page's main form
-// (the home hero marks it with data-consent-avoid): it sits at the bottom when
-// the form is clear of it, otherwise at the top under the header. It only
-// steps aside while the visitor is typing in that form.
-type Place = 'bottom' | 'top' | 'aside';
-const EDGE = 12;
-const TOP_OFFSET = 72;
-
-function overlapsVertically(top: number, bottom: number, target: Element) {
-  const b = target.getBoundingClientRect();
-  return top < b.bottom && bottom > b.top;
-}
-
 export function MetaPixelPreferences() {
   const pathname = usePathname();
   const [choice, setChoice] = useState<Choice | null>();
   const [editing, setEditing] = useState(false);
-  // Starts out of sight until measured, so it never flashes over the form.
-  const [place, setPlace] = useState<Place>('aside');
   const [inlineSlot, setInlineSlot] = useState<HTMLElement | null>(null);
-  const card = useRef<HTMLElement>(null);
   const initialized = useRef(false);
   const lastPage = useRef<string | null>(null);
   const asking = choice === null && !editing;
 
   useLayoutEffect(() => {
-    // On the demo page keep the notice in the flow, clear of both title and form.
-    const slot = asking && pathname === '/demo' ? document.getElementById('demo-consent') : null;
-    setInlineSlot(slot);
-    if (slot || !asking) {
-      setPlace('bottom');
-      return;
-    }
-    const target = document.querySelector('[data-consent-avoid]');
-    if (!target) {
-      setPlace('bottom');
-      return;
-    }
-    let frame = 0;
-    const check = () => {
-      frame = 0;
-      if (!card.current) return;
-      if (target.contains(document.activeElement)) return setPlace('aside');
-      const height = card.current.getBoundingClientRect().height;
-      const viewport = window.visualViewport?.height ?? window.innerHeight;
-      const bottomTop = viewport - EDGE - height;
-      if (!overlapsVertically(bottomTop, viewport - EDGE, target)) return setPlace('bottom');
-      setPlace(overlapsVertically(TOP_OFFSET, TOP_OFFSET + height, target) ? 'aside' : 'top');
-    };
-    const schedule = () => {
-      if (!frame) frame = window.requestAnimationFrame(check);
-    };
-    check();
-    // Fonts and late layout move the form: check again when anything resizes.
-    const layout = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(schedule);
-    layout?.observe(target);
-    layout?.observe(document.body);
-    document.fonts?.ready.then(schedule).catch(() => {});
-    const viewport = window.visualViewport;
-    window.addEventListener('scroll', schedule, { passive: true });
-    window.addEventListener('resize', schedule);
-    viewport?.addEventListener('resize', schedule);
-    document.addEventListener('focusin', schedule);
-    document.addEventListener('focusout', schedule);
-    return () => {
-      if (frame) window.cancelAnimationFrame(frame);
-      layout?.disconnect();
-      window.removeEventListener('scroll', schedule);
-      window.removeEventListener('resize', schedule);
-      viewport?.removeEventListener('resize', schedule);
-      document.removeEventListener('focusin', schedule);
-      document.removeEventListener('focusout', schedule);
-    };
+    // Forms and message pickers put the first notice after their controls.
+    // Reopening it from the footer must always keep the choices in view.
+    setInlineSlot(asking ? document.querySelector<HTMLElement>('main [data-consent-slot]') : null);
   }, [asking, pathname]);
 
   useEffect(() => {
@@ -188,20 +128,14 @@ export function MetaPixelPreferences() {
       {choice === 'granted' && pathname && <FunnelViews pathname={pathname} />}
       {(choice === null || editing) && (
         <section
-          ref={card}
           aria-label="Preferencias de cookies publicitarias"
-          data-place={place}
-          className={inlineSlot ? 'mb-4 rounded-2xl bg-surface p-3 text-sm text-ink shadow-card' : `fixed inset-x-3 z-50 mx-auto max-w-lg rounded-2xl bg-surface p-3 text-sm text-ink shadow-float ${
-            place === 'top' ? 'top-[72px]' : 'bottom-3'
-          } ${
-            place === 'aside'
-              ? 'invisible opacity-0'
-              : 'visible opacity-100 transition-opacity duration-300 ease-smooth motion-reduce:transition-none'
+          className={`mx-auto max-w-lg rounded-2xl bg-surface p-3 text-left text-sm text-ink ${
+            inlineSlot ? 'mt-4 shadow-card' : 'fixed inset-x-3 bottom-3 z-50 shadow-float'
           }`}
         >
           <p>
             ¿Aceptás cookies de Meta y Google para medir anuncios y de Microsoft Clarity para grabar tu navegación?{' '}
-            <Link href="/politica-de-privacidad#cookies" className="underline">
+            <Link href="/politica-de-privacidad#cookies" prefetch={false} className="underline">
               Privacidad
             </Link>
           </p>

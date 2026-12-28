@@ -9,7 +9,10 @@ export function Breadcrumbs({ items }: { items: Breadcrumb[] }) {
     >
       <ol className="flex flex-wrap items-center gap-x-1.5">
         {items.map((item, index) => (
-          <li key={item.path} className="inline-flex items-center gap-1.5">
+          <li
+            key={item.path}
+            className={`inline-flex items-center gap-1.5 ${index === items.length - 1 && items.length > 3 ? 'sr-only md:not-sr-only' : ''}`}
+          >
             {index > 0 && (
               <span aria-hidden="true" className="text-faint">
                 /
@@ -21,6 +24,7 @@ export function Breadcrumbs({ items }: { items: Breadcrumb[] }) {
               </span>
             ) : (
               <Link
+                prefetch={false}
                 className="inline-flex min-h-11 min-w-11 items-center underline-offset-4 transition-colors hover:text-ink hover:underline"
                 href={item.path}
               >

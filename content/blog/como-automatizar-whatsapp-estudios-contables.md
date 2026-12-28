@@ -1,6 +1,6 @@
 ---
 title: 'Cómo automatizar WhatsApp en un estudio contable: cada pedido a la carpeta correcta'
-seoTitle: 'Cómo automatizar WhatsApp en un estudio contable: pedidos y carpetas'
+seoTitle: 'WhatsApp para estudios contables: pedidos y comprobantes'
 description: >-
   Conectado a tu sistema, Atende registra pedidos por WhatsApp en la carpeta de
   cada cliente del estudio, sin dar asesoramiento impositivo ni pedir clave fiscal.
@@ -11,7 +11,7 @@ summary: >-
   lo confirme. Una persona revisa facturas y documentación sensible. El
   asesoramiento impositivo queda con el profesional.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-28'
 category: servicios-profesionales
 sector: Estudios contables
 tags:
@@ -21,7 +21,7 @@ tags:
   - vencimientos
 related:
   - como-automatizar-whatsapp-estudios-juridicos
-  - como-automatizar-whatsapp-seguros
+  - pedir-documentacion-clientes-estudio-contable-whatsapp
   - atencion-comercial-whatsapp-24-7
   - como-automatizar-whatsapp-empresa
 faq:
@@ -38,10 +38,10 @@ faq:
       carpeta correcta.
   - q: ¿Atende puede avisar los vencimientos a todos los clientes?
     a: >-
-      Para una invitación periódica, programá un texto desde Contactos para
-      quienes lo aceptaron. Para avisar la fecha y el trámite que le
-      corresponden a cada cliente, tu sistema tiene que disparar el envío. Esa
-      integración se arma a pedido.
+      Tu equipo puede programar un aviso para quienes lo aceptaron y usar
+      datos de una planilla conectada. Revisá las fechas con el responsable
+      de cada carpeta antes del envío. Si querés que lo inicie tu sistema de
+      gestión, la conexión se arma a pedido.
   - q: ¿Cómo sabe el asistente a qué carpeta va cada pedido?
     a: >-
       Conectado al sistema del estudio, usa el teléfono para ubicar la carpeta y
@@ -69,7 +69,7 @@ Esa es la primera pregunta, y en un estudio se complica: un teléfono no es un C
 
 Para una consulta nueva, cuatro datos alcanzan para que el socio piense honorarios: actividad, condición (monotributo, responsable inscripto, sociedad), empleados en relación de dependencia y provincia donde opera, porque Ingresos Brutos cambia el trabajo. Facturación y deudas con ARCA quedan para la reunión. Esa consulta se anota como cualquier [interesado de un área comercial](/servicios/ventas-whatsapp).
 
-La asignación queda en manos de tu equipo. El asistente no asigna ni etiqueta. En la bandeja, una persona elige el Responsable, pone etiquetas como sueldos, monotributo o sociedades, y cada uno filtra lo suyo. Eso ordena el trabajo, pero no restringe nada: no hay permisos por carpeta y todos los que invites ven todas las conversaciones.
+En la bandeja, el equipo puede elegir un responsable y usar etiquetas como sueldos, monotributo o sociedades. Antes de compartir documentación, revisá quién tiene acceso al chat y a la carpeta de destino.
 
 ## Una certificación que queda en la carpeta
 
@@ -105,11 +105,15 @@ Lo ordenan estas decisiones:
 - **Aclará dónde queda el original.** Si tu estudio archiva en otra carpeta, indicá cómo subir el archivo y quién va a revisarlo.
 - **Revisá los adjuntos en la bandeja.** Comprobá período y cliente antes de marcarlos como recibidos en el sistema del estudio.
 
-## Avisos de vencimiento: por qué no conviene mandarlos a todos
+## Cómo pedir comprobantes solo a quienes les faltan
 
-Un recordatorio mensual de entrega de comprobantes puede programarlo tu equipo en Contactos por etiqueta. Si cada cliente tiene un vencimiento distinto, el aviso debe venir de tu sistema según la fecha real. Para elegir, mirá [cómo programar el seguimiento de tu estudio por WhatsApp](/blog/automatizar-seguimiento-clientes-estudios-profesionales).
+Si llevás el control en Google Sheets, podés [programar el pedido mensual de comprobantes por WhatsApp](/estudios-contables). Conectá la planilla del estudio y en **Contactos → Mensajes recurrentes → Desde planillas** elegí las filas con el estado «Pendiente». Antes de activar el envío, revisá los destinatarios y el período del pedido.
 
-Antes de pedirlo, tené en cuenta que el número va por la API oficial de Meta: pasadas 24 horas desde el último mensaje del cliente, Meta solo deja escribirle con una plantilla aprobada, y se la cobra al estudio. Además, salir a escribirle a toda la cartera la semana del vencimiento, sin que nadie lo haya pedido, es el tipo de envío que puede terminar en una restricción. Si lo armás, que sea para quienes aceptaron el aviso y con tandas chicas. Cómo armarlo para tu cartera lo vemos en la [demo](/demo).
+Cuando llegan las facturas, alguien del estudio las revisa y actualiza la fila. Atende vuelve a leer la planilla en cada envío. Si el estado ya es «Completo», esa fila queda afuera. Recibir un PDF por sí solo no cambia el estado.
+
+También podés elegir contactos por etiqueta. Pedí autorización para los avisos y, si usás la API oficial de Meta, esperá la aprobación de la plantilla. Acá tenés un [mensaje para pedir la documentación del mes anterior](/blog/pedir-documentacion-clientes-estudio-contable-whatsapp).
+
+Si un cliente te promete los papeles para el viernes, decidí quién va a revisar la entrega ese día. La [guía de seguimiento para estudios profesionales](/blog/automatizar-seguimiento-clientes-estudios-profesionales) explica cuándo alcanza con una nota y cuándo conviene programar otro aviso.
 
 ## Cómo arranca un estudio contable
 

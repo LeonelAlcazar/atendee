@@ -34,6 +34,10 @@ type DemoSource = {
 };
 
 const demoSources: Record<string, DemoSource> = {
+  'dar-turnos': { path: '/blog/como-dar-turnos-por-whatsapp', task: demoTasks[0] },
+  recordatorios: { path: '/blog/tema/recordatorio-de-turnos', task: demoTasks[6] },
+  'guia-recordatorios': { path: '/blog/recordatorios-de-turnos-por-whatsapp', task: demoTasks[6] },
+  'mensajes-turnos': { path: '/blog/mensajes-de-recordatorio-de-turnos', task: demoTasks[6] },
   odontologia: { path: pages.dental.path, task: demoTasks[0] },
   'estudios-contables': { path: pages.accounting.path, task: demoTasks[6] },
   'guia-comprobantes': { path: accountingGuide, task: demoTasks[6] },
@@ -110,9 +114,13 @@ export function buildDemoLink(source?: string): string {
 
 // The shared navigation follows the same allowlist as the page buttons.
 // Stay on the current document on /demo to preserve both its query and edits.
-export function demoHrefForPath(pathname: string): string {
+export function demoHrefForPath(pathname: string, fallbackSource?: string): string {
   if (pathname === '/demo') return `#${demoFormId}`;
-  return buildDemoLink(Object.keys(demoSources).find(key => demoSources[key].path === pathname));
+  return buildDemoLink(Object.keys(demoSources).find(key => demoSources[key].path === pathname) ?? fallbackSource);
+}
+
+export function isAppointmentReminderSource(source?: string) {
+  return source === 'recordatorios' || source === 'guia-recordatorios' || source === 'mensajes-turnos';
 }
 
 export const demoSystems = [
@@ -158,6 +166,9 @@ export function buildLeadMessage({
     `Quiero automatizar: ${task}`,
     ...(task === demoTasks[6] && (source === 'estudios-contables' || source === 'guia-comprobantes')
       ? ['Quiero pedir los comprobantes del mes a quienes figuran con pendientes en mi planilla.']
+      : []),
+    ...(task === demoTasks[6] && isAppointmentReminderSource(source)
+      ? ['Quiero ver cómo enviar recordatorios desde Turnos y cambiar la cita por WhatsApp.']
       : []),
     ...(task === demoTasks[0] && source === 'odontologia'
       ? ['Quiero ver cómo se reserva con la agenda de cada odontólogo.']

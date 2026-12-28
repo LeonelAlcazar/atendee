@@ -1,14 +1,14 @@
 ---
-title: 'Recordá y confirmá turnos por WhatsApp con 6 mensajes para copiar'
+title: 'Recordá turnos por WhatsApp con 6 mensajes para copiar'
 seoTitle: 'Recordatorio de turnos por WhatsApp: 6 mensajes para copiar'
-description: 'Copiá un mensaje para confirmar un turno, recordar la dirección, avisar un cambio de horario o enviar el enlace de una videollamada por WhatsApp.'
+description: '«Hola, [nombre]. Te esperamos el [día] a las [hora]. ¿Vas a poder venir?» Elegí y copiá un recordatorio de turno para tu local, una visita o una videollamada.'
 summary: 'Para confirmar un turno por WhatsApp, indicá el negocio, la fecha, la hora y el lugar. Cerrá con una pregunta que se pueda responder con un «sí». Si ya te confirmaron, mandá el dato que falta para llegar o el enlace de la videollamada.'
 messageCount: 6
 salesIntro:
-  - 'Atende envía los avisos cuando tu agenda lo indica. Armamos la conexión a pedido.'
-  - 'Tu equipo ve las respuestas en la bandeja compartida.'
+  - 'Si usás Turnos en Atende, activá los recordatorios para que el aviso salga el día anterior.'
+  - 'Tu equipo supervisa las respuestas. Los avisos de Turnos tienen un texto fijo.'
 publishedAt: '2026-11-26'
-updatedAt: '2026-12-14'
+updatedAt: '2026-12-28'
 category: recordatorio-de-turnos
 tags: ['mensajes de recordatorio', 'turnos por WhatsApp', 'modelos de mensajes']
 related:
@@ -66,14 +66,16 @@ Si el recorrido tiene un margen de llegada, pasá la franja completa. Antes de s
 
 ## Qué revisar antes de enviarlo
 
+Si todavía están buscando horario, elegí [una respuesta para dar el turno](/blog/como-dar-turnos-por-whatsapp). Usá el recordatorio cuando ya esté reservado.
+
 Leé el mensaje como si apareciera en la pantalla bloqueada de tu teléfono. ¿Se entiende de qué negocio viene? ¿La persona sabe qué tiene que hacer? Revisá que la dirección sea la de su reserva y que el enlace abra la reunión correcta. Si en algún campo faltó un dato, completalo antes de mandar el aviso.
 
 Pedí permiso para enviar recordatorios cuando la persona reserva. Si pide dejar de recibirlos, actualizá la lista que usa tu negocio. Para iniciar una conversación fuera de la ventana de atención en la plataforma de WhatsApp Business, el texto debe pasar por la aprobación de plantillas. [Política de mensajes de WhatsApp Business](https://whatsappbusiness.com/es-la/policy/).
 
 ## Cómo cerrar el intercambio cuando te dicen «voy»
 
-Ejemplo ilustrativo. Un estudio de fotografía usa el primer modelo para recordar una sesión el martes 1 de diciembre a las 16. La clienta responde «sí, voy». Con el envío habilitado a pedido, su sistema de turnos le había indicado a Atende cuándo mandar el texto. Para registrar esa respuesta, la agenda del estudio también tiene habilitada la acción de confirmar la reserva.
+Ejemplo ilustrativo. Un estudio de fotografía usa el primer modelo para recordar una sesión el martes 1 de diciembre a las 16. La clienta responde «sí, voy». El estudio usa una agenda externa conectada a pedido que le indicó a Atende cuándo mandar el texto. Para registrar esa respuesta, la agenda del estudio también tiene habilitada la acción de confirmar la reserva.
 
 Una vez que la agenda guarda la confirmación, la clienta recibe «Listo, quedó confirmado tu turno del martes 1 de diciembre a las 16 en el estudio». Recepción puede cotejar ese horario con la conversación en la bandeja. Hasta que se conecte esa acción, el asistente junta la respuesta y el equipo registra y confirma el turno.
 
-Si al copiar un modelo te queda pendiente decidir cuándo mandarlo, mirá [cuándo enviar un recordatorio de turnos](/blog/cuando-enviar-recordatorio-de-turnos). Si ya llevás los turnos en una planilla, podés [preparar los avisos desde Google Sheets](/blog/recordatorio-de-turnos-desde-una-planilla). Para reservar o cambiar horarios en el chat, mirá [cómo funciona el sistema de turnos por WhatsApp](/servicios/turnos-whatsapp).
+Para enviar el aviso de texto fijo desde la agenda de Atende, mirá [cómo activar los recordatorios de Turnos](/blog/recordatorios-de-turnos-por-whatsapp). Si enviás los mensajes a mano, fijate [cuándo enviar un recordatorio de turnos](/blog/cuando-enviar-recordatorio-de-turnos). Si ya llevás los turnos en una planilla, podés [preparar los avisos desde Google Sheets](/blog/recordatorio-de-turnos-desde-una-planilla). Para reservar o cambiar horarios en el chat, mirá [cómo funciona el sistema de turnos por WhatsApp](/servicios/turnos-whatsapp).

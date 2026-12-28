@@ -57,7 +57,7 @@ export const servicios: Servicio[] = [
   {
     id: 'turnos',
     slug: 'turnos-whatsapp',
-    updated: '2026-12-11',
+    updated: '2026-12-28',
     title: 'Turnos y reservas por WhatsApp',
     headline: 'Conectado a tu agenda, Atende reserva el turno por WhatsApp.',
     seoTitle: 'Sistema de turnos por WhatsApp: reservas en tu agenda',
@@ -71,7 +71,7 @@ export const servicios: Servicio[] = [
       'Reserva el turno con el servicio y el profesional que corresponden',
       'Reprograma y cancela sin que nadie atienda el teléfono',
       'Toma reservas con fecha, horario y cantidad de personas',
-      'Recordatorios a pedido, armados para tu negocio',
+      'Avisa el día anterior si activás los recordatorios de Turnos',
     ],
     conversation: [
       { from: 'them', text: 'Hola, ¿tienen turno para coloración esta semana?' },
@@ -149,8 +149,8 @@ export const servicios: Servicio[] = [
     },
     notes: [
       {
-        title: 'Recordatorios de turno, a pedido',
-        text: 'Para recordar la cita del jueves, tu agenda tiene que saber que el turno sigue vigente e iniciar el envío de texto. Esa conexión se arma a pedido. Si lo que querés es avisar a la misma clase todos los lunes, tu equipo puede programar el texto desde Contactos.',
+        title: 'Un aviso el día anterior al turno',
+        text: 'Si llevás los turnos en Atende, entrá en Contactos → Mensajes recurrentes y elegí «Activar recordatorios». Atende verifica que la cita siga confirmada y manda el día y la hora por WhatsApp. Tu equipo puede pausar los avisos y seguir las respuestas desde la bandeja.',
         link: {
           href: '/blog/tema/recordatorio-de-turnos',
           label: 'Ver mensajes y guías de recordatorio de turnos',
@@ -184,7 +184,7 @@ export const servicios: Servicio[] = [
       },
       {
         q: '¿Manda recordatorios de turnos?',
-        a: 'Sí, cuando tu agenda está preparada para iniciar el aviso de texto. Armamos esa conexión a pedido. Para acordar el alcance vemos de dónde salen la fecha y el número, y qué pasa si el contacto ya canceló o cambió su turno.',
+        a: 'Sí. Con los avisos activos en Atende, el recordatorio se programa unas 24 horas antes del turno confirmado, si tiene teléfono. Los envíos salen entre las 9 y las 20 h, según la hora local del turno. Con Meta necesitás una plantilla aprobada. Si llevás otra agenda, revisamos a pedido cómo conectarla.',
       },
       {
         q: '¿Sirve para clínicas y consultorios?',
@@ -193,8 +193,12 @@ export const servicios: Servicio[] = [
     ],
     guides: [
       {
+        slug: 'como-dar-turnos-por-whatsapp',
+        label: 'Qué responder cuando te piden un turno por WhatsApp',
+      },
+      {
         slug: 'recordatorios-de-turnos-por-whatsapp',
-        label: 'Recordatorios de turnos por WhatsApp: qué necesitan',
+        label: 'Cómo activar los recordatorios de turnos por WhatsApp',
       },
       {
         slug: 'como-automatizar-whatsapp-clinicas',

@@ -73,6 +73,7 @@ export function Hero() {
         </p>
         {/* An automatically displayed example never sets the visitor's task. */}
         <HeroStart source={chosen ? hero.scenes[active].source : undefined} />
+        <div data-consent-slot />
       </div>
       <HeroScene
         active={active}

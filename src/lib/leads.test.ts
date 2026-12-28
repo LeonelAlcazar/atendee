@@ -197,6 +197,8 @@ describe('shared demo links', () => {
       expect(demoHrefForPath(`/casos-de-uso/${slug}`)).toBe(buildDemoLink(slug));
     expect(demoHrefForPath('/servicios/ventas-whatsapp')).toBe('/demo?desde=ventas-whatsapp');
     expect(demoHrefForPath('/blog/ventas-whatsapp')).toBe('/demo');
+    expect(demoHrefForPath('/blog/como-dar-turnos-por-whatsapp')).toBe('/demo?desde=dar-turnos');
+    expect(demoHrefForPath('/blog/guia', 'clinicas-y-consultorios')).toBe('/demo?rubro=clinicas-y-consultorios');
     expect(demoHrefForPath('/demo')).toBe('#demo-a-medida');
   });
 
@@ -211,6 +213,9 @@ describe('shared demo links', () => {
 
 describe('B2B campaigns', () => {
   it.each([
+    ['/blog/tema/recordatorio-de-turnos', 'recordatorios', 6, 'desde Turnos'],
+    ['/blog/mensajes-de-recordatorio-de-turnos', 'mensajes-turnos', 6, 'desde Turnos'],
+    ['/blog/recordatorios-de-turnos-por-whatsapp', 'guia-recordatorios', 6, 'desde Turnos'],
     ['/estudios-contables', 'estudios-contables', 6, 'comprobantes'],
     ['/blog/pedir-documentacion-clientes-estudio-contable-whatsapp', 'guia-comprobantes', 6, 'comprobantes'],
     ['/odontologia', 'odontologia', 0, 'odontólogo'],

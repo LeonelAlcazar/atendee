@@ -4,7 +4,7 @@ seoTitle: 'Alternativas a Meta Business Agent para WhatsApp Business'
 description: 'Compará el agente de Meta, la atención manual, WhatsApp Flows y Atende con un mismo pedido. Qué puede resolver cada opción y qué conviene probar antes de elegir.'
 summary: 'Si tus clientes consultan un catálogo y vos cerrás la venta, probá primero el agente de Meta disponible en tu cuenta. Si siempre elegís entre opciones fijas, un formulario puede alcanzar. Para una venta con excepciones, suele convenir una persona. Cuando el pedido debe quedar registrado en tu sistema desde el chat, buscá una herramienta con esa conexión y pedí ver el registro que crea.'
 publishedAt: '2026-11-20'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-28'
 category: alternativas
 tags: [Meta Business Agent, alternativas, pedidos por WhatsApp, WhatsApp Flows]
 salesIntro:
@@ -49,7 +49,9 @@ Si llevás los pedidos de la pinturería en Google Sheets, conectá la planilla 
 | Un formulario con WhatsApp Flows | El pedido se arma siempre eligiendo sucursal, presentación y cantidad. | Completalo y fijate dónde recibe el negocio esos datos. |
 | Atende con una integración a pedido | El cliente pide como habla y necesitás comprobar existencias y cargar el pedido en tu sistema. | Buscá en el sistema el artículo, las unidades y la modalidad de entrega que confirmó el cliente. |
 
-La app de Meta también ofrece reservas cuando tenés habilitada la opción de conectar un calendario. Si la agenda de tu local entra ahí, probá un turno completo antes de cambiar de herramienta. Para un formulario con disponibilidad que varía durante el día, WhatsApp Flows contempla consultar datos de tu sistema durante el recorrido. [Calendarios en el agente de Meta](https://faq.whatsapp.com/1474886260686868) · [Formularios y datos en WhatsApp Flows](https://whatsappbusiness.com/blog/whatsapp-flows-101/)
+Si trabajás con turnos, fijate si tu cuenta permite [conectar un calendario al agente de Meta](https://faq.whatsapp.com/1474886260686868). Probá reservar una cita y después cambiarla de horario. Si seguís cargando el cambio a mano, revisá [cuándo conviene ajustar el agente y cuándo cambiar de herramienta](/blog/cansado-del-agente-de-meta-en-whatsapp).
+
+Si usás un formulario y la disponibilidad cambia durante el día, [WhatsApp Flows](https://whatsappbusiness.com/blog/whatsapp-flows-101/) permite consultar datos de tu sistema durante el recorrido. Pedí que te muestren qué pasa si alguien ocupa el último turno mientras el cliente completa el formulario.
 
 ## Probá con un cliente que cambia de idea
 

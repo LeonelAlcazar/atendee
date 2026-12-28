@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { Check, Copy } from 'lucide-react';
+import { trackFunnel } from '@/lib/funnel';
 import type { BlogPost } from '@/lib/blog-content';
 
 type Messages = NonNullable<BlogPost['messages']>;
@@ -20,17 +21,19 @@ export function MessagePicker({ messages }: { messages: Messages }) {
           {messages.map(({ label }, i) => <option key={i} value={i}>{label}</option>)}
         </select>
       </label>
-      <MessagePreview key={index} text={messages[index].text} />
+      <MessagePreview key={index} number={index + 1} text={messages[index].text} />
+      <div data-consent-slot />
     </section>
   );
 }
 
-function MessagePreview({ text }: { text: string }) {
+function MessagePreview({ text, number }: { text: string; number: number }) {
   const [status, setStatus] = useState<'idle' | 'copied' | 'manual'>('idle');
   async function copy() {
     try {
       await navigator.clipboard.writeText(text);
       setStatus('copied');
+      trackFunnel('atende_message_copy', { template_number: number });
     } catch {
       setStatus('manual');
     }

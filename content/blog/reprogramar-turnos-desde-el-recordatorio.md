@@ -4,10 +4,10 @@ seoTitle: 'Reprogramar un turno desde el recordatorio de WhatsApp'
 description: 'Qué hacer cuando alguien responde «¿me lo cambiás?». Cómo ofrecer un horario disponible, conservar el turno mientras elige y confirmar el cambio en la agenda.'
 summary: 'Para reprogramar un turno desde el recordatorio, identificá la reserva original y preguntá qué franja le sirve a la persona. Ofrecé opciones compatibles con el servicio. Cuando elija, verificá la disponibilidad, guardá el cambio y comunicá la fecha y la hora que aceptó la agenda. Si solo pregunta qué opciones tiene, conservá su reserva.'
 salesIntro:
-  - 'Conectado a tu agenda, a pedido, Atende mueve el turno por chat.'
-  - 'Si la agenda no lo permite, junta el pedido y tu equipo confirma.'
+  - 'Con Turnos configurado y el asistente activo, Atende reprograma la cita por WhatsApp con el mismo profesional.'
+  - 'Tu equipo sigue el cambio desde la bandeja. Si usás otra agenda, revisamos a pedido si admite cambios por chat.'
 publishedAt: '2026-11-26'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-28'
 category: recordatorio-de-turnos
 tags: ['reprogramar turnos', 'cambios de horario', 'recordatorios por WhatsApp']
 related:
@@ -37,7 +37,7 @@ Entre el ofrecimiento y la respuesta, otra persona puede tomar ese lugar. Revis�
 
 ## Un cambio de clase que queda hecho en el chat
 
-Ejemplo ilustrativo. La agenda de la escuela inicia el recordatorio mediante el envío de Atende habilitado a pedido. La escuela también encargó una conexión que consulta la disponibilidad de sus autos y permite mover una práctica.
+Ejemplo ilustrativo. La escuela usa una agenda externa que coordina los autos y los instructores. Con una conexión a pedido, esa agenda inicia el recordatorio y permite que Atende consulte la disponibilidad de ambos y guarde el cambio de práctica.
 
 > «Para pasar tu clase del jueves 3, tengo viernes 4 a las 15 o a las 17. Las dos son con auto automático desde la sede Centro. ¿Cuál te queda mejor?»
 >
@@ -49,4 +49,4 @@ La agenda guarda la práctica del viernes y libera la del jueves. Con ese result
 
 Si la agenda deja de responder justo después de elegir el viernes, recepción puede buscar el turno en ambas fechas antes de intentar moverlo otra vez. Si figura dos veces o falta en las dos, conviene que una misma persona revise el registro y comunique el horario definitivo. Así el cliente sabe por cuál mensaje guiarse.
 
-Después de reprogramar, comprobá también qué aviso quedó preparado para salir. Si la notificación del jueves seguía pendiente en tu sistema de turnos, retirala y revisá la del viernes. Para una clase de una serie semanal, cambiá solo la fecha que la persona pidió. Las demás siguen con el horario acordado.
+Con los recordatorios de Turnos activos en Atende, el sistema vuelve a comprobar la cita antes de enviar el aviso y descarta el del horario anterior si la reserva cambió. Si usás una agenda externa, comprobá qué aviso quedó preparado para salir. Si la notificación del jueves seguía pendiente en tu sistema de turnos, retirala y revisá la del viernes. Para una clase de una serie semanal, cambiá solo la fecha que la persona pidió. Las demás siguen con el horario acordado.
