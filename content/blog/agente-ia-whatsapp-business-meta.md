@@ -13,7 +13,7 @@ summary: >-
   Se pausa o se elimina desde el celular. Si vendés por catálogo y atendés vos,
   puede alcanzarte sin sumar otra herramienta.
 publishedAt: '2026-11-06'
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-29'
 category: bot-de-whatsapp
 tags:
   - agente de IA
@@ -174,7 +174,7 @@ Todo se hace en la app del celular: "Meta Business Agent no se puede pausar ni e
 | Querés | Pasos | Qué pasa |
 | --- | --- | --- |
 | Atender vos un chat ahora | En el chat, tocá **Responder manualmente** | La IA deja de generar respuestas en ese chat hasta que la reactives |
-| Sacarlo de un chat | En el chat, tocá el nombre del contacto, **Incluir tu IA** y **Quitar tu IA** | No responde ni aprende de ese chat. Para volver, repetís el camino |
+| [Quitar la IA de un solo chat](/blog/quitar-agente-meta-de-un-chat-de-whatsapp) | En el chat, tocá el nombre del contacto, **Incluir tu IA** y **Quitar tu IA** | El agente deja de responder y de aprender en esa conversación. Sigue activo en los demás chats que lo tenían habilitado |
 | Pausarlo | **Herramientas**, **Meta Business Agent**, **Ajustes de respuesta**, **Desconectar IA**, **Pausar respuestas de la IA** | Deja de responder en chats nuevos. La [ayuda](https://faq.whatsapp.com/291930066973116) aclara que silenciarlo no frena la recopilación de mensajes de los chats conectados |
 | Eliminarlo | El mismo camino hasta **Desconectar IA**, luego **Desconectar y eliminar mi IA**, la encuesta y **Enviar** | Vuelven la bienvenida y la ausencia. Para usarlo de nuevo, repetís la configuración |
 

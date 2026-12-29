@@ -4,15 +4,15 @@ seoTitle: 'Cómo quitar el agente de Meta de un chat de WhatsApp Business'
 description: 'Aprendé a sacar la IA del chat de un cliente, responder vos por un rato y comprobar si el agente sigue presente con el ícono que muestra WhatsApp.'
 summary: 'Para quitar Meta Business Agent de un chat, abrí la conversación en WhatsApp Business, tocá el nombre del contacto, entrá a Incluir tu IA y elegí Quitar tu IA. En ese chat el agente deja de responder y de aprender de tus respuestas. Si solo necesitás atender un tema puntual, tocá Responder manualmente dentro de la conversación.'
 publishedAt: '2026-11-20'
-updatedAt: '2026-11-20'
+updatedAt: '2026-12-29'
 category: guias
 tags: ['Meta Business Agent', 'WhatsApp Business', 'atención humana']
 salesIntro:
-  - 'Conectado a tu agenda, Atende pasa el corte del jueves al sábado.'
-  - 'Armamos la conexión a pedido. Tu equipo elige cuándo tomar el chat.'
+  - 'Para quitar la IA de un solo chat de WhatsApp Business, abrí la conversación y tocá el nombre del contacto.'
+  - 'Entrá a «Incluir tu IA» y elegí «Quitar tu IA». Los demás chats siguen como estaban.'
 lead:
-  label: 'Quiero delegar los turnos'
-  message: 'Hola, quiero que Atende gestione los turnos de mi peluquería. ¿Cómo conectamos mi agenda y cómo sigue una persona cuando hace falta?'
+  label: 'Consultar por Atende'
+  message: 'Hola, quiero que Atende reserve turnos con mi agenda conectada y que mi equipo pueda tomar un chat cuando haga falta. ¿Cómo se configura?'
 related:
   - como-desactivar-meta-business-agent
   - whatsapp-ia-atencion-humana
@@ -27,7 +27,7 @@ faq:
 sources:
   - title: 'WhatsApp explica cómo quitar Meta Business Agent de un chat individual'
     url: 'https://faq.whatsapp.com/1557560618760689/?cms_platform=android&locale=es_LA'
-    checkedAt: '2026-11-20'
+    checkedAt: '2026-12-29'
   - title: 'WhatsApp explica los íconos, las respuestas manuales y el modo de aprendizaje'
     url: 'https://faq.whatsapp.com/810657551906035/?cms_platform=android&locale=es_LA'
     checkedAt: '2026-11-20'
