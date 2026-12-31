@@ -24,6 +24,8 @@ const breadcrumbs = [
   { name: 'Blog', path: '/blog' },
 ];
 const buyerQuestions = [
+  { label: '¿Cómo creo mi link de WhatsApp?', href: '/generador-link-whatsapp' },
+  { label: '¿Qué plataforma de atención me conviene?', href: '/blog/plataforma-atencion-cliente-whatsapp' },
   { label: '¿Qué hace un bot de WhatsApp?', href: '/blog/bot-de-whatsapp' },
   { label: '¿Puede tomar pedidos por audio?', href: '/blog/pedidos-por-audio-whatsapp-distribuidores' },
   { label: '¿Qué contesto si me piden un turno?', href: '/blog/como-dar-turnos-por-whatsapp' },
@@ -65,12 +67,13 @@ export default function BlogPage() {
                 El blog de Atende · {posts.length} guías y comparativas
               </p>
               <h1 className="mt-4 text-balance text-headline md:mt-5">
-                <span className="block">Reservá turnos y tomá pedidos</span>{' '}
+                <span className="block">Automatizá la atención al cliente</span>{' '}
                 <span className="block text-faint">por WhatsApp.</span>
               </h1>
               <p className="mt-5 max-w-2xl text-pretty text-lead text-muted">
-                Mirá qué conectar para reservar en tu agenda o anotar un pedido
-                en tu sistema y cómo supervisar cada chat con tu equipo.
+                Elegí qué tareas delegar en tu empleado con IA. Mirá cómo
+                consulta datos y registra solicitudes en los sistemas que
+                conectás, bajo la supervisión de tu equipo.
               </p>
             </header>
           )}

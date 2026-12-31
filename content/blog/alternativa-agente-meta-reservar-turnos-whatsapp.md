@@ -9,8 +9,8 @@ category: belleza-y-bienestar
 sector: Peluquerías
 tags: [Meta Business Agent, turnos por WhatsApp, agenda de peluquería]
 salesIntro:
-  - 'Reservá el último turno del sábado en la agenda de tu salón.'
-  - 'Con una conexión a pedido, Atende lo anota y recepción supervisa el chat.'
+  - "Atende reserva con tu agenda conectada."
+  - "Tu salón elige qué horarios ofrecer."
 lead:
   label: 'Probar con mi agenda'
   message: 'Hola, quiero evaluar Atende para mi salón. Me interesa probar dos pedidos para el mismo horario y un cambio de turno con nuestra agenda.'

@@ -4,8 +4,8 @@ seoTitle: 'Recordatorio de turnos desde Google Sheets por WhatsApp'
 description: 'Prepará una planilla de turnos, filtrá quién necesita el aviso de mañana y usá la fecha y hora de cada fila en el mensaje de WhatsApp.'
 summary: 'Para recordar los turnos de mañana desde Google Sheets, hacé que la hoja marque las citas vigentes de quienes aceptaron el aviso. En Atende programá una regla diaria, elegí esa planilla y filtrá las filas marcadas. El mensaje puede incluir el horario de cada fila. En cada ejecución se vuelven a leer los datos y se toma un solo registro por teléfono.'
 salesIntro:
-  - 'Atende avisa desde tu planilla.'
-  - 'Vos elegís los turnos y la hora.'
+  - "Atende envía avisos desde tu planilla."
+  - "Vos elegís a quiénes y cuándo."
 publishedAt: '2026-11-26'
 updatedAt: '2026-12-08'
 category: recordatorio-de-turnos

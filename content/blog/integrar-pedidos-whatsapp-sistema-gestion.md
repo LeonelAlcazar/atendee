@@ -4,9 +4,8 @@ seoTitle: 'Integrar pedidos de WhatsApp con tu sistema de gestión'
 description: 'Qué definir para conectar WhatsApp con el sistema de pedidos de una distribuidora: datos, permisos, confirmación, fallos y pruebas antes de empezar.'
 summary: 'Integrar pedidos de WhatsApp con un sistema de gestión exige acceso autorizado a clientes, catálogo y condiciones, más una operación que registre la compra y devuelva su referencia. Atende puede ejecutar ese recorrido con una conexión desarrollada a pedido para cada negocio. Antes de usarla, probá cargas correctas, rechazos y reintentos. Sin integración, el asistente reúne la solicitud y tu equipo la carga y confirma.'
 salesIntro:
-  - 'Conectado a tu sistema de gestión, Atende registra los pedidos que tus clientes hacen por WhatsApp.'
-  - 'Desarrollamos esa integración a pedido para que la compra pase del chat al sistema sin recargarla a mano.'
-  - 'Tu equipo sigue cada conversación y toma las excepciones comerciales.'
+  - "Atende carga ventas en tu sistema conectado."
+  - "Tu equipo controla el resultado."
 publishedAt: '2026-11-16'
 updatedAt: '2026-11-16'
 category: comercio

@@ -11,8 +11,8 @@ summary: >-
   Embarazo, medicación, piel y resultados esperables no se contestan por chat:
   esas consultas van a la profesional.
 salesIntro:
-  - "Reservá la evaluación por WhatsApp mientras estás en cabina. Con una conexión a pedido a tu agenda, Atende busca un turno que respete profesional, duración y equipo."
-  - "Tu equipo revisa señas y consultas que necesitan evaluación. Sin la agenda conectada, recibe la solicitud para confirmar el horario."
+  - "Atende reserva evaluaciones en tu agenda conectada."
+  - "Tu equipo define la duración."
 publishedAt: '2026-09-10'
 updatedAt: '2026-12-31'
 category: belleza-y-bienestar

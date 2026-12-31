@@ -4,8 +4,8 @@ seoTitle: 'Recordatorios de pago por WhatsApp desde Google Sheets'
 description: 'Filtrá las cuotas impagas de tu planilla, agregá el saldo de cada cliente y programá el aviso por WhatsApp desde Mensajes recurrentes de Atende.'
 summary: 'Para avisar por WhatsApp a quienes tienen una cuota impaga, conectá tu planilla de Google Sheets y elegila en Contactos, Mensajes recurrentes, Desde planillas. Filtrá las filas pendientes y usá el saldo de cada fila en el mensaje. La regla vuelve a leer la hoja antes de enviar. Si usás la API oficial de Meta, el envío requiere una plantilla aprobada.'
 salesIntro:
-  - 'Mandá el aviso de cuota desde la planilla donde registrás los pagos.'
-  - 'Programás el día y Atende vuelve a leer el saldo antes de enviar.'
+  - "Atende avisa según tu planilla de cobros."
+  - "Revisá los destinatarios antes de activar."
 publishedAt: '2026-12-08'
 updatedAt: '2026-12-08'
 category: guias

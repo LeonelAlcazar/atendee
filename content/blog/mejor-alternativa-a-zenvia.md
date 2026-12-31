@@ -13,8 +13,8 @@ summary: >-
   WhatsApp por QR o código. En espacios habilitados también podés usar la API
   oficial de Meta. Sirena hoy redirige a Zenvia.
 salesIntro:
-  - "Registrá una consulta de ventas en tu CRM desde WhatsApp. Atende puede hacerlo con una conexión a pedido a tu sistema, bajo la supervisión del equipo comercial."
-  - "Si estás evaluando cambiar Zenvia, compará ese recorrido junto con los canales, los costos y el trabajo de migración que realmente necesitás."
+  - "Atende registra la consulta en tu CRM conectado."
+  - "Tu equipo sigue la venta."
 publishedAt: '2026-09-10'
 updatedAt: '2026-12-31'
 category: alternativas

@@ -11,8 +11,8 @@ summary: >-
   se arma a pedido. Para Google Sheets, podés programar una regla que lea las filas
   de tu planilla.
 salesIntro:
-  - 'Recordá el turno de mañana por WhatsApp desde la agenda de Atende.'
-  - 'Tu equipo activa los avisos y sigue las respuestas. Si el cliente pide otro día, el asistente activo puede cambiar la cita en el chat.'
+  - "Atende avisa por WhatsApp desde tu agenda."
+  - "Tu equipo sigue las respuestas."
 publishedAt: '2026-11-06'
 updatedAt: '2026-12-28'
 category: recordatorio-de-turnos

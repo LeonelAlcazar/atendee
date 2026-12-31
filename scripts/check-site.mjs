@@ -19,6 +19,7 @@ import {
 import { guideRedirects } from '../next.config.ts';
 import { buildDemoLink, buildLeadMessage, demoFormId, demoHrefForPath, demoTasks, getDemoContext } from '../src/lib/leads.ts';
 import { linkMetric } from '../src/lib/metrics.ts';
+import { guideIntro, guideQuestion } from '../src/content/blog-sales.ts';
 import { nextStepPath } from '../src/lib/blog-closing.ts';
 import { catalogSentence } from '../src/lib/pricing-copy.ts';
 import {
@@ -521,6 +522,13 @@ try {
     );
   }
   const home = documents.get('/');
+  const generator = documents.get(pages.linkGenerator.path);
+  assert.equal(generator('main #generador input[type="tel"]').length, 1);
+  assert.equal(generator('main #generador textarea').length, 1);
+  assert.equal(generator('main [data-consent-slot]').length, 1);
+  assert.equal(generator('main #generador button:disabled').first().text().trim(), 'Copiar link');
+  assert.equal(generator('main [data-cta^="generador-"]').length, 0, 'Pitch waits for the copy action');
+
   const pricingPlansHref = (page) => page('a[data-cta="pricing-plans"]').attr('href');
   assert.equal(
     pricingPlansHref(documents.get('/precios')),
@@ -881,43 +889,24 @@ try {
     const rubroSlug =
       post.rubro === 'ninguno' ? undefined : (post.rubro ?? rubroByTopic[post.category]);
     const demoHref = demoHrefForPath(path, rubroSlug);
-    if (post.category === 'recordatorio-de-turnos') {
-      assert.equal($('article header [data-sales-intro] p').length, 2, `${path}: two pitch lines`);
-      assert.equal($('article [data-cta="blog-demo"]').length, 0, `${path}: no second pitch after the guide`);
-    }
-    if (post.salesIntro) {
-      const intro = $('article header [data-sales-intro]');
-      assert.deepEqual(
-        intro.children('p').map((_, el) => $(el).text()).get(),
-        post.salesIntro,
-        `${path}: complete sales opening in initial HTML`,
-      );
-    }
-    if (post.salesIntro || post.lead) {
-      const opening = $('article header > [data-sales-intro], article header > p');
-      const buttons = opening.next().children('a');
-      const destinations = post.lead
-        ? [buildWaLink(post.lead.message, waRef(path, 'guía')), demoHref]
-        : [demoHref, buildSignupLink(signupRef(pageRef(path), 'sales'))];
-      assert.deepEqual(
-        buttons.map((_, el) => $(el).attr('href')).get(),
-        destinations,
-        `${path}: primary and secondary CTAs immediately after opening`,
-      );
-      const placements = post.lead ? ['lead-whatsapp', 'lead-demo'] : ['sales-demo', 'sales-app'];
-      assert.deepEqual(
-        buttons.map((_, el) => $(el).attr('data-cta')).get(),
-        placements.map((placement) => `blog-${post.slug}-${placement}`),
-        `${path}: CTA placements identify the article and destination`,
-      );
-      if (post.lead) {
-        assert.equal(buttons.first().text().trim(), `${post.lead.label} →`);
-      }
-      assert.ok(
-        opening.next().next().find('a[rel="author"]').length,
-        `${path}: byline follows sales CTAs`,
-      );
-    }
+    const opening = $('article header > [data-sales-intro]');
+    const lines = opening.children('p').map((_, el) => $(el).text().trim()).get();
+    assert.deepEqual(lines, guideIntro(post), `${path}: sales opening in initial HTML`);
+    assert.equal(lines.length, 2, `${path}: two short sales lines`);
+    assert.ok(lines.join(' ').length <= 105, `${path}: keep the pitch brief`);
+    const buttons = opening.next().children('a');
+    assert.deepEqual(
+      buttons.map((_, el) => $(el).attr('href')).get(),
+      [buildSignupLink(signupRef(pageRef(path), 'sales')), buildWaLink(guideQuestion(post), waRef(path, 'guía'))],
+      `${path}: signup and WhatsApp immediately after opening`,
+    );
+    assert.deepEqual(buttons.map((_, el) => $(el).text().trim()).get(), ['Crear mi espacio', 'Preguntar']);
+    assert.deepEqual(
+      buttons.map((_, el) => $(el).attr('data-cta')).get(),
+      ['sales-app', 'lead-whatsapp'].map((placement) => `blog-${post.slug}-${placement}`),
+      `${path}: CTA placements identify the article and destination`,
+    );
+    assert.ok(opening.next().next().find('a[rel="author"]').length, `${path}: byline follows CTAs`);
     assert.equal($('meta[property="og:type"]').attr('content'), 'article');
     const dates = normalize($('article header').first().text());
     assert.ok(
@@ -936,34 +925,12 @@ try {
         $('a[href="/casos-de-uso/' + rubroSlug + '"]').length,
         `${path}: link to its rubro`,
       );
-    // Every guide ends on a next step: the closing panel (demo plus the
-    // rubro or closest service) or, when the pitch is only in the header, a
-    // closing link to that page, else to the demo.
-    const closingPanel = $('article [data-cta="blog-demo"]');
+    // A single contextual link closes the guide without repeating the pitch.
+    assert.equal($('article [data-cta="blog-demo"]').length, 0);
     const closingLink = $('article [data-closing] a');
-    const nextPath = nextStepPath(rubroSlug, post.category);
-    assert.equal(
-      closingPanel.length + (closingLink.length ? 1 : 0),
-      1,
-      `${path}: one closing CTA`,
-    );
-    if (closingPanel.length) {
-      assert.equal(closingPanel.attr('href'), demoHref, `${path}: closing demo keeps the rubro`);
-      if (nextPath)
-        assert.equal(
-          closingPanel.parent().find(`a[href="${nextPath}"]`).length,
-          1,
-          `${path}: closing panel links its next page`,
-        );
-    } else
-      assert.equal(closingLink.attr('href'), nextPath ?? demoHref, `${path}: closing link`);
-    const publisher = $('article header [data-publisher]');
-    assert.ok(
-      normalize(publisher.text()).startsWith(
-        'Esta guía la publica Atende, un asistente de WhatsApp para PyMEs argentinas hecho en Córdoba.',
-      ) && publisher.find('a[href="/que-es-atende"]').length,
-      `${path}: publisher line`,
-    );
+    assert.equal(closingLink.length, 1, `${path}: one closing link`);
+    assert.equal(closingLink.attr('href'), nextStepPath(rubroSlug, post.category) ?? demoHref);
+    assert.equal($('article header [data-publisher] a[href="/que-es-atende"]').length, 1);
     assert.equal($('a[rel="author"]').attr('href'), '/blog/editorial');
     assert.equal(
       $('.blog-prose h2').length,

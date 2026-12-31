@@ -3,9 +3,8 @@ title: 'Elegí software para registrar pedidos por WhatsApp en tu distribuidora'
 seoTitle: 'Software de pedidos por WhatsApp para distribuidores'
 description: 'Evaluá software de pedidos por WhatsApp con una matriz para distribuidores: integración, precios por cliente, correcciones, control humano y costos de operación.'
 salesIntro:
-  - 'Atende registra pedidos por WhatsApp con una conexión a tu sistema armada a pedido.'
-  - 'Traé tu catálogo y veamos cómo sacar la carga repetida de la rutina de tus vendedores.'
-  - 'Tu equipo sigue al mando de las condiciones comerciales y las excepciones.'
+  - "Atende registra ventas en tu sistema conectado."
+  - "Tu equipo prepara el reparto."
 summary: 'Para elegir software de pedidos por WhatsApp para distribuidores, verificá qué resultado deja en tu sistema: una conversación, una solicitud pendiente o un pedido registrado. Pedí una prueba con presentaciones, lista por cliente, correcciones y errores de conexión. Atende ofrece el registro mediante una integración definida para tu negocio; sin ella reúne la solicitud y tu equipo la carga y confirma. Evaluá plan, integración y mantenimiento por separado.'
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'

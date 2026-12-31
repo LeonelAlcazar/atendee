@@ -1,0 +1,5 @@
+Teléfono,Recorrido,Remitos pendientes,Estado,Permiso,Revisados
+Ejemplo A,Norte,"R-081, R-084",Pedir,Autorizado,R-080
+Ejemplo B,Centro,R-093,En revisión,Autorizado,
+Ejemplo C,Sur,,Completo,Autorizado,"R-101, R-102"
+Ejemplo D,Oeste,R-115,Pedir,Sin permiso,

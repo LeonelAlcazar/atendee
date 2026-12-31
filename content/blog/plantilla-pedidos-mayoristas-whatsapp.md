@@ -3,9 +3,8 @@ title: 'Tomá pedidos mayoristas por WhatsApp con una plantilla de cajas, unidad
 seoTitle: 'Plantilla de pedidos mayoristas por WhatsApp'
 description: 'Copiá una plantilla para pedidos mayoristas por WhatsApp: comercio, sucursal, códigos, presentaciones y cantidades. Incluye correcciones y confirmación final.'
 salesIntro:
-  - 'Atende registra el pedido en Google Sheets si conectás la planilla y le das permiso para anotar.'
-  - 'Tu cliente pide por WhatsApp y aclara cada caja, unidad y sucursal antes de la carga.'
-  - 'Tu equipo supervisa el proceso y resuelve las excepciones.'
+  - "Atende carga pedidos en Google Sheets."
+  - "Vos decidís en qué hoja puede escribir."
 summary: 'Para tomar pedidos mayoristas por WhatsApp, pedí comercio y sucursal, producto o código, presentación, cantidad y modalidad de entrega. El comprador revisa el resumen con las correcciones. Atende puede anotar la compra en una planilla de Google Sheets con permiso de escritura o registrarla en tu sistema con una integración a medida. Sin conexión, tu equipo revisa, carga y confirma la solicitud.'
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'

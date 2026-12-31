@@ -10,8 +10,8 @@ summary: >-
   y guardar la reserva con la agenda de Turnos configurada.
 messageCount: 13
 salesIntro:
-  - 'Con Turnos configurado, Atende puede reservar un horario por WhatsApp aunque el local esté cerrado.'
-  - 'Tu equipo revisa la agenda y puede seguir el chat desde la bandeja compartida.'
+  - "Atende trabaja en tus sistemas mientras responde."
+  - "Vos elegís qué tareas delegar."
 publishedAt: '2026-09-10'
 updatedAt: '2026-12-31'
 category: guias
@@ -75,6 +75,8 @@ sources:
 Para recibir pedidos mientras el local está cerrado, elegí un ejemplo arriba y abrí **Personalizar antes de copiar**. Completá los datos de tu negocio, revisá el texto y tocá **Copiar mensaje**. Pegalo en WhatsApp Business y configurá cuándo tiene que salir.
 
 Los textos son ejemplos ilustrativos. Si copiás uno sin personalizarlo, reemplazá lo que está entre corchetes antes de activarlo.
+
+Si querés que el cliente ya tenga una consulta escrita cuando abra el chat, usá el [generador de link de WhatsApp con mensaje y QR](/generador-link-whatsapp). El cliente puede editar ese texto antes de enviarlo. La bienvenida de tu negocio llega después.
 
 ## Cómo activar un mensaje automático en WhatsApp Business
 

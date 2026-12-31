@@ -4,8 +4,8 @@ seoTitle: 'Recordatorio de turno odontológico por WhatsApp con ejemplo'
 description: 'Copiá un mensaje para recordar la cita sin mencionar el tratamiento. Mirá cómo activar los avisos en Turnos y qué revisar si dos pacientes comparten teléfono.'
 summary: 'Para recordar un turno odontológico por WhatsApp, identificá al consultorio, indicá día, hora y sede y preguntá si la persona puede venir. Dejá el motivo de consulta fuera del aviso. Si el número se usa para varios turnos de la familia, identificá la cita por su horario antes de cambiarla.'
 salesIntro:
-  - 'Recordá la cita por WhatsApp con la agenda de Turnos de Atende. El aviso incluye el día y la hora.'
-  - 'Recepción puede pausar los avisos y revisar las respuestas en la bandeja.'
+  - "Atende avisa desde la agenda del consultorio."
+  - "Recepción sigue cada respuesta."
 publishedAt: '2026-11-26'
 updatedAt: '2026-12-28'
 category: recordatorio-de-turnos

@@ -146,4 +146,4 @@ Un chat puede cerrarse por inactividad, incluso si figura como **Necesita atenci
 - **Un equipo que además quiere terminar tareas en el chat:** una bandeja con asistente conectada a tu sistema, que es lo que hace Atende. En [qué es Atende](/que-es-atende) tenés el panorama, y en [integraciones](/integraciones) podés ver qué se configura en el panel y qué se arma para cada negocio.
 - **Un equipo grande, con supervisores y permisos por persona:** una bandeja que tenga esos permisos probablemente te sirva mejor. Atende hoy no cubre eso.
 
-Si tu duda es cómo repartir el trabajo entre el asistente y las personas, seguí con [atención humana e IA](/blog/whatsapp-ia-atencion-humana).
+Si estás por elegir una [plataforma de atención al cliente por WhatsApp](/blog/plataforma-atencion-cliente-whatsapp), descargá la planilla de evaluación y probá qué ve la persona que recibe un reclamo. Si tu duda es cómo repartir el trabajo entre el asistente y las personas, seguí con [atención humana e IA](/blog/whatsapp-ia-atencion-humana).

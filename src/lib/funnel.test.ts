@@ -76,3 +76,18 @@ it('measures successful template copies without the message or query parameters'
     template_number: 2,
   }]]);
 });
+
+it.each(['atende_link_copy', 'atende_qr_download'] as const)(
+  'records %s with consent and only the canonical generator URL',
+  (event) => {
+    const path = '/generador-link-whatsapp';
+    const gtag = browser(path, '?text=private');
+    expect(trackFunnel(event, {})).toBe(false);
+    setFunnelConsent(true);
+    trackFunnel(event, {});
+    expect(gtag.mock.calls).toEqual([['event', event, {
+      send_to: 'G-6WRH41HYEP',
+      page_location: 'https://www.atende.com.ar' + path,
+    }]]);
+  },
+);

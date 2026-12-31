@@ -4,8 +4,8 @@ seoTitle: 'Cómo confirmar asistencia a un turno por WhatsApp'
 description: 'Qué preguntar en WhatsApp para confirmar un turno y qué anotar en la agenda cuando contestan «voy», llega un mensaje ambiguo o la persona cambia de idea.'
 summary: 'Pedí que la persona confirme una fecha y una hora concretas. Cuando responde que va, verificá que el turno siga vigente y registrá la confirmación sobre esa reserva. Una consulta, un «gracias» o un mensaje leído dejan la asistencia pendiente. Al llegar la persona, recepción puede registrar que efectivamente vino.'
 salesIntro:
-  - 'Confirmá por WhatsApp quién piensa venir al turno. Tu equipo puede leer el «sí, voy» en la bandeja de Atende.'
-  - 'Para guardar esa respuesta en una agenda externa, hace falta una conexión a pedido que permita anotarla.'
+  - "Atende avisa desde tu agenda configurada."
+  - "Tu equipo ve quién respondió."
 publishedAt: '2026-11-26'
 updatedAt: '2026-12-28'
 category: recordatorio-de-turnos

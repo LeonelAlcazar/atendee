@@ -8,8 +8,8 @@ updatedAt: '2026-11-20'
 category: guias
 tags: [Meta Business Agent, WhatsApp Business, agente de IA, lista de espera]
 salesIntro:
-  - 'Registrá en tu planilla a quien pregunta por una moto.'
-  - 'Conectamos Atende a tu planilla a pedido. Tu vendedor sigue la consulta.'
+  - "Probá a Atende con tu propia consulta."
+  - "Vos elegís qué sistemas conectar."
 lead:
   label: 'Ver cómo registrar una consulta'
   message: 'Hola, en mi WhatsApp no aparece Meta Business Agent. Quiero ver cómo registrar en mi planilla las consultas que entran por el chat.'

@@ -4,9 +4,8 @@ seoTitle: 'Stock y pedidos por WhatsApp para distribuidores'
 description: 'Cómo consultar stock al tomar pedidos por WhatsApp: cajas y unidades, faltantes, sustituciones y qué verificar antes de registrar una compra mayorista.'
 summary: 'Para tomar un pedido con stock vigente, identificá producto, presentación, cantidad y depósito. Consultá disponibilidad y confirmá con el comercio cualquier cambio. Atende puede consultar un catálogo en Google Sheets y anotar el pedido en otra hoja con permiso de escritura. Para registrar la compra en tu sistema de gestión, armamos la conexión a medida. Consultar stock no reserva mercadería.'
 salesIntro:
-  - 'Conectado a tu stock y pedidos, Atende consulta disponibilidad y registra la compra por WhatsApp.'
-  - 'Podés conectar Google Sheets desde el panel o pedir una integración a medida con tu sistema de gestión.'
-  - 'Tu equipo supervisa y resuelve los faltantes que necesitan una decisión comercial.'
+  - "Atende consulta stock en tu planilla conectada."
+  - "Tu equipo sigue cada venta."
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'
 category: comercio

@@ -7,7 +7,7 @@ import { postBreadcrumbs, postGraph, postMetadata } from '@/lib/blog-seo';
 import { getBlogTopic, rubroByTopic } from '@/content/blog-topics';
 import { rubros } from '@/content/rubros';
 import { servicios } from '@/content/servicios';
-import { accountingGuide, demoHrefForPath } from '@/lib/leads';
+import { demoHrefForPath } from '@/lib/leads';
 import { closingServiceByTopic } from '@/lib/blog-closing';
 import { faqAnchors } from '@/lib/faq-anchors';
 import { buildSignupLink, pageRef, signupRef } from '@/lib/signup';
@@ -16,6 +16,7 @@ import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { JsonLd } from '@/components/jsonld';
 import { Button } from '@/components/ui/Button';
 import { PostCard } from '@/components/blog/PostCard';
+import { guideIntro, guideQuestion } from '@/content/blog-sales';
 import { MessagePicker } from '@/components/blog/MessagePicker';
 import { getCatalog } from '@/lib/pricing-catalog';
 import { catalogSentence } from '@/lib/pricing-copy';
@@ -57,9 +58,6 @@ export async function generateMetadata({ params }: Props) {
   if (!post) notFound();
   return postMetadata(post);
 }
-// The site audit reads the header as a contract: one opening (the sales intro
-// or the description <p>, the only direct <p>), then the CTA row with its two
-// links as direct children, then the byline block. Keep that order.
 export default async function PostPage({ params }: Props) {
   const post = getPost((await params).slug);
   if (!post) notFound();
@@ -74,54 +72,23 @@ export default async function PostPage({ params }: Props) {
     post.rubro === NO_RUBRO ? undefined : (post.rubro ?? rubroByTopic[post.category]);
   const rubro = rubros.find((item) => item.slug === rubroSlug);
   // Keep an article-specific task when available, otherwise use its industry.
-  const accounting = path === accountingGuide;
   const demoHref = demoHrefForPath(path, rubro?.slug);
   // Without a rubro page, the next step is the closest service page.
   const closingService = rubro
     ? undefined
     : servicios.find((item) => item.slug === closingServiceByTopic[post.category]);
   const faqIds = faqAnchors(post.faq.map((item) => item.q));
-  const pitchOnlyInHeader = post.salesIntro && (post.lead || post.category === 'recordatorio-de-turnos');
   // The next page after the guide: its rubro, else the closest service.
   const nextStep = rubro
     ? { href: `/casos-de-uso/${rubro.slug}`, label: rubro.title, cta: 'closing-rubro' }
     : closingService
       ? { href: `/servicios/${closingService.slug}`, label: closingService.title, cta: 'closing-service' }
       : null;
-  // White on the forest panel, coral text on the canvas.
-  const nextStepLink = (inverse: boolean) =>
-    nextStep && (
-      <p className="mt-6">
-        <Link
-          prefetch={false}
-          href={nextStep.href}
-          data-cta={`blog-${post.slug}-${nextStep.cta}`}
-          className={`group inline-block min-h-11 py-2.5 font-semibold underline-offset-4 hover:underline ${
-            inverse ? 'text-white' : 'text-coral-strong'
-          }`}
-        >
-          {withArrow(nextStep.label)}
-        </Link>
-      </p>
-    );
-  // The closing step when the pitch lives only in the header: the next
-  // page, or the demo when there is none.
-  const closingLink = () => (
-    <div data-closing>
-      {nextStepLink(false) ?? (
-        <p className="mt-6">
-          <Link
-            prefetch={false}
-            href={demoHref}
-            data-cta={`blog-${post.slug}-closing-demo`}
-            className="group inline-block min-h-11 py-2.5 font-semibold text-coral-strong underline-offset-4 hover:underline"
-          >
-            {withArrow('Pedí una demo para tu negocio')}
-          </Link>
-        </p>
-      )}
-    </div>
-  );
+  const closing = nextStep ?? {
+    href: demoHref,
+    label: 'Ver una demo para tu negocio',
+    cta: 'closing-demo',
+  };
   return (
     <>
       <Breadcrumbs items={postBreadcrumbs(post)} />
@@ -135,63 +102,29 @@ export default async function PostPage({ params }: Props) {
             {getBlogTopic(post.category)!.name}
           </Link>
           <h1 className="mt-1 text-balance text-headline">{post.title}</h1>
-          {post.messages && <MessagePicker key={post.slug} messages={post.messages} />}
-          {post.salesIntro ? (
-            <div
-              className="mt-6 max-w-3xl space-y-1 text-pretty text-lead text-muted"
-              data-sales-intro
+          <div data-sales-intro data-nosnippet="" className="mt-4 max-w-3xl text-base leading-snug text-muted sm:text-lg">
+            {guideIntro(post).map((line) => <p key={line} className="inline sm:block">{line}{' '}</p>)}
+          </div>
+          <div className="mt-4 flex flex-wrap gap-2 sm:gap-3" data-nosnippet="">
+            <Button
+              href={buildSignupLink(signupRef(pageRef(path), 'sales'))}
+              data-cta={`blog-${post.slug}-sales-app`}
+              className="!px-4"
             >
-              {post.salesIntro.map((line) => <p key={line}>{line}</p>)}
-            </div>
-          ) : (
-            <p className="mt-6 max-w-3xl text-pretty text-lead text-muted">
-              {post.description}
-            </p>
-          )}
-          {post.lead ? (
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <Button
-                href={buildWaLink(post.lead.message, waRef(path, 'guía'))}
-                data-cta={`blog-${post.slug}-lead-whatsapp`}
-                aria-label={`${post.lead.label} (abre WhatsApp)`}
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                {post.lead.label} →
-              </Button>
-              <Button
-                href={demoHref}
-                data-cta={`blog-${post.slug}-lead-demo`}
-                variant="outline"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                Pedí una demo
-              </Button>
-            </div>
-          ) : post.salesIntro && (
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <Button
-                href={demoHref}
-                data-cta={`blog-${post.slug}-sales-demo`}
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                Pedí una demo
-              </Button>
-              <Button
-                href={buildSignupLink(signupRef(pageRef(path), 'sales'))}
-                data-cta={`blog-${post.slug}-sales-app`}
-                variant="outline"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                Probar mi asistente gratis
-              </Button>
-            </div>
-          )}
-          <div className="mt-6">
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-muted">
+              Crear mi espacio
+            </Button>
+            <Button
+              href={buildWaLink(guideQuestion(post), waRef(path, 'guía'))}
+              data-cta={`blog-${post.slug}-lead-whatsapp`}
+              aria-label="Preguntar por WhatsApp"
+              title={post.lead?.label}
+              variant="outline"
+              className="!px-4"
+            >
+              Preguntar
+            </Button>
+          </div>
+          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted" data-publisher>
             <Link
               prefetch={false}
               href="/blog/editorial"
@@ -215,21 +148,15 @@ export default async function PostPage({ params }: Props) {
               </span>
             )}
             <span>{post.readingMinutes} min de lectura</span>
-          </div>
-          {/* Who publishes, in one line, so a quoted chunk names the entity. */}
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted" data-publisher>
-            Esta guía la publica Atende, un asistente de WhatsApp para PyMEs
-            argentinas hecho en Córdoba.{' '}
             <Link
               prefetch={false}
               href="/que-es-atende"
-              className="font-semibold text-ink underline decoration-ink/30 underline-offset-4 hover:decoration-ink"
+              className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-ink"
             >
               Qué es Atende
             </Link>
-            .
-          </p>
           </div>
+          {post.messages && <MessagePicker key={post.slug} messages={post.messages} />}
         </header>
         <div className="mt-10 grid max-w-3xl gap-10 md:mt-14 lg:max-w-none lg:grid-cols-[minmax(0,48rem)_13rem] lg:gap-x-12 xl:grid-cols-[minmax(0,48rem)_15rem] xl:gap-x-24">
           {/* First in the DOM: on a phone the answer comes before the index. */}
@@ -352,31 +279,16 @@ export default async function PostPage({ params }: Props) {
                 )}
               </section>
             )}
-            {pitchOnlyInHeader ? closingLink() : (
-              <section className="relative mt-16 max-w-xl overflow-hidden rounded-4xl bg-forest px-6 py-10 text-white sm:px-10 sm:py-12 md:mt-20">
-                <div
-                  className="absolute inset-x-0 bottom-0 h-2/3 bg-[radial-gradient(60%_100%_at_30%_100%,rgb(230_72_44/0.22),transparent_70%)]"
-                  aria-hidden="true"
-                />
-                <div className="relative">
-                  <h2 className="blog-heading">
-                    {accounting ? 'Programá el pedido de comprobantes' : rubro?.cta.title ?? '¿Qué querés automatizar por WhatsApp?'}
-                  </h2>
-                  <p className="mt-4 leading-relaxed text-white/75">
-                    {accounting ? 'Conectá Google Sheets para pedir solo lo que falta. Tu estudio revisa los archivos y supervisa las respuestas.' : rubro?.cta.text ?? 'Atende es tu empleado de atención al público con IA por WhatsApp. En la demo vemos qué tareas podés delegar, qué sistemas hay que conectar y cuándo interviene tu equipo.'}
-                  </p>
-                  <Button
-                    href={demoHref}
-                    data-cta="blog-demo"
-                    size="lg"
-                    className="mt-8 w-full sm:w-auto"
-                  >
-                    {rubro?.cta.demoLabel ?? 'Pedí una demo'}
-                  </Button>
-                  {nextStepLink(true)}
-                </div>
-              </section>
-            )}
+            <div data-closing className="mt-6">
+              <Link
+                prefetch={false}
+                href={closing.href}
+                data-cta={`blog-${post.slug}-${closing.cta}`}
+                className="group inline-block min-h-11 py-2.5 font-semibold text-coral-strong underline-offset-4 hover:underline"
+              >
+                {withArrow(closing.label)}
+              </Link>
+            </div>
           </div>
         </div>
       </article>

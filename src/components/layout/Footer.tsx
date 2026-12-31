@@ -42,6 +42,7 @@ const columns: { title: string; links: FooterLink[] }[] = [
       { href: '/que-es-atende', label: 'Qué es Atende' },
       { href: '/preguntas-frecuentes', label: 'Preguntas frecuentes' },
       { href: '/nosotros', label: 'Quiénes somos' },
+      { href: '/generador-link-whatsapp', label: 'Generador de link de WhatsApp' },
       { href: '/blog', label: 'Guías de WhatsApp' },
       { href: '/blog/tema/bot-de-whatsapp', label: 'Guías de bot de WhatsApp' },
       { href: '/blog/tema/alternativas', label: 'Alternativas y comparativas' },

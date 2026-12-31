@@ -4,8 +4,8 @@ seoTitle: 'Cuándo enviar un recordatorio de turno por WhatsApp'
 description: 'Cómo elegir entre avisar el día anterior, con 48 horas de margen o el mismo día. Ejemplos para turnos de los lunes, feriados y reservas de último momento.'
 summary: 'Para un turno de rutina, probá enviar el recordatorio el día hábil anterior, mientras recepción pueda resolver cambios. Si necesitás reorganizar varias horas de trabajo o la persona tiene que viajar, evaluá avisar antes. Para una reserva tomada el mismo día, revisá si la confirmación que acaba de recibir ya le da toda la información.'
 salesIntro:
-  - 'Recordá el turno por WhatsApp unas 24 horas antes con la agenda de Atende.'
-  - 'Tu equipo activa o pausa los avisos desde Contactos. Los envíos salen entre las 9 y las 20 h, en la hora local de la cita.'
+  - "Atende avisa desde tu agenda."
+  - "Vos elegís con cuánta anticipación."
 publishedAt: '2026-11-26'
 updatedAt: '2026-12-28'
 category: recordatorio-de-turnos

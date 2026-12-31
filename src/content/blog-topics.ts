@@ -142,9 +142,9 @@ export const rubroByTopic: Partial<Record<BlogTopicSlug, string>> = {
 };
 export const blogPage = {
   path: '/blog' as const,
-  title: 'Bot de WhatsApp: guías para turnos, pedidos y presupuestos',
+  title: 'Cómo automatizar la atención al cliente por WhatsApp',
   description:
-    'Cómo hacer que WhatsApp reserve turnos, registre pedidos y cotice en tu negocio: qué hay que conectar, cuánto cuesta y con qué compararlo. Guías por rubro.',
+    'Guías, herramientas y ejemplos para atender por WhatsApp con IA. Elegí qué tareas delegar, cómo conectar tus sistemas y cuándo sumar a una persona del equipo.',
 };
 export const editorialPage = {
   path: '/blog/editorial' as const,

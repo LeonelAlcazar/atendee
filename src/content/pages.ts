@@ -7,6 +7,13 @@ export const pages = {
       'Atende conversa con tus clientes por WhatsApp, consulta stock, cotiza y anota interesados en los sistemas que conectás. Tu equipo supervisa. Probalo gratis.',
     updated: '2026-12-31',
   },
+  linkGenerator: {
+    path: '/generador-link-whatsapp',
+    title: 'Generador de link de WhatsApp gratis con mensaje y QR',
+    description:
+      'Creá tu link de WhatsApp con tu número y un mensaje opcional. Copiá el enlace para Instagram o descargá el código QR gratis. Sin registro, para Argentina y otros países.',
+    updated: '2026-12-31',
+  },
   what: {
     path: '/que-es-atende',
     title: '¿Qué es Atende? Atención al público con IA por WhatsApp',

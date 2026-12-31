@@ -4,9 +4,8 @@ seoTitle: 'Listas de precios por cliente en pedidos por WhatsApp'
 description: 'Cómo usar listas de precios por cliente en WhatsApp: identificar la cuenta, consultar valores vigentes y registrar pedidos sin exponer condiciones ajenas.'
 summary: 'Una lista mayorista por cliente debe salir de la cuenta comercial autorizada y del sistema que mantiene precios, presentaciones y condiciones vigentes. Con esa integración y la de pedidos, armadas a pedido, Atende consulta la lista correspondiente y registra la compra. Sin conexión, reúne la solicitud y el vendedor verifica los importes y confirma. El teléfono que escribe no prueba por sí solo a qué cuenta puede acceder.'
 salesIntro:
-  - 'Conectado a tus listas y pedidos, Atende consulta el precio del cliente y registra su compra por WhatsApp.'
-  - 'Armamos la integración a pedido para sacar de la rutina la búsqueda de precios y la carga repetida.'
-  - 'Vos definís las condiciones; tu equipo supervisa y decide las excepciones.'
+  - "Atende cotiza con las listas que conectás."
+  - "Vos definís cuál corresponde a cada cliente."
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'
 category: comercio

@@ -9,8 +9,8 @@ category: guias
 tags: ['dar turnos', 'pedidos de turnos', 'mensajes para copiar', 'agenda', 'WhatsApp']
 messageCount: 7
 salesIntro:
-  - 'Con la agenda de Turnos configurada, Atende ofrece horarios libres y reserva por WhatsApp.'
-  - 'Tu equipo ve la reserva y puede seguir la conversación.'
+  - "Atende reserva por WhatsApp en tu agenda."
+  - "Vos configurás horarios y servicios."
 related:
   - mensajes-de-recordatorio-de-turnos
   - como-automatizar-whatsapp-peluquerias

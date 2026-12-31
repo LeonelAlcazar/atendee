@@ -9,8 +9,8 @@ category: comercio
 sector: Distribuidoras mayoristas
 tags: [Meta Business Agent, pedidos mayoristas, stock, WhatsApp Business]
 salesIntro:
-  - 'Atende consulta tu stock y registra las cajas que el almacén pidió por WhatsApp.'
-  - 'Armamos la conexión a tu sistema a pedido. Depósito ve qué tiene que preparar.'
+  - "Atende carga el pedido en tu planilla conectada."
+  - "Tu equipo prepara el reparto."
 lead:
   label: 'Probar un pedido de mi reparto'
   message: 'Hola, distribuyo mercadería y quiero comparar Atende con el agente de Meta. ¿Podemos probar un pedido por cajas contra mi stock y ver cómo queda cargado?'

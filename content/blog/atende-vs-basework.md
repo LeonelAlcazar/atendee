@@ -4,8 +4,8 @@ seoTitle: 'Atende vs Basework: precios, agenda y pedidos por WhatsApp'
 description: 'Compará los planes, la agenda y los archivos que puede interpretar cada asistente. Mirá qué cambia si tu negocio registra los pedidos en Google Sheets.'
 summary: 'Basework ofrece agenda propia, lectura de fotos y un plan gratis para hasta cinco miembros. Con Turnos activo, Atende reserva citas en su propia agenda. También puede consultar precios y stock en la planilla de Google Sheets que ya usa tu equipo y registrar el pedido ahí si habilitás la escritura. Ambos permiten que el equipo siga los chats desde una bandeja.'
 salesIntro:
-  - 'Registrá el pedido en la planilla que ya usa tu negocio.'
-  - 'Compará Atende y Basework con el mismo pedido antes de elegir.'
+  - "Atende anota la venta en tu planilla conectada."
+  - "Tu equipo puede revisar el chat."
 publishedAt: '2026-12-08'
 updatedAt: '2026-12-31'
 showPlanPrices: true

@@ -11,8 +11,8 @@ summary: >-
   a medida. Si usás la API oficial de Meta, calculá los cargos de mensajería por
   separado según el destino y la categoría.
 salesIntro:
-  - "Calculá cuánto te costaría registrar un pedido desde WhatsApp. Con Google Sheets conectado y permiso para anotar, Atende guarda la compra y tu equipo la revisa."
-  - "Compará las respuestas del plan, las integraciones que necesitás y el tiempo de tu equipo."
+  - "Probá cómo atiende la IA de Atende."
+  - "Elegí el plan después de probar el chat."
 publishedAt: '2026-09-10'
 updatedAt: '2026-12-31'
 showPlanPrices: true

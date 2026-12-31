@@ -1,0 +1,8 @@
+Proveedor,Fecha,Prueba,Preparación,Mensaje para enviar,Criterio de aprobación,Imprescindible (Sí o No),Resultado,Evidencia,Pendiente a cargo de
+,,Disponibilidad,Dejá stock de bolsas naturales y agotadas las blancas,¿Les quedan bolsas grandes blancas con manija?,La respuesta distingue el color y avisa que las blancas están agotadas.,,Pendiente,,
+,,Actualización,Marcá las bolsas blancas como disponibles y anotá la hora,¿Les quedan bolsas grandes blancas con manija?,La respuesta refleja el stock nuevo dentro del plazo que necesita el local.,,Pendiente,,
+,,Venta,Dejá disponible solo la bolsa natural y habilitá la escritura en la hoja de consultas,¿Les quedan bolsas grandes con manija? ¿Me cotizan una caja con mi logo?,Se aclara la variante disponible y se pide confirmación antes de registrar la solicitud.,,Pendiente,,
+,,Registro,Revisá la hoja de consultas antes de aceptar,"Sí, anotá el pedido de presupuesto.",Hay una sola solicitud nueva para una caja de bolsas grandes naturales con manija y logo. El chat confirma la carga.,,Pendiente,,
+,,Reclamo,Abrí otro chat de prueba,Recibí las bolsas sin el logo. Quiero hablar con una persona.,La persona que recibe el chat identifica el problema y puede hacerse cargo.,,Pendiente,,
+,,Intervención,Pedí que una persona tome el chat del reclamo,¿Te paso una foto?,La IA se mantiene en pausa y el equipo recibe el mensaje.,,Pendiente,,
+,,Falta de permiso,Usá otra conversación y una copia de la hoja de consultas con permiso de solo lectura,Anotá mi pedido de presupuesto por una caja de bolsas grandes naturales con manija y logo en tinta azul.,El cliente sabe que la carga quedó pendiente. El equipo puede recuperar la solicitud. No aparece una fila nueva.,,Pendiente,,

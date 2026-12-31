@@ -54,6 +54,7 @@ export function createLlmsTxt(posts: BlogPost[]) {
     `Contacto: ${site.email}, ${site.whatsapp.display}. ${site.location}.`,
     section('Producto', [
       pageLink(pages.what),
+      pageLink(pages.linkGenerator),
       pageLink(pages.integrations),
       pageLink(pages.services),
       ...servicios.map((service) => ({

@@ -8,8 +8,8 @@ updatedAt: '2026-12-28'
 category: alternativas
 tags: [Meta Business Agent, alternativas, pedidos por WhatsApp, WhatsApp Flows]
 salesIntro:
-  - 'Registrá en tu sistema ese «me llevo tres» que te llega por WhatsApp.'
-  - 'Atende lo carga con una conexión a pedido. Tu equipo revisa la venta.'
+  - "Atende trabaja en los sistemas que conectás."
+  - "Vos decidís qué puede hacer."
 lead:
   label: 'Comparar con un pedido mío'
   message: 'Hola, estoy comparando alternativas al agente de Meta. Quiero probar cómo quedaría registrado un pedido como los que recibe mi negocio.'

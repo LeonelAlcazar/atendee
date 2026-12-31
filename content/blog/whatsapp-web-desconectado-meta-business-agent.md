@@ -8,8 +8,8 @@ updatedAt: '2026-12-31'
 category: guias
 tags: ['Meta Business Agent', 'WhatsApp Web', 'dispositivos vinculados', 'WhatsApp Business']
 salesIntro:
-  - 'Atende registra el ramo y la hora de retiro en el sistema de tu florería.'
-  - 'Armamos esa conexión a pedido. Tu equipo ve qué encargo quedó confirmado.'
+  - "Con Atende, tu equipo comparte la atención."
+  - "Vinculá tu WhatsApp con QR o código."
 lead:
   label: 'Quiero registrar mis encargos'
   message: 'Hola, hoy tomamos encargos desde WhatsApp Web. Quiero ver cómo conectar nuestro sistema para registrar cada pedido y su hora de retiro.'

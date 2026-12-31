@@ -4,9 +4,8 @@ seoTitle: 'Cómo evitar pedidos duplicados por WhatsApp'
 description: 'Cómo distinguir una compra nueva, un cambio y un reenvío por WhatsApp. Referencias, estados y pruebas para evitar duplicados en pedidos mayoristas.'
 summary: 'Para evitar pedidos duplicados por WhatsApp, separá compra nueva, modificación y consulta de estado; usá una referencia para reconocer la misma operación y verificá el sistema antes de reintentar una carga dudosa. Atende puede registrar pedidos mediante una integración desarrollada a pedido, cuyo control de duplicados debe implementarse y probarse. Sin conexión, reúne la solicitud y el equipo verifica, carga y confirma.'
 salesIntro:
-  - 'Conectado a tu sistema de pedidos, Atende registra la compra y devuelve su referencia en WhatsApp.'
-  - 'Armamos la integración a pedido, con controles de reintento que se prueban contra tu sistema.'
-  - 'Tu equipo supervisa los cambios y resuelve cualquier carga cuyo resultado no esté claro.'
+  - "Atende anota pedidos en tu sistema conectado."
+  - "Tu equipo revisa los cambios."
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'
 category: comercio

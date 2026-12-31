@@ -10,9 +10,8 @@ summary: >-
   conexión, pide los renglones y ventas carga y confirma. Un chat anterior o una
   nota del contacto no reemplazan el historial comercial.
 salesIntro:
-  - 'Conectado a tu sistema mediante una integración a pedido, Atende registra la reposición por WhatsApp.'
-  - 'Tu cliente pide “lo de la semana pasada” y revisa los cambios antes de comprar.'
-  - 'Tus vendedores supervisan la conversación y resuelven las excepciones.'
+  - "Atende consulta el historial conectado."
+  - "El cliente confirma qué quiere repetir."
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'
 category: comercio

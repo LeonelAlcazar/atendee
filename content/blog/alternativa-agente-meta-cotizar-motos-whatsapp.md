@@ -9,8 +9,8 @@ category: automotor
 sector: Concesionarias de motos
 tags: [Meta Business Agent, motos, cotizaciones, Google Sheets]
 salesIntro:
-  - 'Cotizá la moto y anotá al interesado en la demo de Atende con Google Sheets.'
-  - 'La conexión para tu local se arma a pedido. Tu equipo revisa cada cotización.'
+  - "Atende cotiza con tu lista conectada."
+  - "Tu equipo recibe la consulta en ventas."
 lead:
   label: 'Quiero probar la demo de motos'
   message: 'Hola, tengo una concesionaria de motos y quiero probar la demo que calcula cuotas y registra al interesado en Google Sheets.'

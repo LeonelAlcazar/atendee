@@ -12,8 +12,8 @@ summary: >-
   equipo la carga. No asesora, no cuenta plazos y no implica que el estudio haya
   tomado el caso.
 salesIntro:
-  - "Registrá una nueva consulta jurídica desde WhatsApp con el motivo y el área que necesita atenderla. Para cargarla en tu sistema, Atende requiere una conexión a pedido."
-  - "Sin esa conexión deja los datos reunidos en el chat. El equipo del estudio supervisa la derivación y el asesoramiento queda con el profesional."
+  - "Atende registra consultas en tu sistema conectado."
+  - "El asesoramiento queda en tu estudio."
 publishedAt: '2026-09-10'
 updatedAt: '2026-12-31'
 category: servicios-profesionales

@@ -104,6 +104,8 @@ El equipo de operaciones puede filtrar los chats por «Necesita atención» para
 
 Si tus choferes escriben al número comercial, sus consultas individuales pueden llegar al asistente mientras esté activo y haya saldo. Separar la coordinación de la flota evita que un parte de reparto se confunda con una consulta comercial.
 
+Si al cierre del reparto faltan comprobantes, usá la [planilla para pedir remitos firmados por WhatsApp](/blog/pedir-remitos-firmados-por-whatsapp). Agrupá los pendientes de cada chofer en un solo mensaje y dejá de pedir los que operaciones ya revisó.
+
 Los grupos de WhatsApp no llegan a Atende, así que la coordinación con fleteros sigue por donde va hoy. Las ubicaciones compartidas tampoco: si un destinatario manda un pin en vez de la dirección, el asistente no lo ve. Pedile siempre la dirección escrita.
 
 ## Avisos de salida y entrega: por qué no salen solos

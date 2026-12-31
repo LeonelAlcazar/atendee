@@ -10,9 +10,8 @@ summary: >-
   registra la compra con el resultado que devuelve tu sistema. Sin conexión,
   reúne la solicitud y tu equipo verifica el reparto y confirma.
 salesIntro:
-  - 'Atende registra pedidos por WhatsApp con las reglas de tu distribuidora, mediante una integración a pedido.'
-  - 'Cada comercio sabe qué quedó cargado y qué falta confirmar del reparto.'
-  - 'Tu equipo supervisa la operación y decide las excepciones al horario de corte.'
+  - "Atende anota pedidos en tu sistema conectado."
+  - "Vos fijás el cierre de cada reparto."
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'
 category: comercio

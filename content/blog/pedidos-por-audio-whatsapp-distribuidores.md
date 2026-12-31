@@ -10,9 +10,8 @@ summary: >-
   armada a pedido. Sin ella, reúne la solicitud para que ventas la revise,
   cargue y confirme. El comercio debe aprobar el detalle final.
 salesIntro:
-  - 'Atende registra pedidos dictados por WhatsApp cuando conectamos tu sistema con una integración a pedido.'
-  - 'El comercio manda el audio y confirma productos, presentaciones y cantidades en el chat.'
-  - 'Tu equipo supervisa el detalle y toma las consultas que necesitan revisión.'
+  - "Atende toma el pedido por audio."
+  - "Tu equipo lo revisa en la planilla conectada."
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'
 category: comercio

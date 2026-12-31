@@ -8,8 +8,8 @@ updatedAt: '2026-12-31'
 category: guias
 tags: ['Meta Business Agent', 'WhatsApp Business', 'Android', 'iPhone']
 salesIntro:
-  - 'Para pausar las respuestas, abrí Herramientas en el celular, elegí Meta Business Agent y entrá a Ajustes de respuesta.'
-  - 'En Android tocá Desconectar IA. En iPhone, Eliminar tu agente de IA. En ambos casos todavía podés elegir la pausa.'
+  - "¿Querés decidir cuándo interviene la IA?"
+  - "En Atende podés pausar cada chat."
 lead:
   label: 'Consultar por Atende'
   message: 'Hola, estoy viendo cómo desactivar Meta Business Agent. Quiero saber qué hace falta para registrar pedidos con Atende en mi negocio.'

@@ -8,8 +8,8 @@ updatedAt: '2026-12-31'
 category: guias
 tags: ['Meta Business Agent', 'WhatsApp Business', 'atención humana']
 salesIntro:
-  - 'Para quitar la IA de un solo chat de WhatsApp Business, abrí la conversación y tocá el nombre del contacto.'
-  - 'Entrá a «Incluir tu IA» y elegí «Quitar tu IA». Los demás chats siguen como estaban.'
+  - "En Atende podés hacerte cargo de un chat."
+  - "La IA sigue atendiendo los demás."
 lead:
   label: 'Consultar por Atende'
   message: 'Hola, quiero que Atende reserve turnos con mi agenda conectada y que mi equipo pueda tomar un chat cuando haga falta. ¿Cómo se configura?'

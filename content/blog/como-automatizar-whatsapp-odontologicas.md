@@ -11,8 +11,8 @@ summary: >-
   Las preguntas clínicas y los presupuestos de tratamiento quedan en manos
   del profesional.
 salesIntro:
-  - "Reprogramá una sesión por WhatsApp con la misma odontóloga y el mismo tiempo de sillón. Configurá la agenda de cada profesional en Turnos de Atende."
-  - "Recepción supervisa los cambios y deriva las consultas clínicas a un profesional."
+  - "Atende reprograma con tu agenda conectada."
+  - "Tu equipo atiende las consultas clínicas."
 publishedAt: '2026-09-10'
 updatedAt: '2026-12-28'
 category: salud

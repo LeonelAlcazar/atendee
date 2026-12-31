@@ -47,9 +47,10 @@ const schema = z
     related: z.array(slug).min(2).max(4),
     draft: z.boolean().default(false),
     // Keep the sales opening separate from search metadata and the short answer.
-    salesIntro: z.array(z.string().trim().min(15).max(220)).min(2).max(3).optional(),
-    // Opt-in contact button under the description, for a post whose opening
-    // has to start a conversation. The message pre-fills the WhatsApp chat.
+    salesIntro: z.array(z.string().trim().min(15).max(80)).length(2)
+      .refine((lines) => lines.join(' ').length <= 105, 'Keep the two sales lines brief')
+      .optional(),
+    // Optional topic-specific WhatsApp prefill and tooltip.
     lead: z
       .object({
         label: z.string().min(10).max(48),

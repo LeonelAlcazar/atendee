@@ -3,9 +3,8 @@ title: 'Toma de pedidos por WhatsApp para distribuidores'
 seoTitle: 'Toma de pedidos por WhatsApp para distribuidores'
 description: 'Registrá pedidos mayoristas desde WhatsApp con Atende conectado a tu sistema. Datos, controles y un ejemplo para distribuidores, con supervisión de tu equipo.'
 salesIntro:
-  - 'Atende registra pedidos desde WhatsApp en Google Sheets o en tu sistema de gestión.'
-  - 'Conectá tu planilla con permiso para anotar o pedí una integración a medida para tu sistema.'
-  - 'Tu equipo supervisa las conversaciones y toma las excepciones.'
+  - "Atende anota pedidos en la planilla conectada."
+  - "Tu equipo revisa las cantidades."
 summary: 'Para tomar pedidos por WhatsApp en una distribuidora, identificá al comercio, verificá las condiciones y hacé que confirme producto, presentación y cantidad. Atende puede agregar una fila por pedido en Google Sheets con permiso para anotar. Para aplicar listas por cuenta y cargar la compra en un sistema de gestión, la conexión se arma a pedido. Sin conexión, el equipo revisa la solicitud, la carga y la confirma.'
 publishedAt: '2026-11-16'
 updatedAt: '2026-12-31'

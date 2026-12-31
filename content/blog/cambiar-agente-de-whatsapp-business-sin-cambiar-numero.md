@@ -8,8 +8,8 @@ updatedAt: '2026-12-31'
 category: guias
 tags: [Meta Business Agent, cambiar de agente, WhatsApp Business, mismo número]
 salesIntro:
-  - 'Reservá mesas desde el WhatsApp que ya figura en tu vidriera.'
-  - 'Conectamos tu libro de reservas a pedido. Tu equipo ve qué mesa anotó Atende.'
+  - "Conservá tu número al pasar a Atende."
+  - "Vinculá tu WhatsApp con QR o código."
 lead:
   label: 'Planear el cambio con mi número'
   message: 'Hola, uso el agente de Meta y quiero cambiar de asistente conservando mi número. Me gustaría revisar cómo probarlo con mi equipo.'

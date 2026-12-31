@@ -4,8 +4,8 @@ seoTitle: 'Recordatorio de visita técnica a domicilio por WhatsApp'
 description: 'Un mensaje para confirmar cuándo puede pasar el técnico, cómo acordar el acceso y qué hacer si la persona pide cambiar de dirección o recibirlo más tarde.'
 summary: 'Para recordar una visita técnica a domicilio, identificá al servicio, el día, la franja de llegada y el barrio acordado. Preguntá si habrá alguien para recibir al técnico durante esa franja. Si el domicilio o el horario cambian, verificá primero qué recorrido puede atender el pedido.'
 salesIntro:
-  - 'Tu cliente elige la franja por chat.'
-  - 'Conectado a tu agenda, a pedido, Atende la reserva y tu equipo la ve en la agenda.'
+  - "Atende avisa desde tu agenda configurada."
+  - "Tu equipo revisa los cambios de visita."
 publishedAt: '2026-11-26'
 updatedAt: '2026-11-26'
 category: recordatorio-de-turnos

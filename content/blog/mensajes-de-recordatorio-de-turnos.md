@@ -5,8 +5,8 @@ description: 'Elegí uno de los 6 recordatorios de turno para WhatsApp. Complet�
 summary: 'Para confirmar un turno por WhatsApp, indicá el negocio, la fecha, la hora y el lugar. Cerrá con una pregunta que se pueda responder con un «sí». Si ya te confirmaron, mandá el dato que falta para llegar o el enlace de la videollamada.'
 messageCount: 6
 salesIntro:
-  - 'Si usás Turnos en Atende, activá los recordatorios para que el aviso salga el día anterior.'
-  - 'Tu equipo supervisa las respuestas. Los avisos de Turnos tienen un texto fijo.'
+  - "Atende avisa desde tu agenda configurada."
+  - "Tu equipo sigue las respuestas."
 publishedAt: '2026-11-26'
 updatedAt: '2026-12-31'
 category: recordatorio-de-turnos
