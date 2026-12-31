@@ -1,19 +1,19 @@
 ---
-title: 'Mensaje automático de WhatsApp Business: ejemplos para copiar y pegar'
-seoTitle: 'Mensajes automáticos de WhatsApp Business: ejemplos para copiar'
-description: >-
-  Textos listos para copiar: mensaje de ausencia, fuera de horario, vacaciones y
-  bienvenida en WhatsApp Business, cómo activarlos y hasta dónde llegan.
+title: 'Mensajes automáticos de WhatsApp Business con 13 ejemplos para copiar'
+seoTitle: 'Mensajes automáticos de WhatsApp Business: 13 ejemplos'
+description: 'Prepará un mensaje de ausencia, vacaciones o bienvenida en WhatsApp Business. Personalizá 13 ejemplos gratis con tu negocio y horario y aprendé dónde activarlos.'
 summary: >-
-  Un mensaje automático de WhatsApp Business se configura en la pestaña
-  Herramientas de la app: el de ausencia sale cuando elegís, por ejemplo fuera
-  del horario comercial, y el de bienvenida sale en el primer contacto. Un buen
-  texto nombra al negocio, dice cuándo volvés y qué dato conviene dejar. Tiene
-  un límite: avisa, pero no hace nada. Conectado a tu agenda, un asistente
-  reserva el turno a esa misma hora; esa conexión se arma a pedido. Acá tenés
-  ejemplos para copiar por situación y por rubro.
+  Para avisar cuándo retomás los pedidos, abrí Herramientas en WhatsApp Business,
+  elegí Mensaje de ausencia y activá el envío. Escribí el aviso, definí el horario
+  y los destinatarios y guardá. Para el primer contacto usá Mensaje de bienvenida.
+  Si necesitás reservar un turno en ese momento, Atende puede consultar horarios
+  y guardar la reserva con la agenda de Turnos configurada.
+messageCount: 13
+salesIntro:
+  - 'Con Turnos configurado, Atende puede reservar un horario por WhatsApp aunque el local esté cerrado.'
+  - 'Tu equipo revisa la agenda y puede seguir el chat desde la bandeja compartida.'
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-06'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - WhatsApp Business
@@ -46,10 +46,10 @@ faq:
       está conectado, la bienvenida se desactiva.
   - q: ¿Un mensaje automático puede confirmar una reserva?
     a: >-
-      No. Un mensaje fijo no sabe qué hay disponible, así que solo puede tomar la
-      solicitud. Para confirmar hace falta un asistente conectado a tu agenda o tu
-      sistema, y esa conexión se arma a pedido para tu negocio. Sin ella, el
-      asistente junta el pedido y tu equipo lo confirma.
+      Un mensaje de ausencia puede pedir el día y el servicio. Mientras no tengas
+      una agenda conectada, tu equipo revisa los horarios y confirma el turno.
+      Con Turnos configurado en Atende, el asistente ofrece horarios libres y
+      confirma la reserva después de guardarla.
   - q: ¿Puedo usar el mensaje de ausencia de la app junto con Atende?
     a: >-
       Mejor no. Si dejás activos los mensajes automáticos de la app y además
@@ -72,9 +72,9 @@ sources:
     url: 'https://whatsappbusiness.com/products/business-app-features/'
     checkedAt: '2026-11-06'
 ---
-Un mensaje de ausencia avisa que cerraste. Conectado a tu agenda, un asistente reserva el turno a esa misma hora. Las dos cosas sirven, y esta guía empieza por la primera: textos listos para copiar en WhatsApp Business, por situación y por rubro. Al final está dónde se termina lo que puede hacer un mensaje fijo.
+Para recibir pedidos mientras el local está cerrado, elegí un ejemplo arriba y abrí **Personalizar antes de copiar**. Completá los datos de tu negocio, revisá el texto y tocá **Copiar mensaje**. Pegalo en WhatsApp Business y configurá cuándo tiene que salir.
 
-Todos los textos son ejemplos ilustrativos: cambiá lo que está entre corchetes y borrá lo que tu negocio no pueda cumplir.
+Los textos son ejemplos ilustrativos. Si copiás uno sin personalizarlo, reemplazá lo que está entre corchetes antes de activarlo.
 
 ## Cómo activar un mensaje automático en WhatsApp Business
 
@@ -96,71 +96,73 @@ Tres cosas que explican casi todos los “no me funciona”:
 
 ## Mensajes de ausencia para copiar
 
-**Fuera de horario**
+### Fuera de horario
 
-> Hola, gracias por escribir a [negocio]. Atendemos de lunes a viernes de 9 a 18. Dejanos tu consulta por acá y te contestamos cuando abramos.
+> Hola, gracias por escribir a [negocio]. Atendemos de [días de atención] de [hora de apertura] a [hora de cierre]. Dejanos tu consulta y te contestamos cuando abramos.
 
-**Corte del mediodía**
+### Corte del mediodía
 
-> Estamos cerrados hasta las 16. Dejanos tu consulta y la vemos cuando volvamos.
+> Hola, somos [negocio]. Volvemos a las [hora de regreso]. Si venís a retirar una compra, pasanos el número de pedido.
 
-**Fin de semana**
+### Fin de semana
 
-> Hola, hoy no atendemos. El lunes a las 9 retomamos los mensajes por orden de llegada. Si es por un pedido, mandanos el número así lo tenemos a mano.
+> Hola, hoy no atendemos. El [día de regreso] a las [hora] retomamos los mensajes por orden de llegada. Si es por un pedido, mandanos el número así lo tenemos a mano.
 
-**Feriado**
+### Feriado
 
-> Hoy es feriado y estamos cerrados. Mañana abrimos a las [hora]. Dejá tu consulta y te respondemos ese día.
+> Hoy es feriado y estamos cerrados. Volvemos el [fecha de regreso] a las [hora]. Dejá tu consulta y te respondemos ese día.
 
-**Vacaciones**
+### Vacaciones
 
-> Estamos de vacaciones hasta el [fecha]. Los pedidos que entren por acá se preparan a partir de ese día. Si es urgente, escribí a [contacto].
+> Estamos de vacaciones. Volvemos a preparar pedidos el [fecha de regreso]. Si querés dejar un pedido, pasanos los productos y las cantidades.
 
-Al escribir el tuyo, evitá “te respondemos enseguida” si no hay nadie: el mensaje sale igual a las tres de la mañana. Y acordate de actualizarlo. Un aviso de vacaciones que sigue activo en marzo es peor que no tener ninguno.
+Elegí **Horario personalizado** para que el aviso deje de salir el día de la vuelta. Si cerrás un viernes y volvés el martes, poner la fecha completa evita que «mañana» se entienda de tres maneras distintas.
 
 ## Mensajes por rubro, cuando el cierre importa
 
-Un aviso genérico deja al cliente esperando. Si le pedís el dato justo, a la mañana arrancás con el trabajo medio hecho.
+### Consultorio o clínica
 
-**Consultorio o clínica**
+> Hola, este WhatsApp es para coordinar turnos de [consultorio]. Recepción vuelve a las [hora]. Para pedir un turno, decinos qué día te queda cómodo. Evitá enviar datos de salud por este chat.
 
-> Hola, este WhatsApp es para turnos y trámites del consultorio. Atendemos de lunes a viernes de 8 a 17. Decinos qué necesitás y con qué obra social te atendés. Si es una urgencia, no esperes respuesta por acá: llamá a [servicio de emergencias] o andá a la guardia.
+Las consultas clínicas las atiende una persona del equipo. Para un turno ya reservado, podés [preparar un recordatorio con la fecha y la hora](/blog/mensajes-de-recordatorio-de-turnos).
 
-**Peluquería o estética**
+### Peluquería o estética
 
-> Hola, ya cerramos por hoy. Si querés turno, dejanos el servicio y qué día te queda bien, y mañana desde las [hora] te confirmamos.
+> Hola, ya cerramos por hoy. Si querés turno, dejanos el servicio y qué día te queda bien. Mañana desde las [hora] revisamos la agenda y te escribimos.
 
-**Restaurante**
+### Restaurante
 
-> Hola, ya estamos cerrados. Para reservar dejanos día, hora y cuántos son. Te confirmamos mañana desde las [hora].
+> Hola, ya estamos cerrados. Para reservar dejanos día, hora y cuántos son. Mañana desde las [hora] te avisamos si hay mesa.
 
-**Comercio o distribuidora**
+### Comercio o distribuidora
 
-> Hola, los pedidos que entran después de las [hora] se preparan el día siguiente. Pasanos productos y cantidades, y si es retiro o envío.
+> Hola, somos [negocio]. Los pedidos que entran después de las [hora de corte] se preparan el próximo día hábil. Pasanos productos, cantidades y si es para retiro o envío.
 
-**Inmobiliaria**
+Si los pedidos llegan por WhatsApp y los preparás desde una planilla, podés [descargar el catálogo y la hoja de pedidos para Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets). Separá las unidades de los paquetes antes de confirmar la cantidad.
+
+### Inmobiliaria
 
 > Hola, gracias por escribir. Pasanos el código del aviso y si buscás alquilar o comprar. Un asesor te contesta mañana desde las [hora].
 
-**Taller o servicio técnico**
+### Taller o servicio técnico
 
 > Hola, ya cerramos. Contanos qué equipo es y qué le pasa. Mañana desde las [hora] te decimos cuándo podés traerlo.
 
 ## Mensajes de bienvenida para copiar
 
-**Comercio con ventas y postventa**
+### Bienvenida para ventas y posventa
 
-> Hola, somos [negocio]. ¿Consultás por un producto o por un pedido que ya hiciste? Si es por un producto, pasanos cuál; si ya compraste, el número de pedido.
+> Hola, somos [negocio]. ¿Consultás por un producto o por un pedido que ya hiciste? Si es por un producto, pasanos cuál. Si ya compraste, mandanos el número de pedido.
 
-**Negocio con turnos**
+### Bienvenida para pedir un turno
 
-> Hola, somos [negocio]. Para pedir turno decinos qué servicio buscás y qué día te queda bien. Si querés cambiar o cancelar uno, avisanos tu nombre y el día.
+> Hola, somos [negocio]. Para pedir turno decinos qué servicio buscás y qué día te queda bien. Si querés cambiar o cancelar uno, avisanos para qué día y hora lo reservaste.
 
-Una bienvenida debería nombrar al negocio y pedir un solo dato. Evitá el menú de diez opciones: nadie lo lee, y con el primer mensaje el cliente ya te está contando qué quiere.
+Cuando ya sepas para qué escribe la persona, [ofrecele dos horarios disponibles](/blog/como-dar-turnos-por-whatsapp) y guardá el que elija antes de confirmarlo.
 
 ## Respuestas rápidas para lo que repetís todo el día
 
-Las [respuestas rápidas](https://faq.whatsapp.com/2740839775981177/?locale=es_ES) no salen solas: las elegís vos escribiendo “/” en el chat. Se crean en Herramientas, y podés guardar hasta 50. Estas tres ahorran más tiempo:
+Creá las [respuestas rápidas](https://faq.whatsapp.com/2740839775981177/?locale=es_ES) en Herramientas. Cuando quieras usar una, escribí «/» en el chat, elegí el texto y revisalo antes de enviarlo.
 
 **/seña**
 
@@ -176,15 +178,15 @@ Las [respuestas rápidas](https://faq.whatsapp.com/2740839775981177/?locale=es_E
 
 ## Hasta dónde llega un mensaje automático
 
-Un mensaje fijo no sabe qué pidió el cliente ni qué tenés disponible. Avisa y pide datos, y a la mañana una persona hace todo lo demás. Esta es la diferencia a las 23:40:
+Si alguien te escribe cuando cerraste, lo que pasa con su pedido depende de las herramientas que tengas conectadas.
 
 | El cliente escribe | Mensaje de ausencia | Asistente con IA | Asistente conectado a tu sistema |
 | --- | --- | --- | --- |
 | “¿Tenés turno mañana?” | Avisa que cerraste. | Junta servicio y franja, y deja el pedido para tu equipo. | Mira la agenda, ofrece horarios y reserva. |
-| “¿Hay stock del talle 42?” | Avisa que cerraste. | Contesta con lo que tenga cargado y pasa la consulta. | Consulta stock y registra el pedido. |
+| “¿Hay stock del talle 42?” | Avisa que cerraste. | Pide el modelo y deja la consulta al equipo. | Consulta el stock y, con permiso para anotar, registra el pedido que el cliente acepta. |
 | “¿A qué hora abren?” | Lo dice, si está en el texto. | Lo dice. | Lo dice. |
 
-La última columna se ve así:
+Así queda el turno en una peluquería que ya configuró la agenda.
 
 > **Ejemplo ilustrativo, con la agenda conectada**
 >
@@ -196,17 +198,17 @@ La última columna se ve así:
 >
 > **Asistente:** Listo, te reservé mañana a las 16:00.
 
-Conectado a tu agenda, Atende reserva el turno; esa conexión se arma a pedido para tu negocio. Sin conexión, el asistente junta el pedido y tu equipo lo confirma. El asistente responde mensajes de texto a cualquier hora, mientras el servicio y tu WhatsApp estén conectados. Si estás pensando en este paso, mirá la [guía para automatizar WhatsApp Business](/blog/como-automatizar-whatsapp-empresa) o qué hace Atende en [atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
+Para este caso podés [configurar Turnos en Atende](/servicios/turnos-whatsapp). Si ya trabajás con otra agenda, consultanos cómo conectarla. Sin una agenda configurada, el asistente reúne la solicitud y tu equipo revisa la disponibilidad. También podés definir [qué consultas dejar para el equipo fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
 
 ## Si conectás Atende, cambiá dos cosas
 
 **Apagá los mensajes automáticos de la app.** Si los dejás activos, el cliente puede recibir el aviso de ausencia y además la respuesta del asistente.
 
-**Pasá tu horario al contexto del asistente.** El asistente no tiene un horario propio: contesta cuando le escriben. Lo que tiene que saber lo escribís en “Contexto del asistente”, por ejemplo:
+**Pasá tu horario al contexto del asistente.** Con el servicio y WhatsApp conectados, el asistente puede responder a cualquier hora. En sus instrucciones podés aclarar cuándo retoma la atención tu equipo.
 
 > El equipo atiende de lunes a viernes de 9 a 18. Fuera de ese horario, contestá lo que esté en esta configuración y avisá que una persona sigue el próximo día hábil. No prometas un tiempo de respuesta.
 
-Los feriados y las vacaciones van en ese mismo texto, y hay que sacarlos cuando pasan. Si querés que nadie conteste por un tiempo, el interruptor “Modo CRM” apaga al asistente en todo el espacio. El detalle de cómo se pasa un chat a una persona está en [cómo pausar el bot y tomar el chat](/blog/whatsapp-ia-atencion-humana).
+Los feriados y las vacaciones van en ese mismo texto, y hay que sacarlos cuando pasan. Si querés atender a mano por un tiempo, usá el interruptor del asistente en el panel para pausarlo en todo el espacio. El detalle de cómo se pasa un chat a una persona está en [cómo pausar el bot y tomar el chat](/blog/whatsapp-ia-atencion-humana).
 
 ## Antes de publicar tu texto
 
