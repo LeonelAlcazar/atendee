@@ -30,6 +30,7 @@ describe('llms.txt', () => {
     expect(text.match(/^> /gm)).toHaveLength(1);
     expect(text.match(/^## .+$/gm)).toEqual([
       '## Producto',
+      '## Herramientas gratuitas',
       '## Rubros',
       '## Guías',
       '## Comparativas',

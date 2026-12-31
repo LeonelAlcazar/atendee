@@ -5,8 +5,6 @@ import { pages } from '@/content/pages';
 import { site } from '@/content/site';
 import { createPageMetadata } from '@/lib/metadata';
 import { pageGraph } from '@/lib/structured-data';
-import { buildSignupLink, pageRef, signupRef } from '@/lib/signup';
-import { buildWaLink, waRef } from '@/lib/wa';
 import { WhatsAppLinkMaker } from './WhatsAppLinkMaker';
 
 const page = pages.linkGenerator;
@@ -36,15 +34,15 @@ const faq = [
 
 export default function GeneratorPage() {
   return (
-    <div className="mx-auto max-w-[42rem] px-4 pb-20 pt-8 sm:px-6 sm:pt-14">
+    <div className="mx-auto max-w-[42rem] px-4 pb-20 pt-3 sm:px-6 sm:pt-6">
+      <Link href={pages.tools.path} className="mb-2 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-muted hover:text-ink">
+        ← Herramientas gratis
+      </Link>
       <header className="text-center">
         <h1 className="text-balance text-headline">Generador de link de WhatsApp<span className="text-coral">.</span></h1>
         <p className="mt-3 text-pretty text-muted sm:text-lg">Copiá tu link o descargá el QR. Gratis y sin registro.</p>
       </header>
-      <WhatsAppLinkMaker
-        signup={buildSignupLink(signupRef(pageRef(page.path), 'copiado'))}
-        ask={buildWaLink('Hola, ya creé mi link. Quiero automatizar la atención al cliente por WhatsApp con Atende.', waRef(page.path, 'copiado'))}
-      />
+      <WhatsAppLinkMaker />
       <p className="mt-4 text-center text-sm text-muted">El link y el QR se generan en tu navegador.</p>
       <div data-consent-slot />
       <section className="mt-14 sm:mt-20" aria-labelledby="preguntas">
@@ -66,6 +64,9 @@ export default function GeneratorPage() {
           {' '}y el{' '}
           <a href="https://faq.whatsapp.com/1294841057948784?locale=es_LA" className="underline underline-offset-4">formato internacional del número</a>.
         </p>
+        <Link href={pages.qr.path} className="mt-4 block min-h-11 py-2 font-semibold text-coral-strong hover:underline">
+          Crear un QR para un menú o catálogo
+        </Link>
         <Link href="/blog/mensajes-automaticos-whatsapp-negocios" className="mt-4 inline-block min-h-11 py-2 font-semibold text-coral-strong hover:underline">
           Ver mensajes de bienvenida y ausencia para WhatsApp Business
         </Link>

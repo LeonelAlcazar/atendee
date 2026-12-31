@@ -522,6 +522,26 @@ try {
     );
   }
   const home = documents.get('/');
+  const toolsDirectory = documents.get(pages.tools.path);
+  for (const tool of ['quote', 'price', 'list', 'qr', 'linkGenerator']) {
+    const path = pages[tool].path;
+    const page = documents.get(path);
+    assert.equal(toolsDirectory(`main nav a[href="${path}"]`).length, 1, `${path}: tool directory`);
+    assert.equal(page(`main a[href="${pages.tools.path}"]`).length, 1, `${path}: back to tools`);
+    assert.equal(page('main [data-tool-offer]').length, 0, `${path}: sales follow use`);
+    assert.equal(page('main [data-consent-slot]').length, 1, `${path}: inline consent slot`);
+    assert.equal(page('main [data-clarity-mask="true"]').length, 1, `${path}: mask inputs`);
+    if (tool !== 'linkGenerator') {
+      const form = page(`main [data-tool="${tool}"] form`);
+      assert.equal(form.find('button[type="submit"]').length, 1, `${path}: primary action`);
+      assert.ok(form.find('input,textarea').length, `${path}: inputs in initial HTML`);
+    }
+    const app = page('script[type="application/ld+json"]')
+      .map((_, el) => JSON.parse(page(el).text())['@graph']).get()
+      .find(node => node['@type'] === 'WebApplication');
+    assert.equal(app?.url, origin + path);
+    assert.equal(app.isAccessibleForFree, true);
+  }
   const generator = documents.get(pages.linkGenerator.path);
   assert.equal(generator('main #generador input[type="tel"]').length, 1);
   assert.equal(generator('main #generador textarea').length, 1);

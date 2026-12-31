@@ -18,6 +18,10 @@ type FunnelEvents = {
   atende_demo_attempt: { channel: DemoChannel };
   atende_demo_prepared: { channel: DemoChannel };
   atende_demo_channel: { channel: DemoChannel; contact_method: 'draft' | 'reopen' | 'direct' | 'assistant'; placement?: string };
+  atende_tool_use: {
+    tool_name: 'price' | 'quote' | 'list' | 'qr';
+    action: 'result' | 'copy' | 'print' | 'download';
+  };
   atende_link_copy: Record<string, never>;
   atende_qr_download: Record<string, never>;
   atende_message_copy: { template_number: number };

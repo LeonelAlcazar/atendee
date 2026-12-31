@@ -209,6 +209,7 @@ export const landing = {
   links: {
     title: 'Más sobre Atende',
     items: [
+      { href: '/herramientas-gratis', label: 'Herramientas gratis para negocios' },
       { href: '/servicios/atencion-automatica-whatsapp', label: 'Atención automática' },
       { href: '/blog/agente-de-ia-para-whatsapp', label: 'Qué puede hacer un agente de IA' },
       { href: '/blog/cotizaciones-por-whatsapp-automaticas', label: 'Cómo cotizar por WhatsApp' },

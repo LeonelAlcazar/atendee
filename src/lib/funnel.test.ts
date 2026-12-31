@@ -91,3 +91,16 @@ it.each(['atende_link_copy', 'atende_qr_download'] as const)(
     }]]);
   },
 );
+
+it('limits tool analytics to the canonical path, tool and action with consent', () => {
+  const path = '/crear-lista-de-precios';
+  const gtag = browser(path, '?q=private');
+  const event = { tool_name: 'list', action: 'result' } as const;
+  expect(trackFunnel('atende_tool_use', event)).toBe(false);
+  setFunnelConsent(true);
+  trackFunnel('atende_tool_use', event);
+  expect(gtag.mock.calls).toEqual([['event', 'atende_tool_use', {
+    send_to: 'G-6WRH41HYEP', page_location: 'https://www.atende.com.ar' + path,
+    tool_name: 'list', action: 'result',
+  }]]);
+});

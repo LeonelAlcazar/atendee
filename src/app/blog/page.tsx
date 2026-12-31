@@ -24,6 +24,7 @@ const breadcrumbs = [
   { name: 'Blog', path: '/blog' },
 ];
 const buyerQuestions = [
+  { label: '¿Cómo armo un presupuesto para WhatsApp?', href: '/generador-de-presupuestos' },
   { label: '¿Cómo creo mi link de WhatsApp?', href: '/generador-link-whatsapp' },
   { label: '¿Qué plataforma de atención me conviene?', href: '/blog/plataforma-atencion-cliente-whatsapp' },
   { label: '¿Qué hace un bot de WhatsApp?', href: '/blog/bot-de-whatsapp' },

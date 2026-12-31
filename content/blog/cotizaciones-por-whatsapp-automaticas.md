@@ -11,7 +11,7 @@ summary: >-
   conversación y la registra; esa conexión se arma a pedido para tu negocio. Sin
   conexión, el asistente junta el pedido y tu equipo pasa el presupuesto.
 publishedAt: '2026-10-28'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - WhatsApp
@@ -86,6 +86,8 @@ Tres cosas distintas que se piden con la misma frase: "¿cuánto sale?".
 | Presupuesto formal | Un documento con condiciones y número | Lo emite tu sistema o una persona |
 
 Para muchas consultas alcanza con las dos primeras, y el documento formal llega cuando el comprador ya decidió.
+
+Para preparar la propuesta a mano, abrí el [generador de presupuestos para WhatsApp y PDF](/generador-de-presupuestos). Cargá los estantes en un renglón y el envío en otro. En condiciones, anotá hasta qué día mantenés el precio y qué localidad cubre el flete. Revisá el total antes de copiar el mensaje.
 
 ## Los datos que mueven el importe
 

@@ -7,6 +7,41 @@ export const pages = {
       'Atende conversa con tus clientes por WhatsApp, consulta stock, cotiza y anota interesados en los sistemas que conectás. Tu equipo supervisa. Probalo gratis.',
     updated: '2026-12-31',
   },
+  tools: {
+    path: '/herramientas-gratis',
+    title: 'Herramientas gratis para negocios y emprendedores',
+    description:
+      'Armá presupuestos y listas de precios, calculá tu margen de ganancia o creá un QR para tu local y un link de WhatsApp. Gratis, desde el celular y sin registro.',
+    updated: '2026-12-31',
+  },
+  quote: {
+    path: '/generador-de-presupuestos',
+    title: 'Generador de presupuestos gratis para PDF y WhatsApp',
+    description:
+      'Hacé un presupuesto online en pesos con productos, mano de obra y condiciones. Calculá el total, copiá la cotización para WhatsApp o guardala en PDF sin registro.',
+    updated: '2026-12-31',
+  },
+  price: {
+    path: '/calculadora-precio-de-venta',
+    title: 'Calculadora de precio de venta y margen de ganancia',
+    description:
+      'Calculá el precio de venta de un producto según el costo, el margen de ganancia y la comisión. Revisá cuánto te queda de una venta y compará el recargo. Gratis.',
+    updated: '2026-12-31',
+  },
+  list: {
+    path: '/crear-lista-de-precios',
+    title: 'Crear una lista de precios gratis para WhatsApp y PDF',
+    description:
+      'Pegá productos o servicios y sus precios desde una planilla. Aplicá un aumento o descuento, copiá tu lista para WhatsApp o guardala en PDF. Sin registro.',
+    updated: '2026-12-31',
+  },
+  qr: {
+    path: '/generador-codigo-qr',
+    title: 'Generador de código QR gratis para menú, catálogo o web',
+    description:
+      'Convertí un enlace en código QR gratis, sin registro. Descargá el PNG o imprimí un cartel para tu negocio con tu menú digital, un catálogo o el link de reseñas.',
+    updated: '2026-12-31',
+  },
   linkGenerator: {
     path: '/generador-link-whatsapp',
     title: 'Generador de link de WhatsApp gratis con mensaje y QR',

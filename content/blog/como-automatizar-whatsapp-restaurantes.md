@@ -104,6 +104,8 @@ A partir de cierta cantidad, una reserva deja de ser una mesa: hay que juntar me
 
 Conectado a tu caja, Atende registra el pedido y responde con el número. Sin conexión lo junta y caja lo confirma. Hay más detalle sobre [tomar pedidos por WhatsApp](/servicios/ventas-whatsapp).
 
+Si ya tenés una carta en línea, usá el [generador de códigos QR para el menú](/generador-codigo-qr). Imprimí un cartel para las mesas y probalo sin iniciar sesión. Si actualizás los platos en la misma dirección, podés seguir usando el cartel.
+
 ## Alergias, celíacos y lo que solo sabe la cocina
 
 “¿Es apto celíacos?” no se responde con la carta. Depende de cómo se prepara el plato, de la freidora, de lo que pasó en esa mesada. Un sí equivocado es un problema de salud para tu cliente. Escribí en el contexto que toda consulta sobre alergias, sin TACC o ingredientes pase a una persona de cocina. El asistente puede decir qué platos figuran así en tu carta y nada más.

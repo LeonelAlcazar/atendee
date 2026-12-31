@@ -30,6 +30,8 @@ sources:
 - [Descargar catálogo con stock de ejemplo (CSV)](/plantillas/catalogo-whatsapp.csv). Cada fila representa una presentación que vendés.
 - [Descargar planilla de pedidos de WhatsApp (CSV)](/plantillas/pedidos-whatsapp.csv). Cada fila reúne todos los artículos de una compra.
 
+Para compartir los precios con un cliente sin mostrarle las existencias, armá una copia con las columnas de producto y precio. Pegalas en el [creador de listas de precios para WhatsApp](/crear-lista-de-precios). El catálogo de stock queda para el equipo.
+
 Podés usarlas a mano o conectarlas a Atende. En los dos casos, el dato clave es la unidad de venta. Si una cafetería te pide 100 vasos y vendés paquetes de 50, el pedido tiene que decir **2 paquetes de 50 vasos**. Así el depósito sabe qué preparar y vos sabés cuánto descontar.
 
 ## Cómo armar la planilla sin pisar tus datos

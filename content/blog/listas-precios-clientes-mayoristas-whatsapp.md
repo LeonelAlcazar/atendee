@@ -51,6 +51,8 @@ Prepará con administración una ficha de salida: lista y vigencia, presentació
 
 Las reglas por cantidad requieren especial cuidado. Una bonificación desde diez cajas no equivale a una desde diez unidades. Si el comercio quita un renglón, verificá si sigue cumpliendo el mínimo o el tramo de precio antes de registrar. Para las equivalencias, seguí la [guía de stock y presentación](/blog/consultar-stock-tomar-pedidos-whatsapp).
 
+Antes de publicar una bonificación, probá el nuevo importe en la [calculadora de precio de venta y margen](/calculadora-precio-de-venta). Si el cambio aplica a todo el catálogo, pegá las dos columnas en el [creador de listas de precios](/crear-lista-de-precios). Generá una lista por segmento y comprobá a quién le mandás cada una.
+
 ## El pedido anterior no conserva el precio anterior
 
 “Mandame igual que la semana pasada” sirve para identificar una selección de productos, cuando el historial está conectado. No autoriza a copiar importes vencidos ni condiciones excepcionales.

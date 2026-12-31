@@ -2,26 +2,31 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { Check, Copy, Download, ExternalLink } from 'lucide-react';
-import { whatsappQrPng } from '@/lib/whatsapp-qr';
+import { qrPng } from '@/lib/qr-png';
 import { Button, buttonClass } from '@/components/ui/Button';
+import { buildSignupLink, pageRef, signupRef } from '@/lib/signup';
+import { buildWaLink, waRef } from '@/lib/wa';
+import { pages } from '@/content/pages';
 import { trackFunnel } from '@/lib/funnel';
 import { makeWhatsAppLink } from '@/lib/whatsapp-link';
 
 const field = 'min-h-12 w-full rounded-lg border border-line-strong bg-surface px-2.5 py-3 text-base placeholder:text-muted';
 
-function LinkResult({ link, signup, ask }: {
-  link: string | null;
-  signup: string;
-  ask: string;
-}) {
+function LinkResult({ link }: { link: string | null }) {
+  const [downloaded, setDownloaded] = useState(false);
   const [status, setStatus] = useState<'ready' | 'copied' | 'manual'>('ready');
   const invitation = useRef<HTMLElement>(null);
   const output = useRef<HTMLInputElement>(null);
   const copied = status === 'copied';
+  const used = copied || downloaded;
+  const placement = copied ? 'copiado' : 'descarga';
+  const path = pages.linkGenerator.path;
+  const signup = buildSignupLink(signupRef(pageRef(path), placement));
+  const ask = buildWaLink('Hola, ya creé mi link. Quiero automatizar la atención al cliente por WhatsApp con Atende.', waRef(path, placement));
 
   useEffect(() => {
-    if (copied) invitation.current?.scrollIntoView({ block: 'nearest' });
-  }, [copied]);
+    if (used) invitation.current?.scrollIntoView({ block: 'nearest' });
+  }, [used]);
 
   function confirmCopy() {
     setStatus('copied');
@@ -42,13 +47,14 @@ function LinkResult({ link, signup, ask }: {
 
   function download() {
     if (!link) return;
-    const png = new Blob([whatsappQrPng(link).slice()], { type: 'image/png' });
+    const png = new Blob([qrPng(link).slice()], { type: 'image/png' });
     const url = URL.createObjectURL(png);
     const a = document.createElement('a');
     a.download = 'whatsapp-qr.png';
     a.href = url;
     a.click();
     window.setTimeout(() => URL.revokeObjectURL(url), 30000);
+    setDownloaded(true);
     trackFunnel('atende_qr_download', {});
   }
 
@@ -101,15 +107,15 @@ function LinkResult({ link, signup, ask }: {
           Tu navegador bloqueó el copiado automático. Elegí «Copiar» sobre el link seleccionado.
         </p>
       )}
-      {copied && (
-        <aside ref={invitation} aria-label="Automatizar la atención" data-nosnippet="" className="mt-5 scroll-mb-7 border-t border-line pt-5">
+      {used && (
+        <aside ref={invitation} data-tool-offer aria-label="Automatizar la atención" data-nosnippet="" className="mt-5 scroll-mb-7 border-t border-line pt-5">
           <h2 className="text-balance text-title">¿Querés automatizar tu atención al cliente?</h2>
           <p className="mt-2 text-pretty leading-snug text-muted">
             Atende conversa por WhatsApp y trabaja en tus sistemas conectados. Vos supervisás.
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
-            <Button href={signup} className="!px-3 max-sm:!text-sm" data-cta="generador-copiado-app">Crear mi espacio</Button>
-            <Button href={ask} className="!px-3 max-sm:!text-sm" variant="outline" data-cta="generador-copiado-whatsapp" aria-label="Preguntar por WhatsApp">Preguntar</Button>
+            <Button href={signup} className="!px-3 max-sm:!text-sm" data-cta={`generador-${placement}-app`}>Crear mi espacio</Button>
+            <Button href={ask} className="!px-3 max-sm:!text-sm" variant="outline" data-cta={`generador-${placement}-whatsapp`} aria-label="Preguntar por WhatsApp">Preguntar</Button>
           </div>
         </aside>
       )}
@@ -117,7 +123,7 @@ function LinkResult({ link, signup, ask }: {
   );
 }
 
-export function WhatsAppLinkMaker({ signup, ask }: { signup: string; ask: string }) {
+export function WhatsAppLinkMaker() {
   const [number, setNumber] = useState('');
   const [message, setMessage] = useState('');
   const [mode, setMode] = useState<'ar' | 'international'>('ar');
@@ -176,7 +182,7 @@ export function WhatsAppLinkMaker({ signup, ask }: { signup: string; ask: string
         onChange={(event) => setMessage(event.target.value)}
       />
       {/* Reset the copy receipt as soon as the destination changes. */}
-      <LinkResult key={link} link={link} signup={signup} ask={ask} />
+      <LinkResult key={link} link={link} />
       <noscript>Para copiar el enlace y descargar el QR, activá JavaScript. Más abajo tenés el formato para armarlo a mano.</noscript>
     </section>
   );

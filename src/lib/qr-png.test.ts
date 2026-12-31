@@ -1,14 +1,14 @@
 import { decode } from 'fast-png';
 import { encode } from 'uqr';
 import { expect, it } from 'vitest';
-import { whatsappQrPng } from './whatsapp-qr';
+import { qrPng } from './qr-png';
 import { makeWhatsAppLink } from './whatsapp-link';
 
 it.each(['', '¿Hay café & té? ☕', '漢'.repeat(180)])(
   'exports a square PNG matching every QR module including its margin (%#)',
   (message) => {
     const link = makeWhatsAppLink('0351 15 000 0000', message, 'ar')!;
-    const { data, width, height, channels } = decode(whatsappQrPng(link));
+    const { data, width, height, channels } = decode(qrPng(link));
     expect(width).toBeGreaterThanOrEqual(960);
     expect(height).toEqual(width);
     expect(channels).toBe(1);

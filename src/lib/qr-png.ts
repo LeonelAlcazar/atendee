@@ -3,7 +3,7 @@ import { encode as encodePng } from 'fast-png';
 
 // Draw whole modules, including the white quiet zone, directly into a PNG.
 // Canvas readback may be blank or altered by browser privacy protections.
-export function whatsappQrPng(link: string) {
+export function qrPng(link: string) {
   const { data: modules, size } = encodeQr(link, { border: 4, ecc: 'M' });
   const scale = Math.ceil(960 / size);
   const width = size * scale;

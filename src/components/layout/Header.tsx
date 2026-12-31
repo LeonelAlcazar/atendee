@@ -9,6 +9,7 @@ const nav = [
   { href: '/casos-de-uso', label: 'Rubros' },
   { href: '/integraciones', label: 'Integraciones' },
   { href: '/precios', label: 'Precios' },
+  { href: '/herramientas-gratis', label: 'Herramientas gratis' },
   { href: '/blog', label: 'Guías' },
 ];
 
