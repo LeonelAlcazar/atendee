@@ -484,7 +484,7 @@
   }
 }
 
-/* Print only a finished quote, price list or sign. Preserve the document's
+/* Print only finished documents, labels or signs. Preserve the document's
    own layout, even when it spans pages. Leave all other routes alone. */
 @media print {
   body:has([data-print-sheet]),

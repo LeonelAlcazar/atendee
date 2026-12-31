@@ -30,6 +30,8 @@ sources:
     checkedAt: '2026-11-26'
 ---
 
+Para mandar uno ahora, [prepará gratis el recordatorio de turno](/recordatorios-de-turnos-whatsapp). Completá día, hora y nombre, revisá el mensaje y abrí el chat.
+
 ## Seis modelos de recordatorio según el turno
 
 Elegí un modelo arriba y tocá **Personalizar antes de copiar**. Si elegís una fecha, el mensaje incluye el día de la semana. Podés copiar también el modelo original y reemplazar lo que está entre corchetes en WhatsApp. Escribí el día junto con la fecha completa. Quien abre un mensaje después de medianoche puede interpretar «mañana» de una manera distinta a la que pensaste cuando lo mandaste.

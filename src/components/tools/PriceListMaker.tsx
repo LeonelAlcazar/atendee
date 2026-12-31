@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useToolOffer } from './ToolOffer';
 import { ToolActions } from '@/components/tools/ToolActions';
 import { buttonClass } from '@/components/ui/Button';
 import { buildPriceList, productLimit, type Adjustment } from '@/lib/price-list-maker';
@@ -14,6 +15,7 @@ const example = [
 const field = 'mt-2 block w-full min-w-0 rounded-xl bg-surface px-3 text-base font-normal ring-1 ring-inset ring-line-strong placeholder:text-muted';
 
 export function PriceListMaker() {
+  const offer = useToolOffer('list');
   const [products, setProducts] = useState('');
   const [business, setBusiness] = useState('');
   const [adjustment, setAdjustment] = useState<Adjustment>('none');
@@ -30,7 +32,9 @@ export function PriceListMaker() {
         onChange={() => setResult(null)}
         onSubmit={(event) => {
           event.preventDefault();
-          setResult(buildPriceList({ products, business, adjustment, percentage }));
+          const next = buildPriceList({ products, business, adjustment, percentage });
+          if (!next.ok) setResult(next);
+          else offer(() => setResult(next), 'Crear mi lista gratis');
         }}
       >
         <div>

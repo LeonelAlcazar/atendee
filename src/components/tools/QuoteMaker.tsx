@@ -2,6 +2,7 @@
 
 import { useRef, useState } from 'react';
 import { Pencil, Plus, Trash2 } from 'lucide-react';
+import { useToolOffer } from './ToolOffer';
 import { ToolActions } from '@/components/tools/ToolActions';
 import { buttonClass } from '@/components/ui/Button';
 import { createQuote, type Quote, type QuoteDetails, type QuoteIssue, type QuoteLine } from '@/lib/quote-maker';
@@ -15,7 +16,7 @@ const fieldId = (id: number, name: keyof QuoteLine) => `quote-${id}-${name}`;
 
 function QuoteSheet({ quote }: { quote: Quote }) {
   return (
-    <section data-print-sheet aria-labelledby="quote-title" className="[overflow-wrap:anywhere]">
+    <section data-tool-result data-print-sheet aria-labelledby="quote-title" className="[overflow-wrap:anywhere]">
       <div className="break-inside-avoid flex flex-wrap items-baseline justify-between gap-2">
         <h2 id="quote-title" tabIndex={-1} className="text-title text-forest">{quote.title}</h2>
         <p className="tabular-nums text-muted">{quote.date}</p>
@@ -48,6 +49,7 @@ function QuoteSheet({ quote }: { quote: Quote }) {
 }
 
 export function QuoteMaker() {
+  const offer = useToolOffer('quote');
   const [rows, setRows] = useState([emptyRow(0)]);
   const [details, setDetails] = useState<QuoteDetails>({});
   const [quote, setQuote] = useState<Quote>();
@@ -105,8 +107,10 @@ export function QuoteMaker() {
         if (result.issue) {
           focus(fieldId(rows[result.issue.index].id, result.issue.field));
         } else {
-          setQuote(result.quote);
-          focus('quote-title');
+          offer(() => {
+            setQuote(result.quote);
+            focus('quote-title');
+          }, 'Ver mi presupuesto gratis');
         }
       }}
     >

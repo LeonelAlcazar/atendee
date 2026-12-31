@@ -29,7 +29,7 @@ export function Header() {
         </Link>
 
         <nav
-          className="hidden items-center gap-1 text-[0.9375rem] lg:flex"
+          className="hidden items-center whitespace-nowrap text-sm lg:flex xl:gap-1 xl:text-[0.9375rem]"
           aria-label="Navegación principal"
         >
           {nav.map((item) => (
@@ -37,14 +37,14 @@ export function Header() {
               prefetch={false}
               key={item.href}
               href={item.href}
-              className="inline-flex min-h-11 items-center rounded-full px-3.5 text-ink/75 transition-colors duration-200 hover:bg-ink/5 hover:text-ink"
+              className="inline-flex min-h-11 items-center rounded-full px-2 text-ink/75 xl:px-3.5 transition-colors duration-200 hover:bg-ink/5 hover:text-ink"
             >
               {item.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden shrink-0 items-center gap-2 md:flex">
           <a
             href={site.appUrl}
             className="inline-flex min-h-11 items-center rounded-full px-3.5 text-[0.9375rem] font-medium text-ink/75 transition-colors duration-200 hover:bg-ink/5 hover:text-ink"

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Instrument_Sans } from 'next/font/google';
 import Script from 'next/script';
 import { GoogleTagManager } from '@/components/GoogleTagManager';
+import { MarketingOnly } from '@/components/layout/MarketingOnly';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { site } from '@/content/site';
@@ -70,25 +71,27 @@ export default function RootLayout({
     <html lang="es-AR" className={instrument.variable}>
       <body>
         <Script id="google-tag-init" strategy="beforeInteractive">
-          {googleConsentDefaultScript}
+          {`if (location.pathname !== '/mis-enlaces') { ${googleConsentDefaultScript} }`}
         </Script>
-        {/* The site's only tag container. It supplies Google Analytics
-            (G-6WRH41HYEP) and the Google Ads tag (AW-18594488483); its ad
-            cookies wait for the cookie card. Meta's pixel loads from code
-            (MetaPixelPreferences), never from a container. */}
-        <GoogleTagManager />
-        <JsonLd />
-        <ConversionEvents />
-        <SignupAttribution />
-        <a
-          href="#contenido"
-          className="fixed left-4 top-3 z-[100] inline-flex min-h-11 -translate-y-24 items-center rounded-full bg-ink px-5 text-sm font-semibold text-white shadow-float transition-transform duration-200 focus:translate-y-0"
-        >
-          Saltar al contenido
-        </a>
-        <Header />
+        <MarketingOnly>
+          {/* The site's only tag container. It supplies Google Analytics
+              (G-6WRH41HYEP) and the Google Ads tag (AW-18594488483); its ad
+              cookies wait for the cookie card. Meta's pixel loads from code
+              (MetaPixelPreferences), never from a container. */}
+          <GoogleTagManager />
+          <JsonLd />
+          <ConversionEvents />
+          <SignupAttribution />
+          <a
+            href="#contenido"
+            className="fixed left-4 top-3 z-[100] inline-flex min-h-11 -translate-y-24 items-center rounded-full bg-ink px-5 text-sm font-semibold text-white shadow-float transition-transform duration-200 focus:translate-y-0"
+          >
+            Saltar al contenido
+          </a>
+          <Header />
+        </MarketingOnly>
         <main id="contenido">{children}</main>
-        <Footer />
+        <MarketingOnly><Footer /></MarketingOnly>
       </body>
     </html>
   );

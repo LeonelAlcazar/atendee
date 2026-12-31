@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { Check, Copy, Download, ExternalLink } from 'lucide-react';
+import { useToolOffer } from '@/components/tools/ToolOffer';
 import { qrPng } from '@/lib/qr-png';
 import { Button, buttonClass } from '@/components/ui/Button';
 import { buildSignupLink, pageRef, signupRef } from '@/lib/signup';
@@ -13,13 +14,15 @@ import { makeWhatsAppLink } from '@/lib/whatsapp-link';
 const field = 'min-h-12 w-full rounded-lg border border-line-strong bg-surface px-2.5 py-3 text-base placeholder:text-muted';
 
 function LinkResult({ link }: { link: string | null }) {
+  const offer = useToolOffer('linkGenerator');
   const [downloaded, setDownloaded] = useState(false);
   const [status, setStatus] = useState<'ready' | 'copied' | 'manual'>('ready');
   const invitation = useRef<HTMLElement>(null);
   const output = useRef<HTMLInputElement>(null);
   const copied = status === 'copied';
-  const used = copied || downloaded;
-  const placement = copied ? 'copiado' : 'descarga';
+  const [tested, setTested] = useState(false);
+  const used = copied || downloaded || tested;
+  const placement = copied ? 'copiado' : downloaded ? 'descarga' : 'prueba';
   const path = pages.linkGenerator.path;
   const signup = buildSignupLink(signupRef(pageRef(path), placement));
   const ask = buildWaLink('Hola, ya creé mi link. Quiero automatizar la atención al cliente por WhatsApp con Atende.', waRef(path, placement));
@@ -27,6 +30,13 @@ function LinkResult({ link }: { link: string | null }) {
   useEffect(() => {
     if (used) invitation.current?.scrollIntoView({ block: 'nearest' });
   }, [used]);
+
+  useEffect(() => {
+    if (status === 'manual') {
+      output.current?.focus();
+      output.current?.select();
+    }
+  }, [status]);
 
   function confirmCopy() {
     setStatus('copied');
@@ -39,8 +49,6 @@ function LinkResult({ link }: { link: string | null }) {
       await navigator.clipboard.writeText(link);
       confirmCopy();
     } catch {
-      output.current?.focus();
-      output.current?.select();
       setStatus('manual');
     }
   }
@@ -62,21 +70,30 @@ function LinkResult({ link }: { link: string | null }) {
     <>
       {link && (
         <div className="mt-4 flex min-w-0 items-center gap-2 border-t border-line pt-3">
-          <input
-            readOnly
-            aria-label="Tu link de WhatsApp"
-            className="min-w-0 flex-1 truncate rounded-lg py-2 text-[0.9375rem] font-medium text-forest"
-            value={link}
-            ref={output}
-            onFocus={(e) => e.currentTarget.select()}
-            onCopy={(e) => {
-              const input = e.currentTarget;
-              if (input.selectionStart === 0 && input.selectionEnd === link.length) confirmCopy();
-            }}
-          />
+          {used || status === 'manual' ? (
+            <input
+              readOnly
+              aria-label="Tu link de WhatsApp"
+              className="min-w-0 flex-1 truncate rounded-lg py-2 text-[0.9375rem] font-medium text-forest"
+              value={link}
+              ref={output}
+              onFocus={(e) => e.currentTarget.select()}
+              onCopy={(e) => {
+                const input = e.currentTarget;
+                if (input.selectionStart === 0 && input.selectionEnd === link.length) confirmCopy();
+              }}
+            />
+          ) : (
+            <span className="min-w-0 flex-1 truncate text-sm font-medium text-forest">
+              Chat con +{new URL(link).pathname.slice(1)}
+            </span>
+          )}
           <button
             type="button"
-            onClick={() => window.open(link, '_blank', 'noopener,noreferrer')}
+            onClick={() => offer(() => {
+              setTested(true);
+              window.open(link, '_blank', 'noopener,noreferrer');
+            }, 'Probar mi link gratis')}
             className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold hover:underline"
           >
             Probar <ExternalLink aria-hidden size={14} />
@@ -87,7 +104,7 @@ function LinkResult({ link }: { link: string | null }) {
         <button
           type="button"
           disabled={!link}
-          onClick={copy}
+          onClick={() => offer(() => { void copy(); }, 'Copiar link gratis')}
           className={buttonClass(copied ? 'dark' : 'primary') + ' min-w-0 whitespace-nowrap !px-1 max-sm:!text-sm disabled:cursor-not-allowed disabled:opacity-50'}
         >
           {copied ? <Check size={17} className="max-[375px]:hidden" aria-hidden /> : <Copy size={17} className="max-[375px]:hidden" aria-hidden />}
@@ -96,7 +113,7 @@ function LinkResult({ link }: { link: string | null }) {
         <button
           type="button"
           disabled={!link}
-          onClick={download}
+          onClick={() => offer(download, 'Descargar QR gratis')}
           className={buttonClass('outline') + ' min-w-0 whitespace-nowrap !px-1 max-sm:!text-sm disabled:cursor-not-allowed disabled:opacity-50'}
         >
           <Download size={17} className="max-[375px]:hidden" aria-hidden /> Descargar QR

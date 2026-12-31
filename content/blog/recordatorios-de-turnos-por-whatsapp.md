@@ -14,7 +14,7 @@ salesIntro:
   - "Atende avisa por WhatsApp desde tu agenda."
   - "Tu equipo sigue las respuestas."
 publishedAt: '2026-11-06'
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-31'
 category: recordatorio-de-turnos
 tags:
   - recordatorios
@@ -74,6 +74,8 @@ sources:
 ---
 
 El martes a la mañana, una clienta recibe por WhatsApp el recordatorio de su turno del miércoles. Pide pasarlo al viernes. Con Turnos configurado en Atende y el asistente activo, puede elegir un horario libre en ese mismo chat. Cuando la agenda guarda el cambio, recepción ya puede ofrecerle el miércoles a otra persona.
+
+Si querés probar el texto antes de automatizar, [armá un recordatorio de turno gratis](/recordatorios-de-turnos-whatsapp). Podés copiar el aviso y mandarlo a mano o empezar a configurar tu espacio en Atende.
 
 ## Cómo activar los recordatorios en Atende
 

@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, Plus } from 'lucide-react';
 import { pages } from '@/content/pages';
 import { site } from '@/content/site';
 import { toolCards, toolDetails } from '@/content/tools';
+import { ToolOfferProvider } from './ToolOffer';
 import { JsonLd } from '@/components/jsonld';
 import { pageGraph } from '@/lib/structured-data';
 
@@ -31,7 +32,7 @@ export function ToolPage({ tool, children }: { tool: Key; children: ReactNode })
       </header>
       <section data-tool={tool} aria-label={heading} data-clarity-mask="true"
         className="mt-6 rounded-3xl bg-surface p-4 shadow-card sm:mt-8 sm:p-8">
-        {children}
+        <ToolOfferProvider>{children}</ToolOfferProvider>
         <noscript>Activá JavaScript para usar esta herramienta en tu navegador.</noscript>
       </section>
       <p className="mt-4 text-center text-sm text-muted">Gratis y sin registro. Los datos se procesan en tu navegador.</p>

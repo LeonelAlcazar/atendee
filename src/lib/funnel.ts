@@ -1,3 +1,4 @@
+import type { ToolId } from '../content/tools';
 import { googleAnalyticsId, sendGoogleEventBeforeNavigation } from './google-ads';
 import { getDemoContext } from './leads';
 import type { Conversion } from './conversions';
@@ -18,8 +19,9 @@ type FunnelEvents = {
   atende_demo_attempt: { channel: DemoChannel };
   atende_demo_prepared: { channel: DemoChannel };
   atende_demo_channel: { channel: DemoChannel; contact_method: 'draft' | 'reopen' | 'direct' | 'assistant'; placement?: string };
+  atende_tool_offer: { tool_name: ToolId; action: 'view' | 'free' | 'dismiss' };
   atende_tool_use: {
-    tool_name: 'price' | 'quote' | 'list' | 'qr';
+    tool_name: ToolId;
     action: 'result' | 'copy' | 'print' | 'download';
   };
   atende_link_copy: Record<string, never>;

@@ -6,12 +6,14 @@ import { buttonClass } from '@/components/ui/Button';
 import { qrDestination } from '@/lib/qr-destination';
 import { qrPng } from '@/lib/qr-png';
 import { trackFunnel } from '@/lib/funnel';
+import { useToolOffer } from './ToolOffer';
 import { ToolActions } from './ToolActions';
 
 const field = 'mt-2 block min-h-12 w-full rounded-lg border border-line-strong px-3 py-2.5 text-base font-normal placeholder:text-muted';
 type Poster = { src: string; host: string };
 
 export function BusinessQr() {
+  const offer = useToolOffer('qr');
   const [link, setLink] = useState('');
   const [label, setLabel] = useState('');
   const [error, setError] = useState('');
@@ -29,9 +31,11 @@ export function BusinessQr() {
       setError('Usá un enlace web público y sin espacios. Si es muy largo, probá con el enlace directo de la página.');
       return;
     }
-    const blob = new Blob([qrPng(destination.href).slice()], { type: 'image/png' });
-    setPoster({ src: URL.createObjectURL(blob), host: destination.host });
-    setError('');
+    offer(() => {
+      const blob = new Blob([qrPng(destination.href).slice()], { type: 'image/png' });
+      setPoster({ src: URL.createObjectURL(blob), host: destination.host });
+      setError('');
+    }, 'Crear mi QR gratis');
   }
 
   return (

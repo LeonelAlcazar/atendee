@@ -28,6 +28,8 @@ Un almacén pide seis cajas y el sistema muestra dieciocho disponibles. Antes de
 
 La consulta de stock por WhatsApp tiene que usar el mismo producto y la misma unidad que después recibe el sistema de pedidos. Este es uno de los pasos de la [toma de pedidos para distribuidores](/blog/toma-de-pedidos-por-whatsapp-para-distribuidores); acá nos concentramos en lo que pasa cuando la existencia no coincide con lo solicitado.
 
+Para revisar faltantes antes de tomar pedidos, [calculá la reposición y descargá tu planilla de stock](/control-de-stock). Si identificás cada presentación con un código interno, también podés [imprimir etiquetas con código de barras](/generador-codigo-de-barras).
+
 ## Una cantidad sin presentación todavía no alcanza
 
 Prepará el catálogo para distinguir código, variante, contenido del envase y unidad de venta. Un bidón de cinco litros no equivale a una caja con cuatro bidones. También necesitás saber si el inventario disponible corresponde al depósito que atiende al comercio.

@@ -523,7 +523,7 @@ try {
   }
   const home = documents.get('/');
   const toolsDirectory = documents.get(pages.tools.path);
-  for (const tool of ['quote', 'price', 'list', 'qr', 'linkGenerator']) {
+  for (const tool of ['quote', 'price', 'list', 'qr', 'linkGenerator', 'bio', 'reminder', 'stock', 'barcode', 'balance', 'draw']) {
     const path = pages[tool].path;
     const page = documents.get(path);
     assert.equal(toolsDirectory(`main nav a[href="${path}"]`).length, 1, `${path}: tool directory`);
@@ -542,6 +542,11 @@ try {
     assert.equal(app?.url, origin + path);
     assert.equal(app.isAccessibleForFree, true);
   }
+  const viewer = load(await read('/mis-enlaces'));
+  assert.match(viewer('meta[name="robots"]').attr('content'), /noindex, ?nofollow/);
+  assert.equal(viewer('main [data-bio-viewer]').length, 1);
+  assert.equal(viewer('header, footer, [data-cta], script[src*="googletagmanager"], iframe').length, 0);
+  assert.ok(!documents.has('/mis-enlaces'));
   const generator = documents.get(pages.linkGenerator.path);
   assert.equal(generator('main #generador input[type="tel"]').length, 1);
   assert.equal(generator('main #generador textarea').length, 1);

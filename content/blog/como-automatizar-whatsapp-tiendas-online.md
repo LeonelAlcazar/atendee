@@ -59,6 +59,8 @@ A las once de la noche alguien escribe: “compré el viernes y no me llegó nad
 
 Para automatizar el WhatsApp de una tienda online conviene empezar por ahí, por lo que pasa después de la compra. Las dudas previas se contestan bien con lo que ya tenés escrito: envíos, medios de pago, plazos. Las posteriores son las que se comen el día, porque cada una obliga a abrir el panel de la tienda, buscar al cliente y volver al chat.
 
+Si te descubren en Instagram, [creá gratis una página de enlaces para tu bio](/crear-link-en-bio). Poné un botón para comprar en la tienda y otro para consultar por WhatsApp antes de elegir un talle.
+
 ## Qué se contesta con texto y qué necesita los datos de la compra
 
 Antes de pedir ninguna conexión, separá lo que se responde con información fija de lo que depende de un pedido en particular.

@@ -1,6 +1,7 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { useToolOffer } from './ToolOffer';
 import { ToolActions } from '@/components/tools/ToolActions';
 import { buttonClass } from '@/components/ui/Button';
 import { calculatePrice, type PriceInputs, type PriceResult } from '@/lib/price-calculator';
@@ -54,6 +55,7 @@ function Breakdown({ result, mode }: { result: PriceResult; mode: PriceInputs['m
 }
 
 export function PriceCalculator() {
+  const offer = useToolOffer('price');
   const id = useId();
   const [input, setInput] = useState<PriceInputs>({
     mode: 'price', cost: '', margin: '', price: '', commission: '',
@@ -71,7 +73,9 @@ export function PriceCalculator() {
     <>
       <form onSubmit={(event) => {
         event.preventDefault();
-        setResult(calculatePrice(input));
+        const next = calculatePrice(input);
+        if ('error' in next) setResult(next);
+        else offer(() => setResult(next), 'Ver mi cálculo gratis');
       }}>
         <div role="group" aria-label="Qué querés calcular" className="grid grid-cols-2 rounded-2xl bg-bg p-1">
           {(['price', 'margin'] as const).map((mode) => (

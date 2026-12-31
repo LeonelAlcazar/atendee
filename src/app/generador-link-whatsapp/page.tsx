@@ -5,6 +5,7 @@ import { pages } from '@/content/pages';
 import { site } from '@/content/site';
 import { createPageMetadata } from '@/lib/metadata';
 import { pageGraph } from '@/lib/structured-data';
+import { ToolOfferProvider } from '@/components/tools/ToolOffer';
 import { WhatsAppLinkMaker } from './WhatsAppLinkMaker';
 
 const page = pages.linkGenerator;
@@ -42,7 +43,7 @@ export default function GeneratorPage() {
         <h1 className="text-balance text-headline">Generador de link de WhatsApp<span className="text-coral">.</span></h1>
         <p className="mt-3 text-pretty text-muted sm:text-lg">Copiá tu link o descargá el QR. Gratis y sin registro.</p>
       </header>
-      <WhatsAppLinkMaker />
+      <ToolOfferProvider><WhatsAppLinkMaker /></ToolOfferProvider>
       <p className="mt-4 text-center text-sm text-muted">El link y el QR se generan en tu navegador.</p>
       <div data-consent-slot />
       <section className="mt-14 sm:mt-20" aria-labelledby="preguntas">
@@ -64,6 +65,9 @@ export default function GeneratorPage() {
           {' '}y el{' '}
           <a href="https://faq.whatsapp.com/1294841057948784?locale=es_LA" className="underline underline-offset-4">formato internacional del número</a>.
         </p>
+        <Link href={pages.bio.path} className="mt-4 block min-h-11 py-2 font-semibold text-coral-strong hover:underline">
+          Armar una página con WhatsApp y otros enlaces para tu bio
+        </Link>
         <Link href={pages.qr.path} className="mt-4 block min-h-11 py-2 font-semibold text-coral-strong hover:underline">
           Crear un QR para un menú o catálogo
         </Link>

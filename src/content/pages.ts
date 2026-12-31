@@ -11,7 +11,43 @@ export const pages = {
     path: '/herramientas-gratis',
     title: 'Herramientas gratis para negocios y emprendedores',
     description:
-      'Armá presupuestos y listas de precios, calculá tu margen de ganancia o creá un QR para tu local y un link de WhatsApp. Gratis, desde el celular y sin registro.',
+      'Creá tu link en bio, prepará recordatorios por WhatsApp, calculá precios y controlá el stock. Herramientas gratis para emprendedores y comercios, sin registro.',
+    updated: '2026-12-31',
+  },
+  bio: {
+    path: '/crear-link-en-bio',
+    title: 'Creá tu link en bio gratis para Instagram y tu negocio',
+    description: 'Reuní WhatsApp, tienda, catálogo y redes en una página de enlaces para tu bio. Elegí el diseño, agregá hasta seis botones y compartí el link gratis sin registro.',
+    updated: '2026-12-31',
+  },
+  reminder: {
+    path: '/recordatorios-de-turnos-whatsapp',
+    title: 'Prepará recordatorios de turnos por WhatsApp gratis',
+    description: 'Elegí fecha, hora y anticipación. Prepará gratis un recordatorio para copiar o abrir en WhatsApp y conocé cómo activar envíos automáticos en Atende.',
+    updated: '2026-12-31',
+  },
+  stock: {
+    path: '/control-de-stock',
+    title: 'Control de stock gratis con planilla para Excel',
+    description: 'Calculá qué productos reponer según tu stock actual y el objetivo. Descargá la planilla en CSV para Excel o copiá los faltantes para tu proveedor por WhatsApp.',
+    updated: '2026-12-31',
+  },
+  balance: {
+    path: '/calculadora-punto-de-equilibrio',
+    title: 'Calculadora de punto de equilibrio gratis para negocios',
+    description: 'Calculá cuántas unidades necesitás vender para cubrir tus costos fijos y variables. Compará cuántas ventas por día necesitás y probá una meta de ganancia.',
+    updated: '2026-12-31',
+  },
+  draw: {
+    path: '/sorteo-online',
+    title: 'Sorteo online gratis por lista para Instagram y WhatsApp',
+    description: 'Pegá tu lista de participantes, quitá duplicados y elegí ganadores y suplentes al azar. Copiá el resultado de tu sorteo gratis, sin conectar ninguna cuenta.',
+    updated: '2026-12-31',
+  },
+  barcode: {
+    path: '/generador-codigo-de-barras',
+    title: 'Generador de código de barras gratis para etiquetas',
+    description: 'Generá códigos de barras CODE 128 para los productos de tu negocio. Descargá el PNG o imprimí varias etiquetas con código interno, descripción y precio opcional.',
     updated: '2026-12-31',
   },
   quote: {
@@ -23,7 +59,7 @@ export const pages = {
   },
   price: {
     path: '/calculadora-precio-de-venta',
-    title: 'Calculadora de precio de venta y margen de ganancia',
+    title: 'Calculadora gratis de precio de venta y margen de ganancia',
     description:
       'Calculá el precio de venta de un producto según el costo, el margen de ganancia y la comisión. Revisá cuánto te queda de una venta y compará el recargo. Gratis.',
     updated: '2026-12-31',
