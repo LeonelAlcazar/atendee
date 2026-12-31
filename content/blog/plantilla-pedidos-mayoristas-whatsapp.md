@@ -28,6 +28,8 @@ La frase “mandame seis del grande” puede describir seis botellas, seis cajas
 
 Si buscás el texto para enviarle al comercio, copialo de acá abajo. Si necesitás dónde guardar lo que te pide, [descargá las planillas de pedidos y catálogo para Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets). Las dos tareas forman parte de la [toma de pedidos por WhatsApp para distribuidores](/blog/toma-de-pedidos-por-whatsapp-para-distribuidores).
 
+Si manejás un surtido corto, [creá un formulario de pedidos por WhatsApp con carrito](/formulario-de-pedidos-whatsapp). El almacén elige cantidades y revisa el total antes de mandar el pedido. Escribí la presentación junto al producto para distinguir caja, paquete y unidad.
+
 ## Plantilla breve para copiar y mandar al comercio
 
 Adaptá las palabras a tu catálogo. Si todos tus clientes retiran, eliminá el campo de reparto. Si venden varias sucursales con una misma cuenta, mantené la sucursal incluso cuando ya conozcas al comprador.

@@ -34,6 +34,8 @@ Para compartir los precios con un cliente sin mostrarle las existencias, armá u
 
 Podés usarlas a mano o conectarlas a Atende. En los dos casos, el dato clave es la unidad de venta. Si una cafetería te pide 100 vasos y vendés paquetes de 50, el pedido tiene que decir **2 paquetes de 50 vasos**. Así el depósito sabe qué preparar y vos sabés cuánto descontar.
 
+Si querés que el comprador elija las cantidades, pegá esas dos columnas en el [creador de catálogos para pedidos por WhatsApp](/formulario-de-pedidos-whatsapp). Cuando cambien los precios de la hoja, generá un link nuevo.
+
 ## Cómo armar la planilla sin pisar tus datos
 
 1. Abrí una hoja de cálculo nueva. En **Archivo → Importar → Subir**, elegí el primer CSV. Insertalo en una pestaña nueva y usá la coma como separador.

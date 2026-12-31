@@ -110,6 +110,8 @@ Si ya tenés una carta en línea, usá el [generador de códigos QR para el men�
 
 “¿Es apto celíacos?” no se responde con la carta. Depende de cómo se prepara el plato, de la freidora, de lo que pasó en esa mesada. Un sí equivocado es un problema de salud para tu cliente. Escribí en el contexto que toda consulta sobre alergias, sin TACC o ingredientes pase a una persona de cocina. El asistente puede decir qué platos figuran así en tu carta y nada más.
 
+Al terminar el turno, [hacé el arqueo de caja gratis](/arqueo-de-caja). Compará lo que contaste con las ventas en efectivo y separá los cobros con tarjeta, transferencia o QR para evitar duplicarlos.
+
 ## El sábado a las 21, ¿quién mira la bandeja?
 
 Los pedidos que el asistente deriva quedan en «Necesita atención». En hora pico, acordá quién revisa la bandeja desde el celular y cada cuánto. Si la conversación se cierra por inactividad y el cliente vuelve a escribir, el asistente puede responder de nuevo.

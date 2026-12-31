@@ -6,6 +6,7 @@ import { createServer as createHttpServer, get as httpGet } from 'node:http';
 import { once } from 'node:events';
 import { loadPosts, parsePost } from '../src/lib/blog-content.ts';
 import { toSchemaDate } from '../src/lib/dates.ts';
+import { toolCards } from '../src/content/tools.ts';
 import { pages, legalPages } from '../src/content/pages.ts';
 import { rubros } from '../src/content/rubros.ts';
 import { servicios } from '../src/content/servicios.ts';
@@ -523,7 +524,14 @@ try {
   }
   const home = documents.get('/');
   const toolsDirectory = documents.get(pages.tools.path);
-  for (const tool of ['quote', 'price', 'list', 'qr', 'linkGenerator', 'bio', 'reminder', 'stock', 'barcode', 'balance', 'draw']) {
+  const directoryEntries = toolsDirectory('main nav a[href^="/"]');
+  assert.equal(directoryEntries.length, toolCards.length, 'One link per tool');
+  const directoryList = toolsDirectory('script[type="application/ld+json"]')
+    .map((_, el) => JSON.parse(toolsDirectory(el).text())['@graph']).get()
+    .find(node => node['@type'] === 'ItemList');
+  assert.deepEqual(directoryList.itemListElement.map(item => item.url),
+    directoryEntries.map((_, el) => origin + toolsDirectory(el).attr('href')).get(), 'Visible directory order matches schema');
+  for (const { id: tool } of toolCards) {
     const path = pages[tool].path;
     const page = documents.get(path);
     assert.equal(toolsDirectory(`main nav a[href="${path}"]`).length, 1, `${path}: tool directory`);
@@ -542,11 +550,14 @@ try {
     assert.equal(app?.url, origin + path);
     assert.equal(app.isAccessibleForFree, true);
   }
-  const viewer = load(await read('/mis-enlaces'));
-  assert.match(viewer('meta[name="robots"]').attr('content'), /noindex, ?nofollow/);
-  assert.equal(viewer('main [data-bio-viewer]').length, 1);
-  assert.equal(viewer('header, footer, [data-cta], script[src*="googletagmanager"], iframe').length, 0);
-  assert.ok(!documents.has('/mis-enlaces'));
+  for (const [path, marker] of [['/mis-enlaces', 'data-bio-viewer'], ['/mi-pedido', 'data-order-viewer']]) {
+    const viewer = load(await read(path));
+    assert.match(viewer('meta[name="robots"]').attr('content'), /noindex, ?nofollow/);
+    assert.equal(viewer('meta[name="referrer"]').attr('content'), 'no-referrer');
+    assert.equal(viewer('main [' + marker + ']').length, 1);
+    assert.equal(viewer('header, footer, [data-cta], script[src*="googletagmanager"], iframe').length, 0);
+    assert.ok(!documents.has(path));
+  }
   const generator = documents.get(pages.linkGenerator.path);
   assert.equal(generator('main #generador input[type="tel"]').length, 1);
   assert.equal(generator('main #generador textarea').length, 1);

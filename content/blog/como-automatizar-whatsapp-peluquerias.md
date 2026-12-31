@@ -11,7 +11,7 @@ summary: >-
   foto de referencia en la bandeja y acordar una evaluación. Alguien del
   equipo coteja las señas.
 publishedAt: '2026-09-10'
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-31'
 category: belleza-y-bienestar
 sector: Peluquerías
 tags:
@@ -81,6 +81,8 @@ Otro límite real: cada espacio lleva un solo número. Si cada peluquera recibe 
 “Quiero este color” suele llegar al pie de una foto. Tu colorista puede abrir la foto en la bandeja. El asistente ve esas palabras, pregunta qué servicio busca la clienta y deriva a la profesional si el cambio necesita diagnóstico de color. Un pedido de turno por voz puede avanzar usando la transcripción disponible.
 
 En sentido contrario sí funciona. Subí a tu biblioteca fotos y videos de tus trabajos, y el asistente los manda cuando le preguntan cómo queda un balayage o qué cortes hacés.
+
+Si ofrecés servicios para regalar, [diseñá una tarjeta de regalo gratis](/crear-tarjeta-de-regalo) con el servicio y un código propio. Antes de reservar, tu equipo puede comprobar si ese vale está disponible en su registro.
 
 ## La seña de los turnos largos
 

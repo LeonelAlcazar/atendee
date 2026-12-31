@@ -78,6 +78,8 @@ Los textos son ejemplos ilustrativos. Si copiás uno sin personalizarlo, reempla
 
 Si querés que el cliente ya tenga una consulta escrita cuando abra el chat, usá el [generador de link de WhatsApp con mensaje y QR](/generador-link-whatsapp). El cliente puede editar ese texto antes de enviarlo. La bienvenida de tu negocio llega después.
 
+Si preferís empezar con tus horarios y tu rubro, [creá tres mensajes de bienvenida o ausencia gratis](/generador-mensajes-whatsapp-business). Podés probar un tono cercano y otro profesional antes de elegir el texto.
+
 ## Cómo activar un mensaje automático en WhatsApp Business
 
 **[Mensaje de ausencia](https://faq.whatsapp.com/430926954269401/?locale=es_ES):** en la pestaña Herramientas, tocá “Mensaje de ausencia” y activá “Enviar mensaje de ausencia”. Editá el texto y en “Programar” elegí una de estas opciones:

@@ -1,6 +1,13 @@
 import { money } from '../lib/tool-numbers';
 
 export const toolCards = [
+  { id: 'orders', name: 'Pedidos por WhatsApp', detail: 'Convertí tu lista de precios en un catálogo con carrito, enlace y QR.' },
+  { id: 'card', name: 'Tarjetas personales', detail: 'Imprimí ocho tarjetas por hoja con tus datos y un QR para abrir el chat.' },
+  { id: 'cash', name: 'Arqueo y cierre de caja', detail: 'Contá billetes, detectá diferencias y guardá el cierre de cada turno.' },
+  { id: 'welcome', name: 'Bienvenida y ausencia', detail: 'Creá tres mensajes para WhatsApp Business con el tono de tu negocio.' },
+  { id: 'gift', name: 'Tarjetas de regalo', detail: 'Diseñá un vale con dedicatoria, código y un importe o servicio a elección.' },
+  { id: 'flow', name: 'Flujo de caja mensual', detail: 'Proyectá ingresos y egresos, identificá meses en rojo y descargá la planilla.' },
+  { id: 'collection', name: 'Recordatorio de pago', detail: 'Prepará un mensaje según el vencimiento y elegí cómo pedir el pago.' },
   { id: 'bio', name: 'Página de enlaces para tu bio', detail: 'Reuní WhatsApp, tu tienda y tus redes en un solo link con tus colores.' },
   { id: 'reminder', name: 'Recordatorios de turnos', detail: 'Elegí cuándo avisar y prepará un mensaje para confirmar o cambiar la cita.' },
   { id: 'quote', name: 'Generador de presupuestos', detail: 'Sumá materiales y mano de obra. Compartí el detalle por WhatsApp o guardalo en PDF.' },
@@ -17,6 +24,174 @@ export const toolCards = [
 export type ToolId = typeof toolCards[number]['id'];
 
 export const toolDetails = {
+  orders: {
+    heading: 'Pedidos por WhatsApp',
+    intro: 'Creá gratis un catálogo con carrito. Compartilo por link o imprimí el QR en tu local.',
+    faq: [
+      {
+        q: '¿Cómo hago un formulario de pedidos para WhatsApp?',
+        a: 'Completá el nombre del negocio y el celular argentino que recibe los pedidos. Pegá tu lista de precios, elegí retiro, envío o ambos y creá el catálogo. Probalo como cliente antes de compartir el link o imprimir el cartel.',
+      },
+      {
+        q: '¿Cómo cargo productos desde Excel o Google Sheets?',
+        a: 'Copiá dos columnas contiguas, una con el producto y otra con su precio en pesos. Usá una fila por variante, por ejemplo «Café 250 g» y «Café 500 g». Podés incluir hasta 18 productos. Si el enlace es muy largo para el QR, usá nombres más cortos o armá un catálogo por categoría.',
+      },
+      {
+        q: '¿Qué recibe el comercio cuando alguien hace un pedido?',
+        a: 'El cliente elige las cantidades y abre WhatsApp con el detalle, los subtotales, el total de productos y la forma de entrega. Puede editar el mensaje antes de enviarlo. El comercio confirma disponibilidad, envío y pago. Este formulario no descuenta stock ni cobra.',
+      },
+      {
+        q: '¿Puedo editar el catálogo y automatizar la toma de pedidos?',
+        a: 'Para cambiar productos o precios, cargá el link en «Editar un catálogo anterior» y compartí el nuevo enlace y su QR. La versión anterior conserva sus precios. Para automatizar, conectá a Atende tu catálogo vigente y una planilla que permita anotar pedidos. Cuando se guarda la fila, Atende confirma el registro por WhatsApp. Tu equipo supervisa cada compra.',
+      },
+    ],
+    guide: { href: '/blog/pedidos-de-whatsapp-en-google-sheets', label: 'Cómo registrar pedidos de WhatsApp en Google Sheets' },
+    next: ['list', 'stock', 'bio'],
+  },
+  card: {
+    heading: 'Tarjetas personales para imprimir',
+    intro: 'Diseñá tu tarjeta gratis. Agregá un QR de WhatsApp y guardá ocho copias en una hoja A4.',
+    faq: [
+      {
+        q: '¿Cómo hago una tarjeta de presentación gratis?',
+        a: 'Escribí tu nombre o el de tu empresa. Sumá un celular de WhatsApp o un correo y elegí el diseño. Podés incluir también tu cargo o rubro y tu sitio web. Revisá el resultado y elegí «Imprimir / PDF».',
+      },
+      {
+        q: '¿Cuántas tarjetas personales entran en una hoja A4?',
+        a: 'Esta plantilla prepara ocho tarjetas de 90 × 50 mm, en dos columnas y cuatro filas. Elegí papel A4 vertical y escala del 100 %. Desactivá encabezados y pies de página. Hacé una prueba y medí una tarjeta antes de imprimir más hojas.',
+      },
+      {
+        q: '¿Qué hace el QR de la tarjeta?',
+        a: 'Si activás el QR, la persona que lo escanea puede abrir un chat de WhatsApp con el número de tu tarjeta. Probalo con otro teléfono y verificá el destino. Cada persona decide si envía un mensaje.',
+      },
+      {
+        q: '¿Cómo comparto mis datos como contacto del teléfono?',
+        a: 'Descargá el archivo de contacto en formato vCard y compartilo con quien te lo pida. Al abrir el archivo .vcf en una aplicación de contactos compatible, la persona puede revisar los datos y guardarlos en su agenda.',
+      },
+    ],
+    guide: { href: '/blog/registrar-leads-de-whatsapp-en-google-sheets', label: 'Cómo registrar las consultas de nuevos contactos' },
+    next: ['bio', 'linkGenerator', 'gift'],
+  },
+  cash: {
+    heading: 'Arqueo y cierre de caja',
+    intro: 'Contá el efectivo, comparalo con las ventas y descargá gratis el cierre del día.',
+    faq: [
+      {
+        q: '¿Qué es un arqueo de caja y cómo se hace?',
+        a: 'El arqueo compara el efectivo que debería haber en caja con el dinero que contaste. Para hacerlo, anotá el fondo de apertura, las ventas en efectivo y los demás movimientos del turno. Ingresá el total contado o cargá la cantidad de billetes y monedas de cada valor.',
+      },
+      {
+        q: '¿Cómo calculo si falta o sobra dinero en caja?',
+        a: `Al saldo inicial sumale ventas en efectivo y otros ingresos. Restale retiros y gastos pagados en efectivo. Si esperabas ${money(52000)} y contaste ${money(51500)}, faltan ${money(500)}. Si contaste ${money(52500)}, sobran ${money(500)}. Revisá los movimientos antes de guardar el cierre.`,
+      },
+      {
+        q: '¿Dónde anoto las ventas por transferencia, tarjeta o QR?',
+        a: 'Registralas en los medios de pago que corresponden. Suman a las ventas del turno y quedan fuera del conteo de efectivo. Si una transferencia se hizo con QR, elegí una sola categoría para evitar contarla dos veces.',
+      },
+      {
+        q: '¿Cómo guardo cada cierre diario?',
+        a: 'Podés copiar el resumen para compartirlo con tu equipo o imprimir el informe y elegir «Guardar como PDF» en el navegador. Conservá una copia antes de salir. Para trabajar por turnos, hacé un cierre por cada responsable.',
+      },
+    ],
+    guide: { href: '/blog/recordatorios-de-pago-por-whatsapp-desde-google-sheets', label: 'Cómo avisar a los clientes con saldos pendientes' },
+    next: ['flow', 'collection', 'balance'],
+  },
+  flow: {
+    heading: 'Flujo de caja mensual',
+    intro: 'Proyectá tus cobros y pagos. Descargá gratis la planilla para Excel.',
+    faq: [
+      {
+        q: '¿Cómo hago un flujo de caja en Excel?',
+        a: 'Elegí el primer mes e ingresá el dinero disponible al inicio. Cargá los cobros y pagos de cada mes, hasta completar el período que quieras comparar. Calculá el flujo y descargá el archivo CSV. Al abrirlo en Excel o Google Sheets, elegí punto y coma como separador si los datos quedan en una sola columna.',
+      },
+      {
+        q: '¿Cómo se calcula el saldo final de cada mes?',
+        a: `Sumá los ingresos al saldo inicial y restá los egresos. Si arrancás con ${money(30000)}, cobrás ${money(80000)} y pagás ${money(95000)}, cerrás con ${money(15000)}. Ese importe pasa a ser el saldo inicial del mes siguiente.`,
+      },
+      {
+        q: '¿En qué mes cargo una venta que cobro más adelante?',
+        a: 'Para proyectar el efectivo disponible, anotá el ingreso en el mes en que esperás cobrarlo. Si vendiste en marzo y el cliente paga en abril, el cobro va en abril. Registrá también cada gasto en el mes en que vas a pagarlo.',
+      },
+      {
+        q: '¿Cómo interpreto un mes en rojo?',
+        a: 'Un saldo final negativo indica que los pagos acumulados superarían el dinero disponible según los datos que cargaste. Mirá qué cobros o pagos cambian ese mes y probá otras fechas. El cálculo mensual no muestra faltantes de dinero dentro de un mismo mes.',
+      },
+    ],
+    guide: { href: '/blog/recordatorios-de-pago-por-whatsapp-desde-google-sheets', label: 'Cómo preparar los avisos de vencimiento desde una planilla' },
+    next: ['cash', 'balance', 'collection'],
+  },
+  welcome: {
+    heading: 'Mensajes para WhatsApp Business',
+    intro: 'Creá gratis tres versiones de tu mensaje de bienvenida o ausencia. Elegí una, editala y copiala.',
+    faq: [
+      {
+        q: '¿Cómo escribo un mensaje de bienvenida para mi negocio?',
+        a: 'Nombrá tu negocio y pedí el dato que te ayuda a avanzar. Para una tienda, por ejemplo, «Hola, somos Lino. ¿Qué modelo y talle estás buscando?». Elegí el tipo de consulta y el tono para adaptar el saludo a tus clientes.',
+      },
+      {
+        q: '¿Qué pongo en el mensaje de ausencia de WhatsApp Business?',
+        a: 'Incluí el horario de atención y qué puede dejar escrito el cliente. Por ejemplo, «Gracias por escribir al Taller Sur. Atendemos de lunes a viernes de 9 a 18. Dejanos el modelo de tu equipo y qué falla notaste». Evitá prometer un tiempo de respuesta que tu equipo no pueda cumplir.',
+      },
+      {
+        q: '¿Cómo uso el texto como respuesta automática?',
+        a: 'Copiá la versión que elegiste. En las herramientas para la empresa de WhatsApp Business, buscá el mensaje de bienvenida o ausencia, pegá el texto y revisá cuándo y a quién se envía. Guardá la configuración y probala desde otro teléfono.',
+      },
+      {
+        q: '¿Cómo hago para que el asistente resuelva la consulta después del saludo?',
+        a: 'Elegí «Configurar en Atende» y completá la información de tu negocio. Con una planilla conectada, Atende puede consultar precios y anotar una solicitud. Recién cuando la planilla guarda el dato, confirma el registro al cliente. Vos elegís qué casos pasan a tu equipo.',
+      },
+    ],
+    guide: { href: '/blog/mensajes-automaticos-whatsapp-negocios', label: 'Ver más ejemplos de mensajes para WhatsApp Business' },
+    next: ['linkGenerator', 'orders', 'reminder'],
+  },
+  collection: {
+    heading: 'Recordatorio de pago por WhatsApp',
+    intro: 'Escribí un aviso de vencimiento amable. Personalizalo y copialo gratis.',
+    faq: [
+      {
+        q: '¿Cómo le recuerdo a un cliente que tiene un pago pendiente?',
+        a: 'Identificá tu negocio, nombrá el concepto y agregá la fecha de vencimiento. Antes de enviar, revisá que el pago siga pendiente y que el número sea el correcto. Si el cliente ya pagó, evitá enviarle otro aviso.',
+      },
+      {
+        q: '¿Qué mensaje puedo enviar antes del vencimiento?',
+        a: 'Usá una frase corta con una fecha concreta. Por ejemplo, «Hola, Sofi. Te escribimos desde Estudio Sur para recordarte que la cuota de abril vence el 10 de abril. Si ya pagaste, podés dejar de lado este mensaje».',
+      },
+      {
+        q: '¿Qué cambia cuando la fecha de pago ya pasó?',
+        a: 'El generador compara la fecha que ingresaste con el día actual en Argentina y propone un aviso antes, el día del vencimiento o después. Podés elegir otra versión y editarla. La fecha por sí sola no permite saber si una deuda sigue pendiente.',
+      },
+      {
+        q: '¿Cómo automatizo recordatorios de pago desde Google Sheets?',
+        a: 'Elegí «Configurar en Atende». En tu espacio conectá la planilla, filtrá las filas con pagos pendientes y revisá los destinatarios antes de programar la regla. Atende vuelve a leer la planilla en cada ejecución. Tu equipo verifica los pagos y actualiza los saldos.',
+      },
+    ],
+    guide: { href: '/blog/recordatorios-de-pago-por-whatsapp-desde-google-sheets', label: 'Cómo programar los mensajes según el saldo de cada cliente' },
+    next: ['flow', 'cash', 'welcome'],
+  },
+  gift: {
+    heading: 'Tarjetas de regalo para tu negocio',
+    intro: 'Diseñá una gift card gratis por un importe o un servicio. Imprimila o guardala en PDF.',
+    faq: [
+      {
+        q: '¿Cómo creo una tarjeta de regalo personalizada?',
+        a: 'Ingresá tu negocio y el nombre de quien recibe el regalo. Elegí un importe en pesos o escribí el servicio que incluye. Ingresá tu código de control. La dedicatoria es opcional. Elegí el diseño y creá la tarjeta.',
+      },
+      {
+        q: '¿Puedo regalar una experiencia en lugar de un importe?',
+        a: 'Sí. Elegí la opción de servicio y escribí exactamente qué incluye el vale. Por ejemplo, «Desayuno para dos personas» o «Taller de cerámica de dos horas». Así tu equipo y quien recibe la tarjeta conocen el alcance del regalo.',
+      },
+      {
+        q: '¿Cómo envío una gift card por WhatsApp?',
+        a: 'Elegí «Imprimir / PDF» y guardá el documento en tu dispositivo. Adjuntalo al chat del destinatario o copiá el texto del regalo. Revisá el código, el nombre y las condiciones de tu negocio antes de enviarlo.',
+      },
+      {
+        q: '¿Cómo controlo el canje de los vales?',
+        a: 'Asigná un código distinto a cada tarjeta y anotá qué incluye en tu registro. Cuando alguien la presente, verificá que el código pertenezca a tu comercio y esté disponible. Registrá el canje en ese momento. El generador crea el diseño y el texto. Tu negocio gestiona la emisión y los canjes.',
+      },
+    ],
+    guide: { href: '/blog/como-automatizar-whatsapp-peluquerias', label: 'Cómo atender consultas de servicios y horarios por WhatsApp' },
+    next: ['card', 'draw', 'bio'],
+  },
   bio: {
     heading: 'Creá tu link en bio',
     intro: 'Juntá WhatsApp, tu tienda y tus redes en una página gratis para tu perfil.',
@@ -39,7 +214,7 @@ export const toolDetails = {
       },
     ],
     guide: { href: '/blog/registrar-leads-de-whatsapp-en-google-sheets', label: 'Cómo registrar las consultas que llegan por WhatsApp' },
-    next: ['linkGenerator', 'qr', 'draw'],
+    next: ['orders', 'card', 'linkGenerator'],
   },
   reminder: {
     heading: 'Recordatorios de turnos por WhatsApp',
@@ -63,7 +238,7 @@ export const toolDetails = {
       },
     ],
     guide: { href: '/blog/cuando-enviar-recordatorio-de-turnos', label: 'Cuándo conviene enviar un recordatorio de turno' },
-    next: ['linkGenerator', 'bio'],
+    next: ['welcome', 'collection', 'linkGenerator'],
   },
   stock: {
     heading: 'Control de stock',
@@ -87,7 +262,7 @@ export const toolDetails = {
       },
     ],
     guide: { href: '/blog/consultar-stock-tomar-pedidos-whatsapp', label: 'Cómo consultar stock al tomar pedidos por WhatsApp' },
-    next: ['barcode', 'list', 'price'],
+    next: ['barcode', 'list', 'orders'],
   },
   barcode: {
     heading: 'Generador de código de barras',
@@ -135,7 +310,7 @@ export const toolDetails = {
       },
     ],
     guide: { href: '/blog/cotizaciones-por-whatsapp-automaticas', label: 'Cómo cotizar con los precios de tu negocio por WhatsApp' },
-    next: ['price', 'quote'],
+    next: ['price', 'quote', 'flow'],
   },
   draw: {
     heading: 'Sorteo online gratis',
@@ -159,7 +334,7 @@ export const toolDetails = {
       },
     ],
     guide: { href: '/blog/mensajes-automaticos-whatsapp-negocios', label: 'Cómo preparar mensajes de bienvenida para nuevos clientes' },
-    next: ['bio', 'linkGenerator'],
+    next: ['gift', 'bio', 'linkGenerator'],
   },
   price: {
     heading: 'Calculadora de precio de venta',
@@ -231,7 +406,7 @@ export const toolDetails = {
       },
     ],
     guide: { href: '/blog/pedidos-de-whatsapp-en-google-sheets', label: 'Cómo usar tu catálogo de Google Sheets para atender por WhatsApp' },
-    next: ['qr', 'stock', 'price'],
+    next: ['orders', 'stock', 'price'],
   },
   qr: {
     heading: 'Generador de código QR',
@@ -255,6 +430,6 @@ export const toolDetails = {
       },
     ],
     guide: { href: '/blog/como-automatizar-whatsapp-restaurantes', label: 'Cómo recibir consultas por WhatsApp en tu restaurante' },
-    next: ['bio', 'linkGenerator', 'list'],
+    next: ['orders', 'card', 'linkGenerator'],
   },
 } as const;

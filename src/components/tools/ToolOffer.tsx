@@ -9,6 +9,13 @@ import { buildSignupLink, pageRef, signupRef } from '@/lib/signup';
 import { trackFunnel } from '@/lib/funnel';
 
 const pitch = {
+  orders: 'Conectá tu catálogo y una planilla de pedidos a Atende para consultar stock y registrar compras por WhatsApp.',
+  card: 'Cuando alguien escanea tu tarjeta y te escribe, Atende puede registrar la consulta en tu planilla conectada.',
+  cash: 'Atende puede pasar los comprobantes que llegan por WhatsApp a tu equipo para que revise cada pago.',
+  welcome: 'Atende pide los datos que necesitás por WhatsApp y guarda la consulta en tu planilla conectada.',
+  gift: 'Atende puede consultar tu lista de servicios conectada y anotar solicitudes de regalo que llegan por WhatsApp.',
+  flow: 'Atende permite programar avisos de pago por WhatsApp con los saldos pendientes de tu planilla conectada.',
+  collection: 'Conectá tu planilla de saldos y programá con Atende los recordatorios de pago por WhatsApp.',
   price: 'Con tu lista de precios conectada, Atende cotiza por WhatsApp mientras vos trabajás.',
   quote: 'Atende pide los datos, consulta tu sistema conectado y prepara la cotización por WhatsApp.',
   list: 'Atende consulta la lista que conectás y responde con el precio que corresponde a cada cliente.',
@@ -96,7 +103,7 @@ export function ToolOfferProvider({ children }: { children: ReactNode }) {
             <Button href={request.signup ?? buildSignupLink(signupRef(pageRef(pages[request.tool].path), 'oferta'))}
               target="_blank" rel="noopener noreferrer" variant="outline" className="mt-2 w-full"
               data-cta={`tool-${request.tool}-offer-app`}>
-              {request.tool === 'reminder' ? 'Configurar en Atende' : 'Crear mi espacio'}
+              {request.signup ? 'Configurar en Atende' : 'Crear mi espacio'}
             </Button>
             <div className="mt-4 border-t border-line pt-3">
               <button type="button" className={buttonClass('dark') + ' w-full'} onClick={() => close(true)}>

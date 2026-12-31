@@ -7,7 +7,7 @@ salesIntro:
   - "Atende avisa según tu planilla de cobros."
   - "Revisá los destinatarios antes de activar."
 publishedAt: '2026-12-08'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-31'
 category: guias
 tags: ['Google Sheets', 'WhatsApp', 'recordatorios de pago', 'mensajes recurrentes']
 related:
@@ -28,6 +28,8 @@ sources:
 ---
 
 Si llevás las cuotas en Google Sheets, podés programar un aviso por WhatsApp para las filas que sigan impagas. En Atende, una regla de **Mensajes recurrentes** vuelve a leer la planilla cada vez que prepara el envío. El mensaje puede llevar el saldo que figura en esa fila.
+
+Para un aviso puntual, [prepará un recordatorio de pago gratis](/recordatorio-de-pago-whatsapp). Si querés ver en qué mes impacta cada cobro, [armá el flujo de caja mensual](/flujo-de-caja) con las fechas en que esperás recibir el dinero.
 
 ## Prepará la planilla de cuotas
 

@@ -71,7 +71,7 @@ export default function RootLayout({
     <html lang="es-AR" className={instrument.variable}>
       <body>
         <Script id="google-tag-init" strategy="beforeInteractive">
-          {`if (location.pathname !== '/mis-enlaces') { ${googleConsentDefaultScript} }`}
+          {`if (location.pathname !== '/mis-enlaces' && location.pathname !== '/mi-pedido') { ${googleConsentDefaultScript} }`}
         </Script>
         <MarketingOnly>
           {/* The site's only tag container. It supplies Google Analytics

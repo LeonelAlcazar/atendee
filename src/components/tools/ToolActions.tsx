@@ -11,6 +11,34 @@ import { buildWaLink, waRef } from '@/lib/wa';
 // These strings are the only context sent to the sales chat. Keep the
 // visitor's work (customer, prices, text and URL) out of links and analytics.
 const invitations = {
+  orders: {
+    line: 'Atende consulta tu catálogo y registra los pedidos en la planilla que conectás con permiso de escritura. Tu equipo controla las entregas.',
+    question: 'Hola, quiero que Atende reciba pedidos por WhatsApp y los registre en mi planilla.',
+  },
+  card: {
+    line: 'Atende registra los contactos que llegan por WhatsApp en tu planilla conectada. Tu equipo sigue cada oportunidad.',
+    question: 'Hola, quiero registrar las consultas de WhatsApp en una planilla.',
+  },
+  cash: {
+    line: 'Elegí qué archivos derivar. Atende deja el chat con el comprobante en manos de tu equipo para que revise el pago.',
+    question: 'Hola, quiero organizar la atención de consultas y comprobantes por WhatsApp.',
+  },
+  welcome: {
+    line: 'Con tu planilla conectada, Atende registra la consulta por WhatsApp y confirma cuando quedó anotada. Tu equipo puede intervenir.',
+    question: 'Hola, quiero automatizar la atención de los clientes que escriben por WhatsApp.',
+  },
+  gift: {
+    line: 'Atende registra solicitudes de tarjetas de regalo en tu planilla conectada. Tu equipo controla la emisión y el canje.',
+    question: 'Hola, quiero automatizar las consultas de regalos y servicios por WhatsApp.',
+  },
+  flow: {
+    line: 'Con una planilla conectada, tu equipo elige a quién avisar. Atende envía los recordatorios programados por WhatsApp.',
+    question: 'Hola, quiero configurar los avisos de pago de mi negocio por WhatsApp.',
+  },
+  collection: {
+    line: 'Atende revisa los saldos de tu planilla conectada en cada envío programado. Tu equipo verifica los pagos.',
+    question: 'Hola, quiero programar avisos de pago por WhatsApp desde mi planilla.',
+  },
   reminder: {
     line: 'Con Turnos configurado, Atende envía los recordatorios por WhatsApp. Tu equipo sigue las respuestas.',
     question: 'Hola, quiero activar recordatorios de turnos por WhatsApp para mi negocio.',
@@ -69,7 +97,7 @@ function Invitation({ tool, signup }: { tool: Tool; signup?: string }) {
           className="!px-3 max-sm:!text-sm"
           data-cta={`tool-${tool}-app`}
         >
-          {tool === 'reminder' ? 'Configurar en Atende' : 'Crear mi espacio'}
+          {signup ? 'Configurar en Atende' : 'Crear mi espacio'}
         </Button>
         <Button
           href={buildWaLink(question, waRef(path, 'resultado'))}
@@ -88,12 +116,13 @@ function Invitation({ tool, signup }: { tool: Tool; signup?: string }) {
 type Actions = {
   tool: Tool;
   text?: string;
+  copyLabel?: string;
   signup?: string;
   print?: boolean;
   children?: ReactNode;
 };
 
-export function ToolActions({ tool, text, print, signup, children }: Actions) {
+export function ToolActions({ tool, text, print, signup, children, copyLabel }: Actions) {
   const [copied, setCopied] = useState(false);
   const [manual, setManual] = useState(false);
   const actions = useRef<HTMLDivElement>(null);
@@ -145,7 +174,7 @@ export function ToolActions({ tool, text, print, signup, children }: Actions) {
           <button type="button" className={buttonClass('dark')} onClick={copy}>
             {copied ? <Check size={17} aria-hidden /> : <Copy size={17} aria-hidden />}
             <span aria-live="polite">
-              {copied ? 'Copiado' : tool === 'price' || tool === 'balance' ? 'Copiar cálculo' : 'Copiar para WhatsApp'}
+              {copied ? 'Copiado' : copyLabel ?? (tool === 'price' || tool === 'balance' ? 'Copiar cálculo' : 'Copiar para WhatsApp')}
             </span>
           </button>
         )}

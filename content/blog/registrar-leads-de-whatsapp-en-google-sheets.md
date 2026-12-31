@@ -13,7 +13,7 @@ summary: >-
   se arma a pedido. Nuestra demo para una concesionaria de motos muestra una
   así, y también por qué puede duplicar filas.
 publishedAt: '2026-11-06'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - Google Sheets
@@ -68,6 +68,8 @@ La hoja de interesados de la demo tiene seis columnas, en este orden. El conteni
 | Marina | +54 351 000 0000 | 150 roja | NO ATENDIDO | - | Quiere ver cuotas. Pidió que la llamen a la tarde. |
 
 Las dos columnas del medio son para tu equipo. La herramienta siempre escribe NO ATENDIDO y un guion, y no puede cambiarlos. Quien toma el interesado edita la planilla a mano, como ya hace cualquier vendedor con su lista.
+
+Si conocés a tus clientes en ferias o visitas, [imprimí tarjetas personales con un QR de WhatsApp](/tarjetas-personales). El QR abre el chat. La consulta se registra cuando la persona escribe y el asistente reúne los datos que pide tu planilla.
 
 ## La conversación que escribe esa fila
 

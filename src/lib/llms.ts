@@ -68,6 +68,7 @@ export function createLlmsTxt(posts: BlogPost[]) {
     ]),
     section('Herramientas gratuitas', [
       pages.tools, pages.quote, pages.price, pages.list, pages.qr, pages.linkGenerator,
+      pages.orders, pages.card, pages.cash, pages.welcome, pages.gift, pages.flow, pages.collection,
       pages.bio, pages.reminder, pages.stock, pages.balance, pages.draw, pages.barcode,
     ].map(pageLink)),
     section('Rubros', [
