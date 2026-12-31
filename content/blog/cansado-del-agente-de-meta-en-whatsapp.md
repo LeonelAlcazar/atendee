@@ -13,7 +13,7 @@ summary: >-
   chat, y tu equipo supervisa cada conversación desde una bandeja compartida.
   Sin esa conexión, el asistente junta los datos y tu equipo confirma.
 publishedAt: '2026-11-23'
-updatedAt: '2026-11-27'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - Meta Business Agent
@@ -49,13 +49,13 @@ faq:
       asistentes. Elegí uno por número.
   - q: ¿Atende reserva turnos sin conectar nada?
     a: >-
-      No. Para reservar, Atende tiene que estar conectado a tu agenda, y esa
-      conexión se arma a pedido para tu negocio. Sin ella, el asistente toma el
-      pedido con los datos necesarios y tu equipo confirma el turno.
+      Podés configurar servicios y horarios en Turnos, la agenda de Atende.
+      Si usás otra agenda, vemos cómo conectarla a pedido. Sin acceso a una
+      agenda, el asistente recoge la solicitud y tu equipo confirma el turno.
   - q: ¿Tengo que cambiar de número para pasar a Atende?
     a: >-
-      No, tu número sigue siendo el mismo. Lo conectás con la API oficial de
-      Meta, desde el panel.
+      Podés vincular el que ya usás con un código o QR. Si preferís la API
+      oficial de Meta, revisá si está disponible para tu número antes de contratar.
 sources:
   - title: 'WhatsApp, centro de ayuda: uso de Meta Business Agent para chatear con clientes'
     url: 'https://faq.whatsapp.com/291930066973116'
@@ -119,7 +119,7 @@ La conexión a tu agenda, a tu stock o a tu CRM la armamos a pedido para tu nego
 
 ## Cuándo conviene Atende: la tarea tiene que quedar hecha
 
-Conectado a tu agenda, Atende ofrece los horarios libres y reserva el turno en la misma conversación. Conectado a tu stock, dice si hay y registra el pedido. Esa conexión la armamos a pedido para tu negocio, y tu equipo sigue cada conversación desde una bandeja compartida. Cuando conviene que siga una persona, la marcan como **Necesita humano** y el asistente deja de contestar en ese chat.
+Conectado a tu agenda, Atende ofrece horarios libres y reserva el turno en la misma conversación. Conectado a tu sistema de stock y pedidos, consulta existencias y registra la compra. Tu equipo sigue cada conversación desde la bandeja compartida. Si alguien necesita intervenir, puede tocar **Atender yo** para pausar al asistente en ese chat.
 
 Ejemplo ilustrativo, con la agenda de una peluquería conectada:
 
@@ -152,8 +152,8 @@ Otras cosas vienen con los planes con IA, sin armar ninguna conexión. El asiste
 | --- | --- | --- |
 | Hasta dónde llega | Contesta y junta datos. Reservar depende de que la opción te aparezca | Reserva, registra el pedido o cotiza en tu sistema, con la conexión armada a pedido |
 | Dónde trabaja tu equipo | En la app, desde el teléfono y los dispositivos vinculados | En una bandeja compartida, todos sobre las mismas conversaciones |
-| Si contestás vos | Para en ese chat hasta que lo reactivás | Sigue. Para frenarlo, marcás **Necesita humano** |
-| Tu número | Ya está en la app | Sigue siendo el mismo. Lo conectás desde el panel, con la API oficial de Meta |
+| Si contestás vos | Para en ese chat hasta que lo reactivás | Sigue activo. Para pausar sus respuestas, tocá **Atender yo** |
+| Tu número | Ya está en la app | Lo vinculás desde el panel por código o QR, o por la API oficial si está disponible |
 | Cuánto cuesta | [Gratis cada mes hasta una cantidad permitida](https://whatsappbusiness.com/es-la/products/business-app-meta-one/), con más respuestas en los planes de Meta One | Planes vigentes en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio |
 
 Dos aclaraciones que hacemos siempre. El asistente contesta texto y notas de voz, desde su transcripción. Las fotos, los videos y los documentos le llegan a tu equipo en la bandeja: el asistente sabe que llegó un archivo y lee el texto que lo acompaña, pero no lo ve, y los mensajes de grupos quedan afuera. Y si lo que te pesa es qué pasa con tus chats, leé las condiciones de cualquier herramienta antes de elegirla; las nuestras están en la [política de privacidad](/politica-de-privacidad).
@@ -174,7 +174,7 @@ La página del producto dice que podés elegir a quién le contesta y qué temas
 1. **Contanos la tarea.** [Escribinos por WhatsApp](https://wa.me/543512901337?text=Hola%2C%20vengo%20de%20la%20nota%20del%20agente%20de%20Meta.%20Quiero%20que%20Atende%20reserve%20turnos%20o%20registre%20pedidos%20en%20mi%20WhatsApp.%20Mi%20negocio%20es%3A%20%28Ref%3A%20blog%2Fcansado-del-agente-de-meta-en-whatsapp%2C%20pasos%29) o [pedí una demo](/demo): qué se repite, qué tiene que quedar hecho y en qué sistema lo llevás.
 2. **Creá tu espacio y probalo gratis.** En [app.atende.com.ar/empezar](https://app.atende.com.ar/empezar?ref=blog-cansado-del-agente-de-meta-en-whatsapp) cargás qué hace tu negocio, cómo trabajás y tus preguntas frecuentes. Antes de elegir un plan, probás el asistente gratis en el chat de prueba.
 3. **Eliminá el agente de Meta.** Seguí [los pasos para desactivarlo](/blog/como-desactivar-meta-business-agent) antes de conectar el número, para que tus clientes no reciban respuestas de dos asistentes. Para cubrir los chats abiertos durante el cambio, mirá [cómo cambiar de agente sin cambiar de número](/blog/cambiar-agente-de-whatsapp-business-sin-cambiar-numero).
-4. **Elegí un plan y conectá tu número.** Desde la pantalla WhatsApp del panel lo conectás con la API oficial de Meta.
+4. **Elegí un plan y conectá tu número.** En la pantalla WhatsApp podés elegir «Con un código», «Con QR» o, si está habilitada, la opción «Conectar con Meta».
 5. **Probalo desde otro número.** Esas respuestas usan las de tu plan. Cuando la conexión a tu agenda o tu sistema esté lista, probamos casos reales con vos.
 
 ¿Qué tarea querés sacarte de encima? Contanos y te decimos qué puede dejar hecho Atende en tu WhatsApp y qué conexión necesita tu negocio.

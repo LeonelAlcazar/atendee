@@ -52,6 +52,7 @@ describe('llms.txt', () => {
   it('publishes the full status table and the real limits', () => {
     for (const row of actionStatus)
       expect(text).toContain(`${row.action}: ${row.label}.`);
+    expect(text).toContain('QR o código');
     expect(text).toContain('«Conectar con Meta»');
     expect(text).toContain('disponibilidad para tu número');
     expect(text).toContain('sin escribir filas y no reserva turnos');

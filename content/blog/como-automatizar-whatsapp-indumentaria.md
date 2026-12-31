@@ -12,7 +12,7 @@ summary: >-
   manda fotos de tu biblioteca y una vendedora confirma disponibilidad. Ella
   también puede abrir una captura de Instagram que mande la clienta.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: comercio
 sector: Tiendas de indumentaria
 tags:
@@ -122,8 +122,8 @@ Muchas marcas atienden minorista y mayorista en el mismo número. La primera pre
 
 ## Vendedoras y asistente en el mismo chat
 
-Si una vendedora le contesta a una clienta desde la bandeja, o toca “Asignarme”, el asistente sigue respondiendo y las dos voces se pisan. Para que se corra hay que marcar la conversación como Necesita humano, y [esa marca no es para siempre](/blog/whatsapp-ia-atencion-humana).
+Si una vendedora responde desde la bandeja o toca «Asignarme», el asistente puede seguir contestando. Para ocuparse personalmente de un cambio, tiene que elegir «Atender yo». Mirá [cuándo vuelve a responder el asistente](/blog/whatsapp-ia-atencion-humana).
 
-En una liquidación o la semana del Día de la Madre, si preferís que el equipo responda todo a mano, pasás el espacio a Modo CRM con un botón y volvés cuando quieras.
+Si durante una liquidación o la semana del Día de la Madre preferís que el equipo atienda todas las consultas a mano, pausá el asistente del espacio. Podés reactivarlo cuando termine la campaña.
 
-El número del local se conecta con la API oficial de Meta, sin cambiarlo. No lo uses para mandarle “llegó la colección” a toda tu lista, porque esos envíos aumentan el riesgo de restricción.
+Podés vincular el número del local por QR, con un código o, si está disponible para tu negocio, por la API oficial de Meta. Antes de mandar avisos como «llegó la colección», verificá quiénes aceptaron recibirlos. Los envíos que tus clientas no esperan aumentan el riesgo de restricción.

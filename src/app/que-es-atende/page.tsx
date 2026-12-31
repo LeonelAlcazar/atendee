@@ -208,7 +208,10 @@ export default function QueEsAtendePage() {
               {whatsappConnection} Tus clientes siguen escribiendo al mismo número.
             </p>
             <p className="mt-3 max-w-xl leading-relaxed text-muted">
-              Si usás la API oficial, Meta le cobra sus mensajes directamente a tu negocio.
+              Si usás la API oficial, Meta le cobra sus mensajes directamente a tu negocio.{' '}
+              <Link className={textLink} href="/preguntas-frecuentes#numero">
+                Cómo vincular WhatsApp con QR o código
+              </Link>
             </p>
           </div>
           <div className={sheet}>

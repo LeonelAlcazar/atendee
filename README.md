@@ -1,4 +1,12 @@
-# atende.com.ar
+# Atende · Turnos y pedidos por WhatsApp para PyMEs argentinas
+
+[Atende](https://www.atende.com.ar/) reserva turnos con la agenda configurada y registra pedidos en Google Sheets con permiso para anotar. Tu equipo supervisa las conversaciones desde la bandeja compartida. Vinculá tu WhatsApp con QR o código. Consultá la disponibilidad de la API oficial para tu número.
+
+- [Cómo dar turnos por WhatsApp](https://www.atende.com.ar/blog/como-dar-turnos-por-whatsapp). Si la agenda guarda el horario elegido, el cliente recibe «Listo, te reservé el jueves a las 16».
+- [Dos plantillas para registrar pedidos en Google Sheets](https://www.atende.com.ar/blog/pedidos-de-whatsapp-en-google-sheets). Probá con el catálogo y una hoja de pedidos de ejemplo.
+- [Preguntas frecuentes](https://www.atende.com.ar/preguntas-frecuentes) y [planes vigentes](https://www.atende.com.ar/precios).
+
+## Website development
 
 Marketing site and Markdown blog for Atende, the WhatsApp automation product for Argentine businesses. Connected to a business's agenda or systems, Atende books, quotes and records orders in the conversation, with the team supervising from a shared inbox.
 

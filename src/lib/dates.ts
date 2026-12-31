@@ -3,7 +3,7 @@
 const argentinaOffsetHours = 3;
 
 export function toSchemaDate(date: string) {
-  return `${date}T09:00:00-03:00`;
+  return `${date}T00:00:00-03:00`;
 }
 
 export function argentinaToday(now = new Date()) {

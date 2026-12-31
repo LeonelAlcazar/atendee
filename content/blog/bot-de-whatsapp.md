@@ -1,19 +1,10 @@
 ---
-title: 'Cómo elegir un bot de WhatsApp para reservar turnos o tomar pedidos'
-seoTitle: 'Bot de WhatsApp: qué es y cómo funciona con ejemplos'
-description: >-
-  Compará cómo un bot de WhatsApp reserva un turno, toma un pedido o calcula
-  una cuota. Mirá ejemplos de chats y qué conectar en tu negocio para cada tarea.
-summary: >-
-  Un bot de WhatsApp es un programa que atiende mensajes automáticamente:
-  responde, pide datos y deriva a una persona. Lo que más importa es si termina
-  la tarea. Uno que responde te explica cómo pedir turno; uno conectado a la
-  agenda del negocio lo reserva en la misma charla, y eso exige una conexión real
-  con ese sistema. Para elegir, definí qué tarea tiene que terminar, de dónde
-  sale cada dato y cuándo entra tu equipo. WhatsApp Business, la API y el QR son
-  cosas distintas: tener un bot no prueba una integración ni una conexión oficial.
+title: '¿Qué es un bot en WhatsApp y cómo reserva un turno?'
+seoTitle: 'Qué significa bot en WhatsApp y cómo funciona con ejemplos'
+description: 'Un bot en WhatsApp responde mensajes automáticamente. Mirá qué pasa cuando le pedís un turno, cómo registra pedidos y cuándo podés hablar con una persona.'
+summary: 'Un bot de WhatsApp es un programa que conversa por chat de forma automática. Algunos te muestran un menú. Otros usan inteligencia artificial para interpretar lo que escribís. Por ejemplo, si pedís un corte para el jueves, un bot conectado a la agenda puede ofrecerte horarios y reservar el que elijas. Sin acceso a la agenda, el equipo tiene que confirmar la reserva.'
 publishedAt: '2026-11-04'
-updatedAt: '2026-12-14'
+updatedAt: '2026-12-31'
 category: bot-de-whatsapp
 tags:
   - bot de WhatsApp
@@ -27,13 +18,11 @@ related:
   - bot-de-whatsapp-con-ia-para-ventas
   - agente-de-ia-para-whatsapp
 faq:
-  - q: ¿Qué es un bot de WhatsApp?
+  - q: ¿Qué significa que me atiende un bot en WhatsApp?
     a: >-
-      Es un programa que atiende mensajes de WhatsApp automáticamente según
-      reglas, opciones o instrucciones con IA. Puede informar, pedir datos y
-      derivar una consulta. Para terminar una tarea, como reservar un turno o
-      registrar un pedido, necesita una conexión con el sistema del negocio y
-      una confirmación de ese sistema.
+      Te está contestando un programa. Puede mostrarte opciones o interpretar lo que
+      escribís. Si querés hablar con alguien del negocio, probá con «Quiero hablar con
+      una persona» o elegí la opción de atención humana si aparece en el menú.
   - q: ¿Bot y chatbot de WhatsApp significan lo mismo?
     a: >-
       En atención comercial se usan para lo mismo: un asistente que conversa por
@@ -48,10 +37,9 @@ faq:
       aparece en la pestaña Herramientas, no lo tenés disponible.
   - q: ¿Un bot conectado por QR usa la API oficial de WhatsApp?
     a: >-
-      El QR por sí solo no te dice qué tecnología hay detrás, así que preguntalo.
-      Atende conecta tu número con la API oficial de Meta. Si tu empresa necesita
-      WhatsApp Business Platform, confirmá esa ruta con el proveedor antes de
-      contratar.
+      Depende de cómo se hizo la conexión. En Atende, el QR y el código vinculan un
+      dispositivo. Para usar la API oficial, buscá «Conectar con Meta» en los espacios
+      habilitados y consultá la disponibilidad para tu número.
   - q: ¿Un bot puede atender sin intervención humana?
     a: >-
       Puede responder mensajes de texto dentro del alcance configurado, a
@@ -75,11 +63,15 @@ sources:
     url: 'https://whatsappbusiness.com/es-la/policy/'
     checkedAt: '2026-11-06'
 ---
-Un **bot de WhatsApp** es un programa que atiende mensajes automáticamente: contesta preguntas, pide los datos que faltan y reconoce cuándo tiene que seguir una persona. Si además está conectado a los sistemas del negocio, puede reservar el turno o registrar el pedido ahí mismo, en la charla. “Chatbot de WhatsApp” nombra lo mismo, y ninguno de los dos nombres te dice si usa inteligencia artificial ni si puede tocar otro sistema.
+## Qué significa que te atienda un bot en WhatsApp
 
-Para entender cualquier propuesta, hacé una sola pregunta: ¿qué pasa cuando el cliente escribe “dale, el jueves a las 16”? Ahí se separan los bots que responden de los que terminan la tarea.
+Si pedís un turno y te contestan «Elegí 1 para reservar o 2 para cambiar el horario», estás viendo un menú automático. Otro bot puede entender «¿Me hacés un lugar el jueves después de las cuatro?» sin pedirte que escribas un número. En ambos casos, fijate en la respuesta final.
 
-## Un bot que responde y un bot que termina la tarea
+**«Recibimos tu solicitud»** significa que todavía falta la confirmación. **«Te reservé el jueves a las 16:30 en la sede Centro»** indica que te asignaron un horario. Si te quedan dudas, pedí que te confirmen qué día y a qué hora figurás en la agenda. Si necesitás ayuda con una excepción, probá escribir «Quiero hablar con una persona».
+
+En un negocio que usa Atende, el equipo puede abrir ese chat y tocar **Atender yo**. Así pausa las respuestas del asistente para seguir la conversación. [Cómo pasar del bot a una persona](/blog/whatsapp-ia-atencion-humana).
+
+## Qué puede hacer un bot con la agenda o el stock del negocio
 
 Es el mismo pedido, atendido de dos maneras:
 
@@ -106,7 +98,7 @@ Así se ve el final de la tarea cuando la conexión existe:
 
 Con [Turnos de Atende](/servicios/turnos-whatsapp), configurás los servicios, la duración y los horarios de cada profesional. Tu equipo puede abrir la agenda y verificar que el jueves a las 16 quedó ocupado. Si usás otro sistema, primero hay que conectarlo. Hasta entonces, el asistente reúne los datos y tu equipo confirma.
 
-Para [tomar pedidos por WhatsApp](/servicios/ventas-whatsapp), probá con «Guardame dos remeras negras en M». Con Google Sheets conectado y permiso para anotar, Atende puede registrar el pedido en una fila y contestar «Listo, anoté dos remeras negras talle M». Abrí la planilla y verificá que coincidan el color, el talle y la cantidad.
+Para [tomar pedidos por WhatsApp](/servicios/ventas-whatsapp), probá con «Guardame dos remeras negras en M». Con Google Sheets conectado y permiso para anotar, Atende puede registrar el pedido en una fila y contestar «Listo, anoté dos remeras negras talle M». Abrí la planilla y verificá que coincidan el color, el talle y la cantidad. Podés empezar con [dos plantillas de catálogo y pedidos para Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets).
 
 Si querés ver acción por acción qué necesita cada una, seguí con [qué puede hacer un agente de IA en WhatsApp](/blog/agente-de-ia-para-whatsapp).
 
@@ -145,9 +137,11 @@ Un menú puede servir para elegir una sucursal sin una conversación larga. Para
 
 Meta también tiene **Meta Business Agent**, un agente con IA dentro de la app. Su página habla de [empresas elegibles en mercados seleccionados](https://whatsappbusiness.com/es-la/products/business-app-ai-agent/), y su ayuda dice que hoy está [solo en algunos países y para empresas seleccionadas](https://faq.whatsapp.com/1153795669452207), con lista de espera. Si no te aparece en la pestaña Herramientas, todavía no lo tenés. Lo detallamos en [el agente de IA de WhatsApp Business](/blog/agente-ia-whatsapp-business-meta).
 
-**WhatsApp Business Platform** ofrece APIs para conectar software con la mensajería comercial. Se implementa directamente o con un proveedor. Es una vía de integración: el alcance del bot y la atención del equipo dependen de lo que se construya o se contrate. Por esa vía Meta cobra por mensaje entregado, y los números están en [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp). [Descripción oficial de Business Platform](https://whatsappbusiness.com/products/business-platform/).
+**WhatsApp Business Platform** ofrece APIs para conectar software con la mensajería comercial. Se implementa directamente o con un proveedor. Es una vía de integración: el alcance del bot y la atención del equipo dependen de lo que se construya o se contrate. Revisá los posibles cargos de Meta por separado en [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp). [Descripción oficial de Business Platform](https://whatsappbusiness.com/products/business-platform/).
 
-**El QR es un mecanismo de vinculación.** Mirándolo no podés saber qué tecnología usa un proveedor, así que preguntalo. Atende conecta tu número con la API oficial de Meta: corren las tarifas por mensaje, que Meta le cobra directo a tu negocio, y fuera de la ventana de 24 horas van [las plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). Si otra herramienta vincula el número por QR, desde dispositivos vinculados, el número sigue como está y, según nuestra lectura, esas tarifas no corren. Por ninguna ruta te pueden prometer que WhatsApp no va a restringir un número.
+**En Atende podés vincular WhatsApp con QR o código.** Usá un QR si tenés el panel abierto en otra pantalla, o pedí un código si estás en el mismo celular. En ambos casos Atende aparece en Dispositivos vinculados. Acá tenés [los pasos para cada opción](/preguntas-frecuentes#numero).
+
+En los espacios habilitados, **Conectar con Meta** usa la API oficial. Consultá si está disponible para tu número. En esa modalidad Meta le cobra sus mensajes al negocio y fuera de la ventana de atención se usan [plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). WhatsApp puede restringir un número con cualquiera de las modalidades.
 
 También conviene confirmar qué pasa con el número, con las herramientas que ya lo usan y con el historial previo. No des por hecha una migración completa porque se haya podido establecer la conexión.
 
@@ -160,8 +154,8 @@ Un buen primer uso tiene información disponible y un siguiente paso reconocible
 | Responder mensajes de texto a cualquier hora | Incluido en los planes con IA |
 | Derivar a una persona y cerrar la conversación | Incluido en los planes con IA |
 | Enviar fotos y videos de tu biblioteca | Incluido en los planes con IA |
-| Reservar, reprogramar o cancelar turnos | A pedido, conectado a tu agenda |
-| Registrar pedidos y consultar stock o precios | A pedido, conectado a tu sistema |
+| Reservar, reprogramar o cancelar turnos | Con Turnos activo, servicios y horarios configurados. Otras agendas requieren una conexión a pedido |
+| Registrar pedidos y consultar stock o precios | Con Google Sheets conectado, podés consultar el catálogo. Para anotar pedidos necesitás permiso de escritura. Otros sistemas se conectan a pedido |
 | Cotizar y calcular financiación | A pedido, conectado a tu sistema |
 | Enviar avisos periódicos o por un cambio de estado | Tu equipo programa los periódicos desde Contactos. El aviso por un cambio en tu sistema requiere una integración a pedido |
 

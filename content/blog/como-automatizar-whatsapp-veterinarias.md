@@ -11,7 +11,7 @@ summary: >-
   equipo confirma. Síntomas, dosis y fotos de heridas quedan afuera: las
   urgencias necesitan un teléfono de guardia escrito de antemano.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: salud
 sector: Veterinarias
 tags:
@@ -88,7 +88,7 @@ La conexión con tu agenda se arma a pedido para tu veterinaria, y el asistente 
 
 ## Urgencias: el teléfono de guardia va escrito, no en la bandeja
 
-Un perro atropellado, una intoxicación o un parto complicado no pueden esperar a que alguien abra la bandeja. El asistente responde de noche, mientras el servicio y tu WhatsApp estén conectados, pero cuando deriva, el chat queda en "Necesita humano" y nadie recibe un aviso especial. A la noche esa marca no llega a ningún veterinario.
+Ante una urgencia, indicá cómo comunicarse con la guardia veterinaria. El asistente puede derivar la consulta y marcarla como «Necesita atención», pero eso no garantiza que un profesional esté mirando la bandeja a esa hora.
 
 Decidí esto antes de vincular el número:
 
@@ -98,7 +98,7 @@ Decidí esto antes de vincular el número:
 
 Si llega una foto de una herida, queda en la bandeja para el equipo. El asistente recibe el texto que la acompaña y puede indicar el teléfono de guardia que configuraste. Las palabras de una nota de voz transcripta tampoco habilitan al asistente a evaluar una urgencia. Publicá el teléfono de guardia en el perfil del negocio.
 
-Un posoperatorio que el veterinario sigue por este número va en "Necesita humano", porque responderle al dueño no frena al asistente. Y esa marca no llega al control del día siguiente: con 12 horas sin mensajes del dueño el chat se cierra, y su próxima pregunta la toma el asistente.
+Si el veterinario necesita seguir una conversación personalmente, puede tocar «Atender yo». Contestarle al dueño deja activo al asistente. Si el chat se cerró por inactividad, revisá el estado cuando llegue la próxima consulta.
 
 ## ¿Cuándo le toca la antirrábica? Vacunas y libreta sanitaria
 

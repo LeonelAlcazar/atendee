@@ -12,7 +12,7 @@ summary: >-
   el lugar en la clase quede reservado en tu agenda. Atende hace eso conectado a tu
   sistema, con la conexión armada a pedido, en WhatsApp.
 publishedAt: '2026-09-10'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - Wati
@@ -37,11 +37,10 @@ faq:
       cuestan US$ 20 cada 1.000. Sus páginas no coinciden en cuánto duran.
   - q: ¿Atende cobra por crédito?
     a: >-
-      Un crédito es una respuesta del asistente, y varios mensajes seguidos del
-      contacto cuentan como una sola. Si se terminan el plan y los créditos, el
-      asistente deja de responder; antes, la app te avisa cuando quedan pocas
-      respuestas. Los planes vigentes están en
-      la página de precios, sin crear una cuenta.
+      Los planes con IA se miden en respuestas del asistente. Cuando se agota
+      el cupo mensual, cada respuesta consume un crédito adicional si tenés saldo.
+      Si se agotan ambos, el asistente deja de responder. Consultá los planes
+      vigentes en la página de precios sin crear una cuenta.
   - q: ¿Atende sirve si necesito la API oficial?
     a: >-
       La API oficial de Meta está disponible en espacios habilitados de Atende.
@@ -99,7 +98,7 @@ Una cuenta de ejemplo, con supuestos nuestros. Si anotar a alguien en una clase 
 
 Los créditos extra salen US$ 20 cada 1.000. Hay una diferencia entre sus páginas: la de Astra dice que valen 3 meses y [su centro de ayuda](https://support.wati.io/en/articles/14076302-how-does-credits-rollover-and-credit-consumption-work-in-astra) dice que vencen a 1 mes. La ayuda aclara que los créditos del plan pasan al mes siguiente hasta un tope de dos veces lo mensual. Pedí esto por escrito.
 
-En Atende la unidad es otra: un crédito es una respuesta del asistente, y si el contacto manda tres mensajes seguidos cuentan como una sola. Tiene una contra que tenés que saber: cuando se terminan el plan y los créditos, el asistente deja de responder y no hay aviso.
+En Atende contás las respuestas del asistente. Si la socia manda tres mensajes seguidos y el asistente los contesta juntos, consumís una respuesta. Cuando se agotan las respuestas del plan y los créditos, el asistente deja de responder.
 
 ## Wati precios: dos tablas que no coinciden
 
@@ -132,13 +131,13 @@ Los planes vigentes están en la [página de precios](/precios), sin crear una c
 
 | Criterio | Wati | Atende |
 | --- | --- | --- |
-| Conexión con WhatsApp | API oficial, BSP | QR o código. API oficial de Meta en espacios habilitados |
-| Quién arma el agente | Tu equipo, sin código | Vos cargás el contexto y nosotros armamos la conexión |
+| Conexión con WhatsApp | API oficial, BSP | QR o código como dispositivo vinculado. API oficial de Meta según disponibilidad para tu espacio y tu número |
+| Quién arma el agente | Tu equipo, sin código | Atende prepara las instrucciones con lo que le contás y vos las revisás |
 | Unidad de cobro de la IA | Créditos por respuesta y acción | Respuestas del asistente |
-| Campañas con plantillas | Sí | No |
+| Campañas con plantillas | Sí | Con la API oficial, Meta debe aprobar la plantilla del mensaje recurrente |
 | Canales | WhatsApp, Instagram, Messenger, TikTok, web | Solo WhatsApp |
 | Voz | Agente de voz | No |
-| Integraciones | Más de 100 listadas | Cada conexión se hace para tu negocio |
+| Integraciones | Más de 100 listadas | Turnos y Google Sheets desde el panel. Otras conexiones a pedido |
 
 ## Cuándo Wati encaja mejor
 
@@ -165,6 +164,6 @@ Conectado a tu agenda, Atende reserva el lugar. Esa conexión se arma a pedido p
 
 ## Lo que Atende no te da
 
-En Atende podés programar textos por contacto o etiqueta. Un aviso por un evento del negocio, como un pedido listo, necesita que tu sistema lo dispare mediante una integración a pedido. Los archivos entrantes se revisan en la bandeja. Si vas a escribir primero, considerá las [condiciones de WhatsApp](https://whatsappbusiness.com/es-la/policy/) y el permiso para ese aviso.
+En Atende podés programar mensajes por contacto, etiqueta o filtro de una planilla de Google Sheets. Para [reservar turnos individuales](/servicios/turnos-whatsapp) podés configurar servicios y horarios en Atende. Si necesitás manejar cupos por clase, consultá cómo conectar la agenda del gimnasio. Un aviso por un evento del negocio, como un pedido listo, necesita que tu sistema lo dispare mediante una integración a pedido. Los archivos entrantes se revisan en la bandeja. Si vas a escribir primero, considerá las [condiciones de WhatsApp](https://whatsappbusiness.com/es-la/policy/) y el permiso para ese aviso.
 
-Vinculás tu número de WhatsApp desde el panel de Atende con QR o código. Si necesitás la API oficial de Meta, consultá si está disponible para tu espacio y qué requisitos tiene tu número. Si hoy está en la API de Wati, [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que no se puede usar en la app hasta darlo de baja de esa API. Preguntá primero cómo hacerlo. Ese paso no lo probamos con cada proveedor y cómo mudar el número lo vemos con vos en una [demo](/demo). Si querés comprobar la entrega por WhatsApp, probá desde otro número con el asistente activo y saldo de respuestas. Tu equipo puede continuar el chat en “Necesita humano”.
+Antes de mover tu número, revisá si aparece «Conectar con Meta» en la pantalla WhatsApp de Atende y confirmá los requisitos para tu línea. Si hoy está en la API de Wati, [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que no se puede usar en la app hasta darlo de baja de esa API. Preguntá primero cómo hacerlo. Ese paso no lo probamos con cada proveedor y cómo mudar el número lo vemos con vos en una [demo](/demo). Si querés comprobar la entrega por WhatsApp, probá desde otro número con el asistente activo y saldo de respuestas. Si querés que siga alguien del equipo, tocá «Atender yo» para pausar al asistente en ese chat.

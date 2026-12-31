@@ -4,7 +4,7 @@ seoTitle: 'Alternativa al agente de Meta para reservar turnos por WhatsApp'
 description: 'Cómo comparar Meta Business Agent y Atende para una peluquería. Probá dos pedidos para la misma hora y una reprogramación en la agenda del salón.'
 summary: 'Si en WhatsApp Business aparece la opción de reservar citas, probá primero el calendario de Meta con dos personas que pidan el mismo horario. Si necesitás respetar la agenda por profesional, la duración del servicio o un bloqueo de recepción, probá esas reglas con el sistema que ya usás. La señal para elegir es que tanto la confirmación en el chat como el cambio de hora coincidan con la agenda.'
 publishedAt: '2026-11-20'
-updatedAt: '2026-11-20'
+updatedAt: '2026-12-31'
 category: belleza-y-bienestar
 sector: Peluquerías
 tags: [Meta Business Agent, turnos por WhatsApp, agenda de peluquería]
@@ -58,4 +58,4 @@ Antes de seguir, abrí la agenda y verificá que el turno de las 11 siga libre. 
 >
 > **Asistente:** Listo, tu corte con Juli quedó para el sábado a las 11. Las 10 quedaron libres.
 
-Repetí el pedido con las 11 bloqueadas por recepción. En ese caso, la clienta tendría que conservar el turno original hasta elegir otro disponible. Si hace falta resolverlo entre personas, el equipo marca **Necesita humano** en Atende y sigue la charla. Sin una agenda conectada, el asistente recoge la preferencia y recepción verifica, registra y confirma el cambio. [Qué tareas requieren una integración](/integraciones).
+Repetí el pedido con las 11 bloqueadas por recepción. La clienta debería conservar el turno original hasta elegir otro disponible. Si necesita ayuda, alguien del equipo puede tocar **Atender yo** en Atende para seguir la charla. Sin una agenda conectada, el asistente recoge la preferencia y recepción verifica, registra y confirma el cambio. [Qué tareas requieren una integración](/integraciones).

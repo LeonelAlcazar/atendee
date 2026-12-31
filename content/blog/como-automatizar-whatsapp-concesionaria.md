@@ -12,7 +12,7 @@ summary: >-
   un crédito siguen en manos de personas. Sin conexión, el asistente junta los
   datos y el vendedor confirma.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: automotor
 sector: Concesionarias de autos
 tags:
@@ -121,7 +121,7 @@ Cada vendedor entra con su usuario a la misma bandeja. Cada espacio tiene un nú
 - **Repartí con Responsable y filtrá por etiqueta:** usado, plan, toma, 0 km.
 - **Buscá por contacto o teléfono.** El buscador no mira adentro de los mensajes: una patente o “Cronos” no te van a dar resultados.
 - **Las Notas internas son del equipo.** El asistente no las lee, así que si un vendedor acordó algo, el asistente no se entera.
-- **Para sacar al asistente de un chat, marcalo como Necesita humano.** Responder o asignarte no alcanza. En una negociación que dura días, tené en cuenta que el chat se cierra solo a las 12 horas del último mensaje del cliente, y cuando vuelve a escribir atiende de nuevo el asistente.
-- **Revisá los pendientes.** Cuando el asistente deriva, la conversación queda marcada y nadie recibe un llamado.
+- **Para seguir una negociación, tocá «Atender yo».** Si solo te asignás el chat o respondés, el asistente sigue activo. Cuando el cliente retome la negociación, revisá el estado de la conversación. Si se había cerrado por inactividad, el asistente puede volver a responder.
+- **Revisá los pendientes.** Filtrá los chats por «Necesita atención» para ubicar las consultas que el asistente derivó a ventas.
 
 Para comparar con otros rubros parecidos, mirá [concesionarias e inmobiliarias](/casos-de-uso/concesionarias-e-inmobiliarias). Cómo se cierra una venta en el chat está en [ventas y pedidos por WhatsApp](/servicios/ventas-whatsapp).

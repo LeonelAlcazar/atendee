@@ -13,7 +13,7 @@ summary: >-
   y cambios, junta número de pedido y motivo, y tu equipo resuelve desde la
   bandeja.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: comercio
 sector: Tiendas online
 tags:
@@ -129,8 +129,8 @@ En los picos de venta es cuando más rinde el asistente y también cuando más s
 
 ## La primera semana, antes de conectar nada
 
-Configurá qué vendés y cómo son tus envíos y cambios. Invitá a quien atiende posventa. El número se conecta con la API oficial de Meta, desde el panel. Con el asistente activo y respuestas disponibles, probá desde otro número un pedido sin referencia, una devolución y una pregunta que tu política no cubra.
+Configurá qué vendés y cómo son tus envíos y cambios. Invitá a quien atiende posventa. En la pantalla WhatsApp podés usar un código, escanear el QR o elegir la API oficial de Meta si está habilitada. Con el asistente activo y respuestas disponibles, probá desde otro número un pedido sin referencia, una devolución y una pregunta que tu política no cubra.
 
-Con unos días de chats vas a ver qué pesa más. Si es “dónde está mi pedido”, la primera conexión es la consulta de estado; si son cambios, el registro del cambio. Tu equipo sigue encima: ve toda la conversación en la bandeja y, para seguir con un cliente, marca el chat como Necesita humano, porque contestar o tocar “Asignarme” no frena al asistente.
+Con unos días de chats vas a ver qué pesa más. Si predomina «dónde está mi pedido», empezá por conectar la consulta de estado. Si son los cambios, priorizá el registro de la devolución. Desde la bandeja, posventa puede tocar «Atender yo» para resolver un caso. El asistente sigue activo si la persona solo responde o se asigna la conversación.
 
 [Registrar pedidos y consultar stock](/servicios/ventas-whatsapp) sigue la misma lógica en cualquier comercio, y en [comercios y distribuidoras](/casos-de-uso/comercios-y-distribuidoras) ves cómo se aplica por rubro. Si vendés ropa, seguí con la [guía para tiendas de ropa](/blog/como-automatizar-whatsapp-indumentaria).

@@ -12,7 +12,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: '¿Tengo que cambiar de número?',
-    a: 'Podés usar tu número de WhatsApp Business si cumple los requisitos de conexión. Antes de contratar, consultanos por tu número y las opciones disponibles en tu espacio.',
+    a: 'Podés vincular el WhatsApp de tu negocio con un QR desde otra pantalla o con un código desde el mismo celular. En espacios habilitados también está «Conectar con Meta» para usar la API oficial. Consultanos por tu número antes de contratar.',
   },
   {
     q: '¿Cómo hace Atende para reservar un turno o tomar un pedido?',

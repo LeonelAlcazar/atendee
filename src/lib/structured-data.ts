@@ -14,13 +14,9 @@ export function serializeJsonLd(data: unknown): string {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
-// Connected actions go first (Rule 1) and keep their "a pedido" label, so the
-// schema never reads as an action that works without a connection.
+// Keep the same order and requirements as the visible status table.
 export function softwareFeatureList() {
-  return [
-    ...actionStatus.filter((row) => row.status === 'on-request'),
-    ...actionStatus.filter((row) => row.status === 'included'),
-  ].map((row) => `${row.action} (${row.label})`);
+  return actionStatus.map((row) => `${row.action} (${row.label})`);
 }
 
 export function entityGraph() {
@@ -71,6 +67,8 @@ export function entityGraph() {
         name: site.name,
         url: `${site.url}/`,
         applicationCategory: 'BusinessApplication',
+        inLanguage: 'es-AR',
+        sameAs: site.softwareProfiles,
         operatingSystem: 'Web',
         provider: { '@id': organizationId },
         description: site.description,

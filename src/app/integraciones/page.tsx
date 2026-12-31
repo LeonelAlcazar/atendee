@@ -98,6 +98,13 @@ export default function IntegracionesPage() {
             tu negocio ya la lleva.
           </p>
           <FactRows rows={connectionRows} className="mt-8 md:mt-12" />
+          <p className="mt-6 max-w-2xl leading-relaxed text-muted">
+            ¿Ya trabajás con Google Sheets?{' '}
+            <Link href="/blog/pedidos-de-whatsapp-en-google-sheets" className={inlineLink}>
+              Descargá las plantillas de catálogo y pedidos
+            </Link>{' '}
+            y probá cómo registrar una compra en una fila.
+          </p>
         </div>
       </section>
 

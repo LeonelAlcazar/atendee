@@ -2,9 +2,9 @@
 title: 'Cómo cambiar de agente en WhatsApp Business y conservar el número de tu negocio'
 seoTitle: 'Cambiar de agente en WhatsApp Business sin cambiar de número'
 description: 'Prepará el cambio de Meta Business Agent a otro asistente con tu número habitual. Cómo cubrir los chats abiertos, probar la primera reserva y volver a atender a mano.'
-summary: 'Si usás la app WhatsApp Business, podés conectar a Atende, con la API oficial de Meta, el número con el que ya te escriben. Dejá a una persona a cargo de los chats pendientes, desactivá el agente anterior y probá el nuevo desde otro teléfono. Verificá tanto la respuesta recibida como la reserva en la agenda. Si algo falla, pausá el asistente nuevo y seguí atendiendo a mano.'
+summary: 'Para seguir tomando reservas con tu número de WhatsApp Business, revisá primero cómo podés vincularlo a Atende. Dejá a una persona a cargo de los chats pendientes, desactivá el agente anterior y probá el nuevo desde otro teléfono. Verificá la respuesta recibida y la reserva en la agenda. Si algo falla, pausá el asistente nuevo y seguí atendiendo a mano.'
 publishedAt: '2026-11-20'
-updatedAt: '2026-11-20'
+updatedAt: '2026-12-31'
 category: guias
 tags: [Meta Business Agent, cambiar de agente, WhatsApp Business, mismo número]
 salesIntro:
@@ -23,7 +23,7 @@ faq:
   - q: '¿Conservar el número carga el historial anterior en la bandeja nueva?'
     a: 'Son dos cosas distintas. Antes del cambio, ubicá en la app los chats abiertos y anotá qué le prometiste a cada persona. Comprobá por separado desde qué momento ves mensajes en la bandeja nueva.'
   - q: '¿Cómo vuelvo a la atención manual si falla la prueba?'
-    a: 'En Atende, pausá el asistente del espacio para que tu equipo atienda los chats nuevos. Para tomar una única conversación, marcala como Necesita humano. Revisá la agenda antes de volver a cargar una reserva dudosa.'
+    a: 'En Atende, pausá el asistente del espacio para que tu equipo atienda los chats a mano. Para tomar una única conversación, abrila y tocá «Atender yo». Revisá la agenda antes de volver a cargar una reserva dudosa.'
 sources:
   - title: 'Ayuda de WhatsApp sobre dispositivos vinculados y el agente de Meta'
     url: 'https://faq.whatsapp.com/291930066973116'
@@ -37,13 +37,13 @@ sources:
 
 Pensá en el WhatsApp de un restaurante a las siete de la tarde. Una pareja ya tiene mesa confirmada. Un grupo preguntó por el patio y todavía espera respuesta. Una tercera persona quiere mover una reserva. A quien cubra el cambio le alcanza una lista corta con el chat, lo acordado y el próximo paso. Las reservas confirmadas se revisan en el libro del salón para evitar cargarlas dos veces.
 
-Esta guía parte de un número que manejás desde la app WhatsApp Business del celular. Ese número se conecta a Atende con la API oficial de Meta, desde el panel. Meta no acepta números nuevos o con poca actividad, y conviene tener la app actualizada.
+Esta guía parte de un número que manejás desde la app WhatsApp Business del celular. En Atende podés vincularlo con QR o código. Si tenés habilitada la opción «Conectar con Meta», también podés usar la API oficial. Revisá la disponibilidad para tu línea antes del cambio.
 
 ## Cómo pasar de un agente al otro en la app
 
 1. **Prepará el reemplazo.** Definí el horario de cocina, las reglas del salón y qué reservas toma una persona. Si vas a confirmar mesas por chat, prepará la conexión con el sistema de reservas. Sin ella, el asistente reúne día, hora y cantidad de comensales, y tu equipo confirma.
 2. **Dejá a una persona atendiendo durante el cambio.** Desde el celular, revisá qué hace el agente de Meta en los chats abiertos. La pausa general afecta los chats nuevos. Si decidiste retirarlo del número, usá la opción de eliminar el agente y guardá antes las instrucciones del negocio que necesitarías para configurarlo otra vez. [Cómo desactivar Meta Business Agent](/blog/como-desactivar-meta-business-agent)
-3. **Conectá el número.** En la pantalla WhatsApp del espacio correcto en Atende, tocá Conectar con Meta y seguí sus pasos. Revisá en el panel que la conexión figure activa. Hacé el primer ensayo cuando haya alguien mirando la bandeja.
+3. **Conectá el número.** En la pantalla WhatsApp de tu espacio, seguí los pasos de la opción que elegiste. Revisá que la conexión figure activa. Hacé el primer ensayo cuando haya alguien mirando la bandeja.
 
 ## Una reserva de prueba que puedas verificar
 
@@ -55,7 +55,7 @@ Desde otro teléfono del equipo, pedí una mesa en un horario que el salón haya
 >
 > Asistente — Listo, Inés. Quedó reservada la mesa para cuatro el jueves a las 21.
 
-Probá también una excepción, por ejemplo un pedido para cerrar el salón entero. En la bandeja de Atende, quien toma esa consulta puede marcar **Necesita humano** y seguir personalmente.
+Probá también una excepción, como un pedido para cerrar el salón entero. Quien toma esa consulta puede tocar **Atender yo** en la bandeja de Atende y seguir personalmente.
 
 ## Qué hacer si llegan dos respuestas o la mesa no figura
 

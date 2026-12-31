@@ -11,7 +11,7 @@ summary: >-
   puede abrir la foto del remito en la bandeja y revisar el caso antes de
   comprometer una entrega.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: industria-y-logistica
 sector: Empresas de logística y transporte
 tags:
@@ -98,7 +98,7 @@ Un reclamo necesita una persona, pero llega mejor armado si antes alguien juntó
 
 Si llega una foto de la caja rota, del remito o un video del pallet, tu equipo puede revisarlo desde la bandeja. El asistente pide el número de guía para ubicar el reclamo y deriva el chat a operaciones. La evaluación del daño y la interpretación de las condiciones quedan con una persona.
 
-La derivación pone el chat en Necesita humano y no alerta a nadie: alguien de operaciones tiene que mirar la bandeja. Un reclamo de la noche, además, se cierra solo a las 12 horas de lo último que escribió el contacto, así que la [revisión de pendientes de cada mañana](/blog/atencion-comercial-whatsapp-24-7) tiene que incluir Finalizadas.
+El equipo de operaciones puede filtrar los chats por «Necesita atención» para encontrar los reclamos derivados. En la [revisión de cada mañana](/blog/atencion-comercial-whatsapp-24-7), incluí las conversaciones finalizadas. Un reclamo de la noche puede haberse cerrado por inactividad.
 
 ## Choferes, grupos y ubicaciones: lo que queda afuera
 
@@ -110,7 +110,7 @@ Los grupos de WhatsApp no llegan a Atende, así que la coordinación con fletero
 
 "Tu envío salió a reparto" parece el mensaje más natural del rubro, pero Atende no escribe primero por su cuenta. Esos avisos se arman a pedido para tu empresa, leyendo los estados de tu sistema.
 
-Pensá el volumen antes de pedirlo. La línea va por la API oficial de Meta: pasadas 24 horas desde el último mensaje del destinatario, Meta solo deja escribirle con una plantilla aprobada, y se la cobra a tu empresa. Y un aviso por cada guía a personas que no lo pidieron es justo el tipo de envío que puede terminar en una restricción del número. Si lo armás, que sea para quienes lo solicitaron y con pocos envíos por tanda. Cómo armarlo a ese volumen lo vemos con vos en la [demo](/demo). Mientras tanto, el destinatario que pregunta recibe el estado, y eso ya le saca consultas a operaciones.
+Revisá qué conexión usás antes de planificar los avisos de entrega. Atende permite vincular el número por QR o código. Si trabajás con la API oficial de Meta, una vez pasadas 24 horas desde el último mensaje del destinatario, necesitás una plantilla aprobada y Meta cobra el envío. Limitá los avisos a quienes los pidieron. En la [demo](/demo) podemos revisar el volumen de guías y cuándo conviene avisar.
 
 ## Por dónde arrancar en una empresa de transporte
 
@@ -118,4 +118,4 @@ Elegí un frente. Si tu problema es el seguimiento, la conexión con el sistema 
 
 Desde que conectás el número atiende a todos, choferes incluidos. Antes, ensayalo en el chat de prueba con una guía que no exista y un “¿me llega hoy?”.
 
-Pensá también el consumo. El seguimiento mueve mucho volumen y cada respuesta del asistente descuenta de tu plan. Si se agotan las respuestas y los créditos, deja de contestar y no hay aviso, y la pantalla Plan muestra los créditos disponibles, no lo que te queda del mes.
+Cada respuesta del asistente consume parte del cupo del plan. Si quedan pocas respuestas y ya no tenés créditos extra, el panel te muestra un aviso con el asistente activo. Cuando se agotan ambas cosas, el asistente deja de contestar. Revisá el saldo en Suscripción antes de una semana de mucho reparto.

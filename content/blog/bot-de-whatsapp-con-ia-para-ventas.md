@@ -9,11 +9,11 @@ summary: >-
   sistema, consulta stock, calcula cuotas y registra al interesado; sin conexión,
   reúne producto, cantidad y zona para que el vendedor arranque con la consulta
   lista. Definí qué datos cambian la propuesta, preguntá solo lo que falta y
-  dejá claro qué queda por confirmar. Para que el vendedor siga sin pisarse con
-  el asistente, tiene que marcar el chat como “Necesita humano”: responder no
-  alcanza. Los seguimientos automáticos se arman a pedido.
+  dejá claro qué queda por confirmar. Para seguir personalmente la consulta,
+  el vendedor toca «Atender yo» en la bandeja de Atende. El equipo decide
+  cuándo retomar los presupuestos que quedaron pendientes.
 publishedAt: '2026-11-04'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: bot-de-whatsapp
 tags:
   - bot de WhatsApp
@@ -157,11 +157,11 @@ La [guía de cotizaciones por WhatsApp](/blog/cotizaciones-por-whatsapp-automati
 
 ## Cómo pasa el chat al vendedor sin que se pisen
 
-Acá es donde más se rompe la venta. Un vendedor contesta desde la bandeja, el cliente responde, y el que contesta es el asistente, que no sabe qué le prometieron. En Atende, **responder o tocar “Asignarme” no frena al asistente**. Lo frena marcar el chat como “Necesita humano”.
+Si el vendedor responde desde la bandeja, el asistente puede volver a contestar cuando escriba el cliente. En Atende, **«Asignarme» indica quién sigue la venta**. Para pausar las respuestas automáticas en esa conversación, elegí «Atender yo».
 
 El orden que funciona:
 
-1. Abrí el chat y marcalo “Necesita humano”.
+1. Abrí la consulta y tocá «Atender yo».
 2. Tocá “Asignarme”, así el resto del equipo sabe que es tuyo.
 3. Leé el historial con la lista de abajo.
 4. Contestá desde donde quedó la charla: “Vi que buscás ocho sillas para puestos de trabajo y querés verlas. Estoy revisando opciones para fin de mes”.
@@ -175,7 +175,7 @@ El orden que funciona:
 | Compromiso comunicado | Qué se dijo que iba a confirmar el equipo y en qué horario. |
 | Próxima acción | Responder, preparar la propuesta o pedir una aclaración concreta. |
 
-Un cuidado más: la pausa no es eterna. El chat se cierra solo 12 horas después del último mensaje del cliente, los mensajes del vendedor no cuentan, y si el cliente vuelve a escribir contesta el asistente. Por eso el vendedor tiene que mirar también “Finalizadas”. La explicación completa está en [cómo pausar el bot y tomar el chat](/blog/whatsapp-ia-atencion-humana). Si el problema es lo que se acumula a la noche, seguí con la [atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
+Si el chat se cierra por inactividad y el cliente vuelve a escribir, el asistente puede retomar la conversación. Por eso conviene que el vendedor revise también los chats con estado «Finalizada». Mirá [cómo pausar el bot y tomar el chat](/blog/whatsapp-ia-atencion-humana) o [cómo organizar la atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
 
 ## Qué pasa con el seguimiento
 

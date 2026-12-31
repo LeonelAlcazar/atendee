@@ -2,13 +2,13 @@
 title: 'Consultá stock y registrá pedidos por WhatsApp en tu distribuidora'
 seoTitle: 'Stock y pedidos por WhatsApp para distribuidores'
 description: 'Cómo consultar stock al tomar pedidos por WhatsApp: cajas y unidades, faltantes, sustituciones y qué verificar antes de registrar una compra mayorista.'
-summary: 'Para tomar un pedido con stock vigente, identificá producto, presentación, cantidad y depósito, consultá disponibilidad y confirmá con el comercio cualquier cambio. Con una integración de stock y pedidos armada a pedido, Atende consulta y registra en tu sistema bajo supervisión. Una consulta de stock no reserva mercadería. Sin esa conexión, reúne la solicitud y tu equipo verifica y confirma.'
+summary: 'Para tomar un pedido con stock vigente, identificá producto, presentación, cantidad y depósito. Consultá disponibilidad y confirmá con el comercio cualquier cambio. Atende puede consultar un catálogo en Google Sheets y anotar el pedido en otra hoja con permiso de escritura. Para registrar la compra en tu sistema de gestión, armamos la conexión a medida. Consultar stock no reserva mercadería.'
 salesIntro:
   - 'Conectado a tu stock y pedidos, Atende consulta disponibilidad y registra la compra por WhatsApp.'
-  - 'Armamos esa integración a pedido para que tus vendedores no vuelvan a cargar cada renglón.'
+  - 'Podés conectar Google Sheets desde el panel o pedir una integración a medida con tu sistema de gestión.'
   - 'Tu equipo supervisa y resuelve los faltantes que necesitan una decisión comercial.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'stock', 'distribuidores', 'pedidos mayoristas']
 related:
@@ -32,6 +32,8 @@ La consulta de stock por WhatsApp tiene que usar el mismo producto y la misma un
 ## Una cantidad sin presentación todavía no alcanza
 
 Prepará el catálogo para distinguir código, variante, contenido del envase y unidad de venta. Un bidón de cinco litros no equivale a una caja con cuatro bidones. También necesitás saber si el inventario disponible corresponde al depósito que atiende al comercio.
+
+Si llevás las existencias en Google Sheets, [descargá el catálogo de ejemplo y la planilla de pedidos](/blog/pedidos-de-whatsapp-en-google-sheets). La columna «Stock en paquetes» sirve si vendés paquetes enteros. Si tu unidad de venta es la caja, cambiá el encabezado a «Stock en cajas» y revisá las cantidades antes de conectar la hoja. Tu equipo tiene que descontar la mercadería que separa para cada compra.
 
 | Dato | Ejemplo ilustrativo | Qué evita |
 | --- | --- | --- |

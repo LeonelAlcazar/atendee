@@ -3,12 +3,12 @@ title: 'Tomá pedidos mayoristas por WhatsApp con una plantilla de cajas, unidad
 seoTitle: 'Plantilla de pedidos mayoristas por WhatsApp'
 description: 'Copiá una plantilla para pedidos mayoristas por WhatsApp: comercio, sucursal, códigos, presentaciones y cantidades. Incluye correcciones y confirmación final.'
 salesIntro:
-  - 'Atende registra los renglones del pedido con una conexión a tu sistema armada a pedido.'
-  - 'Tu cliente pide por WhatsApp; cada caja, unidad y sucursal queda aclarada antes de cargar.'
+  - 'Atende registra el pedido en Google Sheets si conectás la planilla y le das permiso para anotar.'
+  - 'Tu cliente pide por WhatsApp y aclara cada caja, unidad y sucursal antes de la carga.'
   - 'Tu equipo supervisa el proceso y resuelve las excepciones.'
-summary: 'Una plantilla de pedidos mayoristas por WhatsApp debe pedir comercio y sucursal, producto o código, presentación, cantidad y modalidad de entrega. Las correcciones tienen que reemplazar el renglón anterior y el comprador debe aceptar un resumen final. La plantilla reúne datos; para que Atende registre el pedido hace falta una integración a medida. Sin ella, tu equipo revisa la solicitud, la carga y la confirma.'
+summary: 'Para tomar pedidos mayoristas por WhatsApp, pedí comercio y sucursal, producto o código, presentación, cantidad y modalidad de entrega. El comprador revisa el resumen con las correcciones. Atende puede anotar la compra en una planilla de Google Sheets con permiso de escritura o registrarla en tu sistema con una integración a medida. Sin conexión, tu equipo revisa, carga y confirma la solicitud.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'plantilla de pedidos', 'pedidos mayoristas', 'distribuidores']
 related:
@@ -19,7 +19,7 @@ faq:
   - q: '¿Qué formato de pedido puedo mandar por WhatsApp a mis clientes mayoristas?'
     a: 'Pedí comercio, sucursal, reparto o retiro, y un renglón por producto con código o descripción, presentación y cantidad. Separá la fecha solicitada de la fecha de entrega confirmada. Al final, repetí el pedido completo antes de cargarlo.'
   - q: '¿La plantilla carga automáticamente el pedido en una planilla?'
-    a: 'No. Es un formato de conversación que podés copiar y adaptar. Atende puede reunir los datos; para escribir en una planilla o sistema de pedidos hay que evaluar y armar una integración específica. Mientras tanto, la carga la hace tu equipo.'
+    a: 'El mensaje para copiar solo reúne datos. Si querés que Atende agregue una fila por compra, conectá la planilla de Google Sheets desde Asistente → Planillas y elegí «Consultar y anotar». Para registrar el pedido en otro sistema, la integración se arma a medida.'
   - q: '¿Cómo se escribe una cantidad en cajas sin confundirla con unidades?'
     a: 'Indicá cantidad de cajas y unidades por caja por separado: “4 cajas de 6 botellas de 1 litro”. Si también vendés unidades sueltas, escribí otro renglón y verificá que esa presentación esté habilitada en tu catálogo.'
   - q: '¿Qué hago si el cliente corrige un producto después de enviar la lista?'
@@ -27,7 +27,7 @@ faq:
 ---
 La frase “mandame seis del grande” puede describir seis botellas, seis cajas o seis bidones. Una plantilla sirve cuando hace visible esa diferencia y permite corregirla antes de que alguien prepare mercadería. No hace falta convertir el chat en un formulario largo: pedí solo el dato que falte.
 
-Esta herramienta es parte del proceso de [toma de pedidos por WhatsApp para distribuidores](/blog/toma-de-pedidos-por-whatsapp-para-distribuidores). Podés usarla con carga manual o como base para una integración que registre pedidos.
+Si buscás el texto para enviarle al comercio, copialo de acá abajo. Si necesitás dónde guardar lo que te pide, [descargá las planillas de pedidos y catálogo para Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets). Las dos tareas forman parte de la [toma de pedidos por WhatsApp para distribuidores](/blog/toma-de-pedidos-por-whatsapp-para-distribuidores).
 
 ## Plantilla breve para copiar y mandar al comercio
 
@@ -94,6 +94,6 @@ Sin integración, el asistente reúne estos datos y tu equipo carga y confirma e
 
 Probá primero con pedidos anonimizados que hoy obliguen a hacer preguntas: una presentación confusa, una sucursal distinta y una cantidad corregida. Revisá si el formato permite resolverlos con pocos intercambios. Si un campo siempre queda vacío pero no cambia la compra, sacalo.
 
-Definí también quién revisa solicitudes incompletas antes del corte. El equipo puede seguir cada conversación en la bandeja compartida y marcar **Necesita humano** cuando deba intervenir; responder desde la bandeja no pausa al asistente.
+Definí también quién revisa solicitudes incompletas antes del corte. Para intervenir desde la bandeja compartida, elegí **Atender yo**. El asistente queda en pausa mientras el chat figura como **Necesita atención**. Responder desde la bandeja por sí solo no lo pausa.
 
 Cuando el formato ya describe bien tu operación, [revisemos la conexión a tu sistema](/integraciones) para que Atende registre los pedidos. En una [demo](/demo), traé tu catálogo y una lista real anonimizada: alcanza para empezar a definir el recorrido.

@@ -3,12 +3,12 @@ title: 'Toma de pedidos por WhatsApp para distribuidores'
 seoTitle: 'Toma de pedidos por WhatsApp para distribuidores'
 description: 'Registrá pedidos mayoristas desde WhatsApp con Atende conectado a tu sistema. Datos, controles y un ejemplo para distribuidores, con supervisión de tu equipo.'
 salesIntro:
-  - 'Atende registra pedidos desde WhatsApp con una conexión a tu sistema armada a pedido.'
-  - 'Los pedidos dentro de tus reglas pasan del chat al sistema sin volver a copiarlos.'
+  - 'Atende registra pedidos desde WhatsApp en Google Sheets o en tu sistema de gestión.'
+  - 'Conectá tu planilla con permiso para anotar o pedí una integración a medida para tu sistema.'
   - 'Tu equipo supervisa las conversaciones y toma las excepciones.'
-summary: 'La toma de pedidos por WhatsApp para distribuidores convierte los mensajes de un comercio en renglones con producto, presentación y cantidad. Para registrarlos automáticamente hacen falta una cuenta identificada, condiciones vigentes y una conexión que confirme la carga en el sistema de pedidos. Atende arma esa integración a pedido para cada distribuidora; sin ella, reúne la solicitud y el equipo la revisa, carga y confirma.'
+summary: 'Para tomar pedidos por WhatsApp en una distribuidora, identificá al comercio, verificá las condiciones y hacé que confirme producto, presentación y cantidad. Atende puede agregar una fila por pedido en Google Sheets con permiso para anotar. Para aplicar listas por cuenta y cargar la compra en un sistema de gestión, la conexión se arma a pedido. Sin conexión, el equipo revisa la solicitud, la carga y la confirma.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'distribuidores', 'toma de pedidos', 'ventas mayoristas']
 related:
@@ -17,17 +17,19 @@ related:
   - como-automatizar-whatsapp-distribuidoras
 faq:
   - q: '¿Qué necesita una distribuidora para tomar pedidos automáticamente por WhatsApp?'
-    a: 'Necesita productos y presentaciones identificables, condiciones comerciales vigentes y una conexión que pueda registrar pedidos en su sistema. En Atende esa integración se define y arma a pedido; conectar el número de WhatsApp por sí solo no habilita la carga de pedidos.'
+    a: 'Necesita productos y presentaciones identificables, condiciones comerciales vigentes y un destino para cada pedido. En Atende podés conectar Google Sheets con permiso para anotar o pedir una integración a medida con el sistema de gestión de tu distribuidora.'
   - q: '¿Atende confirma el pedido sin que intervenga un vendedor?'
     a: 'Con una integración preparada para ese circuito, Atende puede registrar el pedido y comunicar la referencia que devuelve el sistema. Los casos fuera de las reglas pasan al equipo. Sin integración, el asistente reúne la solicitud y una persona carga y confirma el pedido.'
   - q: '¿Registrar un pedido significa que ya está reservado el stock?'
     a: 'No necesariamente. Depende de qué operación realice tu sistema al registrar el pedido. La reserva de mercadería, la facturación y la asignación de reparto se acuerdan por separado y solo se comunican si el sistema las confirmó.'
   - q: '¿Puedo empezar si llevo los pedidos en una planilla?'
-    a: 'Sí. Podés usar el asistente para reunir los datos y trabajar las solicitudes desde la bandeja compartida. La carga en la planilla sigue a cargo de tu equipo hasta que se evalúe y construya una conexión específica.'
+    a: 'Sí. Conectá Google Sheets desde Asistente → Planillas y elegí «Consultar y anotar». Cuando el cliente acepta el detalle, Atende puede registrar la compra en una fila. Tu equipo controla la preparación y mantiene el stock al día.'
 ---
 Un almacén te pide cuatro cajas, cambia una presentación y agrega otro producto en un mensaje separado. El trabajo termina cuando esa compra queda registrada con los renglones correctos. Si el vendedor todavía tiene que buscar códigos, copiar cantidades y revisar qué mensaje reemplaza al anterior, la toma de pedidos sigue ocupándole tiempo.
 
-Atende permite llevar ese recorrido al chat mediante una [integración con tu sistema de pedidos](/blog/integrar-pedidos-whatsapp-sistema-gestion), definida para tu distribuidora. La conexión tiene que consultar los datos necesarios y realizar la carga. No viene resuelta para cualquier sistema: se acuerdan el alcance, las reglas y las excepciones antes de usarla.
+Si tu equipo prepara las compras desde una planilla, podés [registrar pedidos de WhatsApp en Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets). La guía trae dos archivos para descargar, uno de catálogo y otro de pedidos.
+
+Si cada comercio maneja condiciones propias o necesitás que el depósito reciba una orden en su programa, hace falta una [integración con tu sistema de pedidos](/blog/integrar-pedidos-whatsapp-sistema-gestion). Con tu distribuidora definimos qué datos consultar, qué documento crear y qué excepciones resuelve ventas.
 
 ## Qué tiene que quedar resuelto antes de cargar un pedido mayorista
 
@@ -83,7 +85,7 @@ Ese último mensaje se envía después de la respuesta exitosa de la integració
 
 Un cliente puede pedir un precio anterior, comprar por debajo del mínimo o cambiar un pedido que ya está en preparación. Esas decisiones necesitan reglas propias. Para [evitar pedidos duplicados](/blog/evitar-pedidos-duplicados-whatsapp), la integración debe distinguir una nueva compra de una modificación y reconocer la misma solicitud ante un reintento.
 
-Tu equipo supervisa las conversaciones desde la bandeja compartida. Cuando una persona tiene que hacerse cargo, el estado **Necesita humano** pausa al asistente en ese chat. Contestar desde la bandeja o asignarse la conversación no lo pausa por sí solo.
+Tu equipo supervisa las conversaciones desde la bandeja compartida. Cuando una persona tiene que hacerse cargo, elige **Atender yo**. Mientras el chat figura como **Necesita atención**, el asistente queda en pausa. Contestar desde la bandeja o asignarse la conversación no lo pausa por sí solo.
 
 Para el reparto, diferenciá el día que pide el comercio del día confirmado por tu operación. Una localidad dentro de la zona no demuestra que quede lugar en el próximo recorrido. Usá la guía de [horarios de corte y reparto](/blog/pedidos-whatsapp-horarios-corte-reparto) para separar una compra recibida de una entrega asignada. La [guía operativa para distribuidoras](/blog/como-automatizar-whatsapp-distribuidoras) completa la organización del equipo.
 

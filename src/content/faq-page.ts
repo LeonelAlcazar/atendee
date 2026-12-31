@@ -31,10 +31,19 @@ export const faqGroups: FaqGroup[] = [
   {
     id: 'numero',
     title: 'Tu número y la conexión',
+    next: { href: '/que-es-atende#conexion', label: 'Ver cómo empezar con Atende' },
     items: [
       {
         q: '¿Atende funciona con el número que ya tengo?',
         a: 'Cada espacio conecta un número. Si tu número de WhatsApp Business cumple los requisitos, tus clientes pueden seguir escribiéndote ahí. Revisá la disponibilidad antes de elegir un plan.',
+      },
+      {
+        q: '¿Cómo vinculo WhatsApp con Atende desde el mismo celular sin escanear un QR?',
+        a: 'En el panel de Atende, entrá a WhatsApp, elegí «Con un código», ingresá tu número con código de área y tocá «Pedir código». En WhatsApp abrí Dispositivos vinculados → Vincular un dispositivo → Vincular con el número de teléfono. Escribí ahí el código que muestra Atende.',
+      },
+      {
+        q: '¿Cómo conecto mi WhatsApp con un QR?',
+        a: 'En otra pantalla abrí el panel de Atende y entrá a WhatsApp → Con QR → Mostrar QR. En el celular de tu negocio abrí WhatsApp → Dispositivos vinculados → Vincular un dispositivo y escaneá el QR. Revisá en el panel que el número figure conectado.',
       },
       {
         q: '¿Atende usa la API oficial de Meta?',
@@ -54,7 +63,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Qué pasa si se desconecta mi WhatsApp?',
-        a: 'El asistente deja de responder hasta que vuelvas a conectar. El estado se ve en la pantalla WhatsApp del panel. Nadie recibe un aviso, así que conviene revisarla.',
+        a: 'El asistente deja de responder hasta que vuelvas a conectar. Cuando el panel detecta la desconexión, aparece un aviso en Chats. Tocá el aviso para revisar la conexión en WhatsApp.',
       },
     ],
   },
@@ -142,7 +151,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Con qué sistemas se conecta?',
-        a: 'Una planilla de Google Sheets la conectás vos desde el panel. Para tu agenda, tu stock o tu CRM, te armamos la conexión a pedido, si ese sistema permite conectarse. Contanos cuál usás y qué acceso tenés.',
+        a: 'Configurá Turnos o conectá Google Sheets desde el panel. Para usar otra agenda, un sistema de stock o un CRM, revisamos si permite conectarse y cotizamos el trabajo a medida.',
       },
       {
         q: '¿El asistente puede consultar o anotar en mi planilla de Google Sheets?',
@@ -158,7 +167,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Qué pasa si la conexión falla?',
-        a: 'La conversación sigue sin esa herramienta: el asistente responde, pero no puede reservar ni registrar, y nadie recibe un aviso. Por eso tu equipo tiene que estar atento.',
+        a: 'Si falla una herramienta conectada, el asistente puede seguir conversando sin ella. Antes de confirmar un turno o pedido pendiente, tu equipo debe verificar si quedó registrado en la agenda o en el sistema.',
       },
       {
         q: '¿Puede mandar recordatorios o seguimientos?',
@@ -193,11 +202,11 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: '¿Qué pasa si se terminan las respuestas y los créditos?',
-        a: 'El asistente deja de responder y el contacto no recibe nada. Antes, la app te avisa cuando quedan pocas respuestas del mes. Con un plan activo, los mensajes siguen entrando a la bandeja. Sin plan y sin créditos, dejan de entrar a Atende y el panel muestra solo Suscripción, Ajustes, Aplicaciones conectadas y el chat de prueba.',
+        a: 'El asistente deja de responder y el contacto no recibe nada. Con un plan activo, los mensajes siguen entrando a la bandeja. Sin plan y sin créditos, dejan de entrar a Atende y el panel muestra solo Suscripción, Ajustes, Aplicaciones conectadas y el chat de prueba.',
       },
       {
         q: '¿Me avisan antes de quedarme sin respuestas?',
-        a: 'No. Mirá la pantalla Suscripción de la app, donde ves tu plan, cuándo renueva y tus créditos disponibles.',
+        a: 'Con el asistente activo y sin créditos extra, el panel muestra un aviso cuando te quedan pocas respuestas del plan. En Suscripción podés revisar el saldo y la renovación.',
       },
     ],
   },

@@ -8,15 +8,15 @@ summary: >-
   Quedate en Zenvia si necesitás SMS, email y WhatsApp en una misma plataforma,
   campañas, datos de clientes unificados y proveedor oficial de Meta: es una nube
   pensada para operaciones medianas y grandes. Mirá alternativas si sos una PyME y lo que
-  querés es calificar una consulta y registrarla sin armar un proyecto. Atende hace
-  eso conectado a tu sistema, con la conexión armada a pedido, solo en WhatsApp, con
-  tu número por la API oficial de Meta. Sirena hoy redirige a
-  Zenvia: si la buscás, estás buscando Zenvia.
+  querés es calificar una consulta y registrarla. Atende puede anotarla en Google
+  Sheets con permiso de escritura o en tu CRM con una conexión a medida. Vinculás
+  WhatsApp por QR o código. En espacios habilitados también podés usar la API
+  oficial de Meta. Sirena hoy redirige a Zenvia.
 salesIntro:
   - "Registrá una consulta de ventas en tu CRM desde WhatsApp. Atende puede hacerlo con una conexión a pedido a tu sistema, bajo la supervisión del equipo comercial."
   - "Si estás evaluando cambiar Zenvia, compará ese recorrido junto con los canales, los costos y el trabajo de migración que realmente necesitás."
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - Zenvia
@@ -47,8 +47,9 @@ faq:
   - q: ¿Atende manda SMS o campañas como Zenvia?
     a: >-
       Atende trabaja en WhatsApp. Tu equipo puede programar textos recurrentes por
-      contacto o etiqueta. Para campañas por SMS o por email, mirá una herramienta
-      que incluya esos canales.
+      contacto, etiqueta o filtro de una planilla conectada. Con la API oficial
+      hace falta que Meta apruebe la plantilla. Para campañas por SMS o por
+      email, mirá una herramienta que incluya esos canales.
 sources:
   - title: 'Zenvia: inicio'
     url: 'https://zenvia.com/es/'
@@ -107,19 +108,19 @@ Tiene oficina en Grierson 255, CABA, y un plan Enterprise. Eso la separa de much
 
 Tres cosas para leer con cuidado. Los mensajes salen de un paquete de canales aparte: el más chico que muestra son USD 20 por mes, con hasta 1.088 SMS o 362 WhatsApp. La página aclara que son volúmenes de Brasil, y su FAQ dice 431 WhatsApp para ese mismo paquete. El título dice "desde $150 USD", mientras Starter suma USD 20. Y esa página muestra "¡SETUP GRATIS!" en los planes a los que la de WhatsApp les suma la activación. Pedí que te coticen el total para tu volumen, con la moneda en la que vas a pagar.
 
-Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio.
+Podés consultar los [planes vigentes de Atende](/precios) sin crear una cuenta. La conexión a medida con un CRM se cotiza para cada negocio.
 
 ## Una nube de clientes o un asistente en tu número
 
 | Criterio | Zenvia | Atende |
 | --- | --- | --- |
 | Pensada para | Marketing, ventas y atención en varias áreas | Un negocio con un número de WhatsApp |
-| Canales | WhatsApp, SMS, email, Instagram, Messenger, webchat | Solo WhatsApp, mensajes de texto |
-| Conexión con WhatsApp | BSP oficial. Pide registro empresarial y cuenta comercial verificada en Meta | API oficial de Meta |
-| Campañas | Sí, con segmentación | Textos recurrentes en WhatsApp por contacto o etiqueta |
+| Canales | WhatsApp, SMS, email, Instagram, Messenger, webchat | WhatsApp. La bandeja recibe texto, audios, fotos, videos, documentos y stickers de chats individuales |
+| Conexión con WhatsApp | BSP oficial. Pide registro empresarial y cuenta comercial verificada en Meta | Dispositivo vinculado por QR o código. API oficial de Meta en espacios habilitados |
+| Campañas | Sí, con segmentación | Mensajes recurrentes por contacto, etiqueta o planilla conectada. Con la API oficial requieren una plantilla aprobada |
 | Datos de clientes | CDP propio y perfil unificado | Nombre, número, etiquetas y notas |
-| Quién arma | Tu equipo, sin código. Hay acompañamiento según el caso | Vos cargás el contexto y nosotros armamos la conexión |
-| Terminar una tarea | Agentes y conectores a CRM y ERP | Conectado a tu sistema, a pedido |
+| Quién arma | Tu equipo, sin código. Hay acompañamiento según el caso | Tu equipo configura Turnos o conecta Google Sheets desde el panel. Otras integraciones se arman a pedido |
+| Terminar una tarea | Agentes y conectores a CRM y ERP | Anota una consulta en Google Sheets con permiso de escritura o la registra en tu CRM con una integración a medida |
 
 ## Cuándo Zenvia es la mejor opción
 
@@ -143,10 +144,12 @@ Muchos negocios de servicios no quieren una nube. Quieren que la consulta llegue
 >
 > **Asistente:** Listo, registré tu consulta para el estudio con esos datos.
 
-Conectado a tu sistema, Atende califica la consulta y la registra, y esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta los datos y tu equipo los confirma desde la bandeja. Más ejemplos en [servicios profesionales](/casos-de-uso/servicios-profesionales), y el detalle en [cómo armamos cada conexión](/integraciones) y [qué es Atende](/que-es-atende). Si lo que te falta es un embudo de ventas, mirá [Kommo](/blog/mejor-alternativa-a-kommo).
+Si tu estudio trabaja con [Google Sheets](/blog/registrar-leads-de-whatsapp-en-google-sheets), conectá la planilla desde **Asistente → Planillas** y elegí **Consultar y anotar**. En WhatsApp, Atende puede agregar una fila y confirmar el registro cuando recibe la referencia. Para guardar la consulta en tu CRM hace falta una [conexión a pedido](/integraciones). Sin conexión, el asistente junta los datos y tu equipo los carga y confirma desde la bandeja. Más ejemplos en [servicios profesionales](/casos-de-uso/servicios-profesionales). Si lo que te falta es un embudo de ventas, mirá [Kommo](/blog/mejor-alternativa-a-kommo).
 
 ## Si tu número hoy está en Zenvia
 
-[Zenvia explica](https://zenvia.com/es-mx/whatsapp/) que un número que pasa a su API deja de funcionar en la app y queda solo en la API. Para conectarlo a Atende con la API oficial de Meta, desde el panel, el número tiene que estar en la app WhatsApp Business y con un tiempo de uso, así que primero tenés que resolver cómo liberarlo y qué pasa con tus plantillas e historial; cómo pasarlo lo vemos con vos en la demo. Ese paso no lo probamos con cada proveedor. Atende no importa tus conversaciones anteriores. Con el número conectado, el asistente activo y saldo de respuestas, probá desde otro teléfono una consulta comercial. Comprobá en la bandeja cuándo queda en manos de tu equipo.
+[Zenvia explica](https://zenvia.com/es-mx/whatsapp/) que un número que pasa a su API deja de funcionar en la app y queda solo en la API. Antes de cambiar, preguntá cómo liberar la línea y qué pasa con tus plantillas e historial. Atende no importa tus conversaciones anteriores.
+
+Si manejás el número desde la app WhatsApp Business, podés vincularlo en Atende con [QR o código](/preguntas-frecuentes#numero). Para usar la API oficial, revisá si tu espacio ofrece **Conectar con Meta** y consultá la disponibilidad para esa línea. No probamos la migración desde cada proveedor. Con el número conectado, el asistente activo y saldo de respuestas, probá desde otro teléfono una consulta comercial. Comprobá en la bandeja cuándo queda en manos de tu equipo.
 
 Atende reúne los chats individuales de un número por espacio. Un profesional puede abrir fotos y PDF desde la bandeja, y el asistente activo puede responder a una nota de voz a partir de su transcripción. Si necesitás registrar el interesado en una planilla, [pedí una demo de ese recorrido](/demo).

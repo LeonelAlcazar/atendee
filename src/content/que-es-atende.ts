@@ -15,10 +15,10 @@ const namesakes = [
 ];
 const namesakeList = new Intl.ListFormat('es-AR', { type: 'disjunction' }).format(namesakes);
 export const namesakeAnswer =
-  `Atende (atende.com.ar) trabaja en WhatsApp y arma a pedido la conexión con el sistema de cada negocio. Es un producto distinto de ${namesakeList}.`;
+  `Atende (atende.com.ar) automatiza WhatsApp para PyMEs argentinas desde Córdoba. Es un producto distinto de ${namesakeList}.`;
 
 export const whatsappConnection =
-  'Desde WhatsApp en el panel, revisá si tu espacio tiene habilitada la opción «Conectar con Meta» para usar la API oficial. Consultanos por la disponibilidad para tu número antes de contratar.';
+  'En WhatsApp, dentro del panel de Atende, vinculá tu número con QR o código. En ambos casos, Atende figura como dispositivo vinculado. En los espacios habilitados también podés elegir «Conectar con Meta» para usar la API oficial. Consultanos por la disponibilidad para tu número.';
 
 export const positioning =
   'El asistente confirma al cliente lo que quedó guardado en tu agenda, planilla o sistema. Tu equipo puede revisar el resultado.';
@@ -130,7 +130,7 @@ export const nextLinks: { href: string; title: string; text: string }[] = [
   {
     href: '/integraciones',
     title: 'Integraciones',
-    text: 'Qué hace una conexión y cómo la armamos a pedido.',
+    text: 'Cómo configurar Turnos, conectar Google Sheets o pedir una integración.',
   },
   {
     href: '/casos-de-uso',

@@ -150,7 +150,7 @@ describe('copy that explains a limit is not a claim', () => {
     ['Another use of tuyo', 'Si cotizás en el portal, ese paso sigue siendo tuyo.'],
     ['The credits button', 'Los créditos se acreditan al instante.'],
     ['The pause limit', 'Responder desde la bandeja no pausa al asistente.'],
-    ['Pausing the real way', 'Si seguís respondiendo vos, marcá Necesita humano y el asistente deja de responder.'],
+    ['Pausing the real way', 'Si seguís respondiendo vos, tocá Atender yo y el asistente deja de responder.'],
     ['A planned feature', 'Próximamente ves quién respondió en la bandeja.'],
     ['Evaluating a tool', 'Antes de contratar, se evalúa el costo total.'],
     ['Connection in general', 'Conectado a tu agenda, Atende reserva el turno.'],

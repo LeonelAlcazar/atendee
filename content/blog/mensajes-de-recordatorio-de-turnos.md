@@ -1,14 +1,14 @@
 ---
-title: 'Recordá turnos por WhatsApp con 6 mensajes para copiar'
+title: 'Recordá turnos por WhatsApp con 6 mensajes para personalizar'
 seoTitle: 'Recordatorio de turnos por WhatsApp: 6 mensajes para copiar'
-description: '«Hola, [nombre]. Te esperamos el [día] a las [hora]. ¿Vas a poder venir?» Elegí y copiá un recordatorio de turno para tu local, una visita o una videollamada.'
+description: 'Elegí uno de los 6 recordatorios de turno para WhatsApp. Completá la fecha y el horario, revisá el mensaje y copialo gratis, sin registrarte.'
 summary: 'Para confirmar un turno por WhatsApp, indicá el negocio, la fecha, la hora y el lugar. Cerrá con una pregunta que se pueda responder con un «sí». Si ya te confirmaron, mandá el dato que falta para llegar o el enlace de la videollamada.'
 messageCount: 6
 salesIntro:
   - 'Si usás Turnos en Atende, activá los recordatorios para que el aviso salga el día anterior.'
   - 'Tu equipo supervisa las respuestas. Los avisos de Turnos tienen un texto fijo.'
 publishedAt: '2026-11-26'
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-31'
 category: recordatorio-de-turnos
 tags: ['mensajes de recordatorio', 'turnos por WhatsApp', 'modelos de mensajes']
 related:
@@ -16,6 +16,8 @@ related:
   - cuando-enviar-recordatorio-de-turnos
   - confirmar-asistencia-a-un-turno-por-whatsapp
 faq:
+  - q: '¿Cómo hago un recordatorio de turno con fecha y hora sin escribir todo de nuevo?'
+    a: 'Elegí un mensaje y abrí «Personalizar antes de copiar». Completá la fecha, la hora y los datos del negocio. Revisá la vista previa y tocá «Copiar mensaje». Pegalo en el chat que corresponda. La herramienta prepara el texto y vos decidís cuándo enviarlo.'
   - q: '¿Qué pongo si quiero un recordatorio corto y amable?'
     a: 'Podés escribir «Hola, [nombre]. Somos [negocio]. Te esperamos el [día y fecha] a las [hora] en [sede]. ¿Vas a poder venir?». Completá los campos con la reserva vigente.'
   - q: '¿Cómo recuerdo un turno que la persona ya confirmó?'
@@ -30,7 +32,7 @@ sources:
 
 ## Seis modelos de recordatorio según el turno
 
-Copiá el texto que corresponda y reemplazá lo que está entre corchetes. Escribí el día junto con la fecha completa. Quien abre un mensaje después de medianoche puede interpretar «mañana» de una manera distinta a la que pensaste cuando lo mandaste.
+Elegí un modelo arriba y tocá **Personalizar antes de copiar**. Si elegís una fecha, el mensaje incluye el día de la semana. Podés copiar también el modelo original y reemplazar lo que está entre corchetes en WhatsApp. Escribí el día junto con la fecha completa. Quien abre un mensaje después de medianoche puede interpretar «mañana» de una manera distinta a la que pensaste cuando lo mandaste.
 
 ### Para pedir que confirme
 

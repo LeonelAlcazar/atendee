@@ -8,7 +8,7 @@ salesIntro:
   - 'Armamos la integración a pedido, con controles de reintento que se prueban contra tu sistema.'
   - 'Tu equipo supervisa los cambios y resuelve cualquier carga cuyo resultado no esté claro.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'pedidos duplicados', 'distribuidores', 'control de pedidos']
 related:
@@ -76,7 +76,7 @@ Si el cliente modifica cantidades después del registro, conservá el número or
 
 La posibilidad de cambiar depende del estado: una solicitud recién recibida puede tener un tratamiento distinto de un pedido que el depósito ya preparó. Tu negocio define esos permisos y la integración debe respetarlos. Si solo se conectó el alta de pedidos, la modificación sigue con una persona.
 
-Tu equipo supervisa desde la bandeja. Para atender una excepción sin respuestas del asistente, marcá **Necesita humano**. Sin integración, Atende reúne la solicitud; el responsable revisa si ya existe, la carga cuando corresponde y confirma al comercio.
+Tu equipo supervisa desde la bandeja. Si necesitás verificar una posible carga duplicada, tocá **Atender yo** para pausar las respuestas en ese chat. Sin integración, Atende reúne la solicitud. El responsable revisa si ya existe, la carga cuando corresponde y confirma al comercio.
 
 ## Una prueba con dos envíos y un solo documento
 

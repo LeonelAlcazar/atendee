@@ -5,15 +5,15 @@ description: >-
   Cómo automatizar WhatsApp Business: qué tarea elegir según tu rubro, qué se
   puede hacer hoy, qué necesita una conexión y cómo probarlo antes de depender.
 summary: >-
-  Para automatizar WhatsApp Business en tu empresa, elegí una tarea repetida y
-  llevala hasta el final: reservar el turno, tomar la reserva o registrar el
-  pedido. Prepará los datos, definí qué confirma una persona y probá desde otro
-  número. Atende conecta tu número con la API oficial de Meta, contesta
-  mensajes de texto y deriva a tu equipo. Conectado a tu agenda o tu sistema, termina la tarea en la charla, y
-  esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta el
-  pedido y tu equipo lo confirma.
+  Para automatizar WhatsApp Business en tu empresa, elegí qué querés dejar hecho,
+  como reservar un turno o registrar un pedido. En Atende, configurá Turnos o
+  conectá una planilla de Google Sheets con permiso para anotar. Tu equipo
+  supervisa desde la bandeja y resuelve las excepciones. Si usás otro sistema,
+  revisamos la conexión a pedido. Sin esa conexión, el asistente reúne los
+  datos y tu equipo confirma el pedido. Probalo desde otro número antes de
+  dejarlo activo para tus clientes.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - WhatsApp Business
@@ -31,13 +31,13 @@ faq:
       Una tarea inicial, información comercial vigente, una persona que la
       mantenga al día y un proceso para las excepciones. En Atende, además, creás
       tu espacio, le contás qué hace tu negocio, lo probás gratis en el chat de
-      prueba, elegís un plan y conectás tu número desde el panel, con la API
-      oficial de Meta.
+      prueba y elegís un plan. Podés vincular WhatsApp con QR o código y, si
+      está habilitada, usar la API oficial de Meta.
   - q: ¿Necesito un CRM para empezar con WhatsApp automático?
     a: >-
       No. Podés empezar con respuestas configuradas y una bandeja compartida. Si
-      querés que el asistente registre interesados en tu CRM o planilla, hace
-      falta conectarlo, y esa conexión se arma a pedido para tu negocio.
+      querés registrar interesados en Google Sheets, conectá tu planilla y habilitá
+      la escritura. Para anotarlos en un CRM, evaluamos la conexión a pedido.
   - q: ¿Se puede automatizar la atención fuera de horario?
     a: >-
       Sí. Atende responde mensajes de texto a cualquier hora, mientras el servicio
@@ -141,11 +141,11 @@ Escribí qué dato necesita quien sigue para avanzar. En vez de pedir todo al co
 
 Definí cuándo se deriva: pedido de hablar con alguien, reclamo, información que no está cargada o una decisión fuera de alcance. Sin conexión, sumá un caso más: cuando el pedido esté completo.
 
-Dos cosas que hay que saber antes de armar el circuito. Derivar marca el chat como “Necesita humano” pero no le avisa a nadie, así que alguien tiene que mirar los pendientes. Y para que una persona siga, responder no alcanza: también hay que marcar ese estado, y la pausa termina cuando el chat se cierra solo, 12 horas después del último mensaje del cliente. Está todo en [cómo pausar el bot y tomar el chat](/blog/whatsapp-ia-atencion-humana). Si trabajan varios sobre el mismo número, mirá [WhatsApp para varios usuarios](/blog/whatsapp-varios-usuarios). Si el problema principal aparece cuando cerrás, empezá por la [atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
+Cuando el asistente deriva, la conversación figura como «Necesita atención». Acordá quién revisa esos chats. Para intervenir en uno que sigue activo, tocá «Atender yo». Si solo respondés, el asistente puede volver a contestar. Mirá [cómo pausar el bot y tomar el chat](/blog/whatsapp-ia-atencion-humana), [cómo compartir WhatsApp entre varios usuarios](/blog/whatsapp-varios-usuarios) y [qué revisar al abrir el negocio](/blog/atencion-comercial-whatsapp-24-7).
 
 ## 4. Configurá Atende y conectá el número
 
-Son cinco pasos: creás tu espacio, le contás qué hace tu negocio, lo probás en el chat de prueba, elegís un plan y conectás WhatsApp. El número se conecta con la API oficial de Meta: en la pantalla WhatsApp del panel tocás Conectar con Meta y seguís sus pasos. Tiene que estar en la app WhatsApp Business, actualizada y con un tiempo de uso, porque Meta no acepta números nuevos o con poca actividad. Tus clientes te siguen escribiendo al mismo número. [Meta le cobra sus mensajes](/blog/cuanto-cuesta-automatizar-whatsapp) directo a tu negocio, con un medio de pago que cargás en WhatsApp Manager.
+Creá tu espacio, contale al asistente qué hace tu negocio y probá las respuestas en el panel. Una vez que elegís el plan, abrí WhatsApp y vinculá el número de la empresa con un QR o un código. Si tenés habilitada la opción «Conectar con Meta», también podés usar la API oficial. En ese caso, [Meta le cobra sus mensajes](/blog/cuanto-cuesta-automatizar-whatsapp) directamente a tu negocio.
 
 Definí quién revisa que la conexión siga activa, quién corrige la información y quién toma las derivaciones. Pueden ser las mismas personas, pero tiene que estar claro. Para el detalle, usá la plantilla de [cómo crear un bot de WhatsApp](/blog/como-crear-un-bot-de-whatsapp).
 
@@ -160,7 +160,7 @@ Cada espacio tiene el chat de prueba antes de elegir un plan. Ahí las respuesta
 | Precio o disponibilidad sin verificar | Explica que falta revisión, sin inventar un dato. |
 | “Quiero hablar con alguien” | Deriva y explica el horario de tu equipo. |
 | Consulta que no es de tu negocio | Reconoce el límite. |
-| Una persona toma el chat | Marca “Necesita humano” y el asistente deja de contestar. |
+| Una persona toma el chat | Toca «Atender yo» y el asistente queda en pausa en esa conversación. |
 
 Guardá qué pasó y qué debería haber pasado. Corregí y repetí los casos afectados. No hace falta automatizar todas las consultas para empezar con una tarea que sí quedó probada.
 

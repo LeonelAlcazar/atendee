@@ -5,13 +5,13 @@ description: >-
   Qué significa atención comercial 24/7 por WhatsApp: qué tareas se cierran
   fuera de horario, cuáles esperan a tu equipo y cómo revisar los pendientes.
 summary: >-
-  Atención comercial 24/7 por WhatsApp es la frase que se busca. Lo que Atende
-  hace es responder mensajes de texto a cualquier hora, mientras el servicio y tu
-  WhatsApp estén conectados. De noche puede informar y juntar pedidos, y conectado
-  a tu sistema, reservar o registrar la tarea. Reclamos, excepciones y precios
-  especiales esperan a una persona. No hay guardia humana ni garantía de servicio.
+  Conectado a tu sistema de stock y pedidos, Atende puede registrar una compra
+  por WhatsApp aunque tu local esté cerrado. Los reclamos y precios especiales
+  quedan para tu equipo. A la mañana revisá tanto las consultas derivadas como
+  los chats que se cerraron por inactividad. El asistente puede responder a
+  cualquier hora mientras el servicio y tu WhatsApp estén conectados.
 publishedAt: '2026-10-28'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - WhatsApp
@@ -31,9 +31,9 @@ faq:
       necesita a alguien espera al horario de tu equipo.
   - q: ¿Atende garantiza que WhatsApp responda sin interrupciones?
     a: >-
-      No. Si se desconecta tu WhatsApp o se agotan las respuestas y los créditos,
-      el asistente deja de contestar y no hay aviso. Por eso conviene mirar la
-      conexión y los créditos al empezar el día.
+      No. Si se desconecta WhatsApp o se agotan las respuestas y los créditos,
+      el asistente deja de contestar. Chats muestra un aviso si detecta una
+      desconexión. Revisá también el saldo en Suscripción.
   - q: ¿Qué se puede terminar de noche sin nadie en el local?
     a: >-
       Sin conexión: informar, mandar fotos y videos y juntar pedidos para que tu
@@ -41,9 +41,9 @@ faq:
       el pedido o cotizar. Esa conexión se arma a pedido para tu negocio.
   - q: ¿Por qué un chat de la noche puede no aparecer entre los pendientes?
     a: >-
-      La conversación se cierra sola 12 horas después del último mensaje del
-      contacto, aunque esté en Necesita humano. Pasa a Finalizadas, así que la
-      revisión de la mañana tiene que mirar también ese filtro.
+      El chat puede cerrarse por inactividad aunque haya quedado en «Necesita
+      atención». A la mañana, filtrá también por «Finalizada» para revisar
+      qué quedó sin resolver.
   - q: ¿El asistente retoma solo las conversaciones al día siguiente?
     a: >-
       El asistente responde cuando alguien le escribe. Si un pedido quedó a
@@ -66,7 +66,7 @@ Eso es, en concreto, lo que se puede esperar de una atención comercial "24/7": 
 
 ## Qué cubre la palabra 24/7 y qué deja afuera
 
-"24/7" es la frase que la gente pone en Google. Dicho con precisión: Atende responde mensajes de texto a cualquier hora, mientras el servicio y tu WhatsApp estén conectados. No hay un corte por horario, y eso es todo lo que el término cubre. No hay personas de guardia ni garantía de que el servicio no se interrumpa, y lo mejor es que tu negocio tampoco prometa otra cosa.
+En Atende podés recibir un pedido a las dos de la mañana. El asistente puede responder a cualquier hora mientras el servicio y tu WhatsApp estén conectados. Eso no garantiza un servicio sin interrupciones ni significa que tu equipo tenga una guardia nocturna.
 
 Separá dos horarios en cualquier mensaje al público: el del asistente, que contesta cuando escribas, y el de tu equipo, que confirma lo que necesita una persona.
 
@@ -105,29 +105,29 @@ Conectado a tu sistema de stock y pedidos, Atende termina esa tarea mientras el 
 - **Cambios sobre algo en curso.** Un pedido despachado, una seña, una entrega coordinada.
 - **Lo que no sabe.** Está armado para no inventar datos: si le falta algo, lo dice o deriva. Como diseño, no como garantía.
 
-Derivar marca la conversación como Necesita humano y a nadie le suena nada. Si tu negocio tiene urgencias de verdad, publicá una línea propia y escribila en el contexto, porque la bandeja no reemplaza una guardia. Y que el asistente diga cuándo atiende tu equipo sin prometer un llamado que nadie va a hacer: "Esto lo tiene que ver el equipo, que atiende de lunes a viernes de 9 a 18, hora de Argentina." La [guía para pasar de la IA a una persona](/blog/whatsapp-ia-atencion-humana) detalla ese traspaso, y los [ejemplos de mensajes automáticos](/blog/mensajes-automaticos-whatsapp-negocios) sirven para ajustar el tono.
+Cuando el asistente deriva, el chat queda en «Necesita atención». Si tu negocio tiene guardia para urgencias, incluí ese teléfono en las instrucciones. Para el resto de las consultas, indicá cuándo atiende tu equipo. Por ejemplo, «Esto lo tiene que ver el equipo, que atiende de lunes a viernes de 9 a 18, hora de Argentina». La [guía para pasar de la IA a una persona](/blog/whatsapp-ia-atencion-humana) detalla ese traspaso y los [ejemplos de mensajes automáticos](/blog/mensajes-automaticos-whatsapp-negocios) sirven para ajustar el tono.
 
 ## Cuándo el asistente se queda callado de noche
 
 | Qué pasó | Qué ve el contacto | Cómo te enterás |
 | --- | --- | --- |
-| Se desconectó tu WhatsApp | Sin respuesta | En la pantalla WhatsApp del panel |
-| Se agotaron las respuestas y los créditos | Sin respuesta | La app avisa cuando quedan pocas respuestas. Los mensajes siguen entrando a la bandeja |
+| Se desconectó tu WhatsApp | Sin respuesta | Chats muestra un aviso al detectar la desconexión. Tocá el aviso para revisar la línea |
+| Se agotaron las respuestas y los créditos | Sin respuesta | Con el asistente activo y sin créditos extra, el panel avisa cuando quedan pocas respuestas. Con un plan activo, los mensajes siguen entrando |
 | Mandó una foto de la lista | El asistente conoce el texto al pie y puede pedir los renglones | La lista la ve una persona en la bandeja |
-| La conversación está en Necesita humano | Sin respuesta del asistente | Figura entre los pendientes |
-| Quedó activo Modo CRM | Sin respuesta | El interruptor del encabezado |
+| El equipo tiene que intervenir | Sin respuesta del asistente | Filtrá por «Necesita atención» en Chats |
+| El asistente está en pausa para el espacio | Sin respuesta automática | Revisá si figura «Pausado» en Asistente |
 
 Antes de cerrar el local, revisá la conexión y el saldo. Dejá una instrucción para cuando el cliente mande una foto sin detalle. Por ejemplo, que pida los códigos por escrito y derive al mostrador las piezas que necesitan identificación visual.
 
 ## La revisión de la mañana no termina en los pendientes
 
-Una conversación se cierra sola 12 horas después del último mensaje del contacto, aunque esté en Necesita humano. Alguien que escribió a las 20:30 ya está en Finalizadas a las 8:30, y si abrís a las 9 no lo ves entre los pendientes. Este orden evita perderlo:
+Una consulta de las 20:30 puede haberse cerrado por inactividad antes de que abras a las 9. Incluso si el asistente la había derivado, es posible que ya no figure en «Necesita atención».
 
-1. **Mirá la conexión y los créditos.** Pantalla WhatsApp y Plan. Si la conexión está bien y hay mensajes de texto que el asistente no contestó, puede que se hayan agotado las respuestas del mes.
-2. **Abrí los pendientes de respuesta.** Ahí están las conversaciones derivadas que siguen abiertas.
-3. **Filtrá Finalizadas.** Recorré lo que se cerró durante la noche y buscá reclamos o pedidos sin terminar. Para contestar en una de esas, primero hay que reabrirla.
+1. **Mirá la conexión y el saldo.** Revisá el estado del número en WhatsApp y el cupo disponible en Suscripción.
+2. **Filtrá por «Necesita atención».** Ahí están las consultas derivadas que siguen abiertas.
+3. **Buscá los chats con estado «Finalizada».** Revisá si quedaron reclamos o pedidos sin terminar. Para ocuparte de uno, tocá «Reabrir para atender».
 4. **Revisá los adjuntos de la noche.** Una transferencia en foto o un reclamo en video pueden necesitar a una persona aunque el asistente ya haya contestado.
-5. **Marcá lo que vas a seguir vos.** Responder o tocar "Asignarme" no frena al asistente. Si querés seguir a mano, poné esa conversación en Necesita humano.
+5. **Tomá las consultas que vas a seguir vos.** En un chat con el asistente activo, tocá «Atender yo». Responder o elegir «Asignarme» por sí solo lo deja activo.
 
 Tené presente el otro lado del cierre automático: si el contacto vuelve a escribir después, la conversación se reabre y responde el asistente, aunque la tuviera una persona.
 

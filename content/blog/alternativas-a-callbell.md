@@ -8,12 +8,12 @@ summary: >-
   Quedate en Callbell si tu problema es ordenar a varias personas en varios
   canales: cobra por agente, tiene campañas y suma Instagram, Telegram y TikTok a
   WhatsApp. Mirá alternativas si lo que te falta es que el turno quede reservado
-  antes de que alguien lo toque. Atende apunta a eso, conectado a tu agenda y con
-  la conexión armada a pedido, pero trabaja solo en WhatsApp y con mensajes de
-  texto. El número va por la API oficial de Meta. Si
-  necesitás multicanal o campañas, Atende no es la opción.
+  desde el chat. Atende reserva en la agenda de tu espacio con Turnos activo
+  y configurado. Tu equipo supervisa desde una bandeja de WhatsApp. Podés
+  vincular tu número con QR o código y, si está habilitada, usar la API
+  oficial de Meta. Revisá qué canales necesita tu equipo antes de elegir.
 publishedAt: '2026-10-28'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - Callbell
@@ -33,9 +33,9 @@ faq:
       tarifas de Meta van aparte. Confirmá moneda y facturación para Argentina.
   - q: ¿Si respondo desde la bandeja de Atende, el asistente se calla?
     a: >-
-      No. Responder o tocar Asignarme no lo pausa. Para que deje de responder en un
-      chat marcá Necesita humano. La conversación se cierra 12 horas después del
-      último mensaje del contacto, y si escribe de nuevo vuelve el asistente.
+      No. Para pausar al asistente en una conversación, tocá «Atender yo».
+      Si solo respondés o elegís «Asignarme», sigue activo. Cuando quieras
+      que retome esa consulta, elegí «Devolver al asistente».
   - q: ¿Atende tiene permisos por rol como una herramienta de equipos?
     a: >-
       No. Cada persona entra con su cuenta y todas trabajan sobre las mismas
@@ -83,12 +83,12 @@ Acá se ve la diferencia entre comprar una bandeja y comprar un asistente que tr
 | --- | --- |
 | Tocás "Asignarme" | El chat queda a tu nombre. El asistente sigue respondiendo |
 | Respondés desde la bandeja | Tu mensaje sale. El asistente sigue respondiendo |
-| Marcás "Necesita humano" | El asistente deja de responder en ese chat |
-| Pasan 12 horas del último mensaje del contacto | El chat se cierra. Si escribe de nuevo, vuelve el asistente |
-| Pasás a "Modo CRM" | El asistente se apaga para todo el espacio |
+| Tocás «Atender yo» | El asistente queda en pausa en esa conversación |
+| El chat se cierra por inactividad | Si el contacto vuelve a escribir, el asistente puede responder otra vez |
+| Pausás el asistente en su configuración | Tu equipo atiende a mano los chats del espacio |
 | Buscás una conversación | Por contacto o teléfono, no por el texto. Filtrás por estado, etiqueta y responsable |
 
-Al derivar, el chat queda en “Necesita humano”. El equipo puede filtrar los pendientes y ver el nombre disponible de quien contestó desde la bandeja, o “Equipo”. El paso a paso está en [cómo combinar IA y atención humana](/blog/whatsapp-ia-atencion-humana).
+Cuando el asistente deriva una conversación, podés encontrarla con el filtro «Necesita atención». Los mensajes que manda una persona desde la bandeja muestran su nombre si está disponible o la etiqueta «Equipo». Mirá [cómo combinar IA y atención humana](/blog/whatsapp-ia-atencion-humana).
 
 Pedile a Callbell que te muestre esa misma tabla con sus bots y agentes de IA encendidos. Es la prueba que más información da.
 
@@ -141,4 +141,4 @@ Conectado a tu agenda, Atende reserva el turno mientras vos estás con la tijera
 
 Si recibís comprobantes por foto, tu equipo puede abrirlos en la bandeja de Atende y cotejarlos con la cuenta. El asistente recibe el texto al pie de la imagen y puede responder a partir de la transcripción de un audio. Trabaja con un número por espacio.
 
-Atende conecta con la API oficial de Meta, desde el panel, un número que esté en la app WhatsApp Business y tenga actividad: Meta rechaza los nuevos o con poco uso. Si el tuyo hoy vive solo en la API de Callbell, [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que no se puede usar en la app hasta darlo de baja de esa API. Con Coexistence, [la desconexión se hace](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users/) desde la app. Preguntale a Callbell por tu caso y por el historial; ese paso no lo probamos con cada proveedor, y cómo pasarlo lo vemos con vos en la demo. Por ninguna ruta podemos prometer que WhatsApp no restrinja un número. Para probar la entrega real, escribí desde otro número. Necesitás el asistente activo, una conversación individual habilitada y saldo de respuestas. Si querés verlo con tu equipo, pedí una [demo](/demo).
+Si manejás el número en la app WhatsApp Business, podés vincularlo a Atende con código o QR. La opción «Conectar con Meta» usa la API oficial y depende de la disponibilidad para tu negocio. Si tu línea está solo en la API de Callbell, revisá [cómo volver a usarla en la app](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account). Con Coexistence, [la desconexión se hace](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users/) desde la app. Antes de cambiar, consultá con Callbell por tu caso y el historial. Ninguna vía garantiza que WhatsApp no restrinja un número. Para probar la entrega real, escribí desde otro número con el asistente activo y saldo de respuestas. Si querés verlo con tu equipo, pedí una [demo](/demo).

@@ -13,7 +13,7 @@ summary: >-
   de reservas: no tiene plano de mesas ni lista de espera. Grupos grandes, señas y
   alergias pasan a una persona.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: gastronomia-y-turismo
 sector: Restaurantes y gastronomía
 tags:
@@ -110,9 +110,9 @@ Conectado a tu caja, Atende registra el pedido y responde con el número. Sin co
 
 ## El sábado a las 21, ¿quién mira la bandeja?
 
-Cuando el asistente deriva, el chat pasa a Necesita humano y él se calla ahí, pero en la cocina no suena ninguna alarma. En hora pico decidí quién mira la bandeja desde el celu y cada cuánto. Si nadie lo hace, el cliente espera. A las 12 horas de su último mensaje el chat se cierra solo, y lo próximo que escriba lo toma de nuevo el asistente.
+Los pedidos que el asistente deriva quedan en «Necesita atención». En hora pico, acordá quién revisa la bandeja desde el celular y cada cuánto. Si la conversación se cierra por inactividad y el cliente vuelve a escribir, el asistente puede responder de nuevo.
 
-Mientras el servicio y la línea estén conectados, el asistente atiende a cualquier hora, también los días que no abrís. Escribí tus horarios y días cerrados para que no tome pedidos con la cocina apagada. Si cerrás por vacaciones y preferís contestar a mano, pasá el espacio a Modo CRM. Para pensar qué responder fuera de horario, seguí con [atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
+Mientras el servicio y la línea estén conectados, el asistente puede atender a cualquier hora, incluso los días que no abrís. Cargá tus horarios y días de cierre para que sepa cuándo recibe pedidos la cocina. Si cerrás por vacaciones y preferís contestar a mano, pausá el asistente del espacio. Mirá [qué responder fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
 
 Confirmar la reserva el día anterior es un mensaje que sale del negocio, y eso Atende no lo hace por su cuenta. Lo armamos a pedido. Un mensaje inesperado suma riesgo de restricción, así que usalo solo con quien reservó y aceptó recibirlo.
 

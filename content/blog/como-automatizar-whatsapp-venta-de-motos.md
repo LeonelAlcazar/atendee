@@ -12,7 +12,7 @@ summary: >-
   conexión se arma a pedido; sin ella, el asistente junta modelo y nombre y tu
   equipo confirma.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: automotor
 sector: Venta de motos
 tags:
@@ -121,7 +121,7 @@ Para un repuesto hacen falta modelo y año. Tu equipo puede abrir la foto de la 
 
 ## La fila anotada no le avisa a nadie
 
-Cuando el asistente anota a alguien no suena ninguna alarma. La fila queda en la planilla, y ventas la tiene que revisar con una rutina fija, por ejemplo al abrir el local. Si después el vendedor sigue la charla desde la bandeja, tiene toda la conversación de texto a la vista, pero contestar no frena al asistente: para eso está [marcar el chat como Necesita humano](/blog/whatsapp-ia-atencion-humana).
+Cuando el asistente anota a un interesado, ventas puede ver la fila en la planilla. Acordá quién la revisa al abrir el local. Si el vendedor sigue la charla desde la bandeja, conviene [tocar «Atender yo» para pausar al asistente](/blog/whatsapp-ia-atencion-humana) antes de contestar.
 
 ## Cómo llevarlo a tu local
 
@@ -129,6 +129,6 @@ Sin conexión ya podés arrancar. El asistente contesta mensajes de texto a cual
 
 Para que haga lo de la demo con tus datos, conectado a tu stock y a tus condiciones de financiación, esa conexión se arma a pedido para tu negocio. No te damos un armador de flujos: miramos dónde tenés los datos hoy y armamos la conexión ahí. Tené a mano tu lista de motos, tus formas de pago y los costos que sumás al precio. Contamos [cómo trabajamos cada conexión](/integraciones), y [registrar leads de WhatsApp en Google Sheets](/blog/registrar-leads-de-whatsapp-en-google-sheets) se mete de lleno en la parte de la planilla.
 
-La línea del local se conecta con la API oficial de Meta, desde el panel. Con el asistente activo y saldo, probá desde otro número una moto sin stock y unas cuotas que no ofrezcas. Revisá cuándo deriva al vendedor.
+Para vincular la línea del local desde el panel, usá un código o escaneá el QR. Si tu espacio ofrece «Conectar con Meta», podés optar por la API oficial. Con el asistente activo y saldo, preguntá desde otro número por una moto sin stock y por cuotas que no ofrezcas. Revisá cuándo deriva al vendedor.
 
 Si también vendés autos, la [guía para concesionarias](/blog/como-automatizar-whatsapp-concesionaria) cubre usados, toma y plan de ahorro. Para ver el rubro completo andá a [concesionarias e inmobiliarias](/casos-de-uso/concesionarias-e-inmobiliarias), y para el resto de lo que se puede cerrar en un chat, a [ventas y pedidos por WhatsApp](/servicios/ventas-whatsapp).

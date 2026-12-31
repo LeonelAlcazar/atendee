@@ -11,7 +11,7 @@ summary: >-
   nivel lo define la prueba, el cupo lo define tu sistema, y nadie está inscripto
   hasta que se cumplen tus pasos de matrícula y pago.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: educacion
 sector: Academias y centros de formación
 tags:
@@ -111,7 +111,7 @@ Un alumno que escribe "me quiero cambiar de comisión" no debería recibir la bi
 | Clase de recuperación | Da la regla cargada; el docente confirma |
 | Reclamo por una nota o un docente | Pasa a una persona, sin opinar |
 
-En la bandeja, una etiqueta como "alumno" o "interesado" y un responsable por sede ayudan a que nadie pise a nadie. Si secretaría quiere seguir a mano el reclamo por una nota, tiene que pasar el chat a "Necesita humano", porque tocar "Asignarme" no frena al asistente. [Cuánto dura esa marca](/blog/whatsapp-ia-atencion-humana) lo contamos aparte.
+En la bandeja, una etiqueta como «alumno» o «interesado» y un responsable por sede ayudan a organizar las consultas. Para seguir un reclamo por una nota, secretaría puede tocar «Atender yo». Con «Asignarme» queda a cargo del chat y el asistente sigue activo. Mirá [cuánto dura la pausa](/blog/whatsapp-ia-atencion-humana).
 
 ## La semana pico puede dejarte sin respuestas
 

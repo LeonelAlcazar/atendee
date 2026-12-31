@@ -12,7 +12,7 @@ summary: >-
   conexión, el asistente junta código, día y nombre, y tu equipo confirma la
   visita.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: inmuebles-y-hogar
 sector: Inmobiliarias
 tags:
@@ -119,6 +119,6 @@ No todos buscan propiedad. Por el mismo número entran:
 - **Tu inquilino actual, porque se rompió el calefón.** Ese mensaje va a la administración de alquileres. Que el asistente pida dirección y problema, y derive. Si administrás edificios, la [guía de consorcios](/blog/como-automatizar-whatsapp-consorcios) trae el circuito de reclamos.
 - **Quien ya vio la propiedad y quiere ofertar.** Directo a una persona.
 
-Para que el asistente se corra de una negociación, marcá el chat como Necesita humano; responder desde la bandeja no alcanza. Ese estado se pierde cuando el chat se cierra solo, 12 horas después del último mensaje de la persona. Quien reaparece dos meses más tarde vuelve a hablar con el asistente, y él tiene en cuenta la conversación en curso. El corredor retoma con las Notas internas, que tu equipo ve y el asistente no lee.
+Para negociar una oferta personalmente, tocá «Atender yo» en el chat. Responder desde la bandeja deja al asistente activo. Si el interesado vuelve dos meses después y la conversación ya se cerró, el asistente puede responder otra vez. El corredor puede repasar las notas internas para retomar la negociación. Solo tu equipo ve esas notas.
 
 Una etiqueta por operación y Responsable por zona alcanzan para repartir el trabajo en la bandeja.

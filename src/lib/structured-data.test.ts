@@ -72,7 +72,7 @@ describe('JSON-LD output', () => {
     const webPage = (graph: ReturnType<typeof pageGraph>) =>
       graph['@graph'].find((node) => node['@type'] === 'WebPage');
     expect(webPage(pageGraph({ ...page, updated: '2026-11-06' }))).toMatchObject(
-      { dateModified: '2026-11-06T09:00:00-03:00' },
+      { dateModified: '2026-11-06T00:00:00-03:00' },
     );
     expect(webPage(pageGraph(page))).not.toHaveProperty('dateModified');
   });
@@ -112,16 +112,11 @@ describe('site entities', () => {
     expect(node('SoftwareApplication')).toMatchObject({ name: 'Atende' });
     expect(node('SoftwareApplication')).not.toHaveProperty('offers');
   });
-  it('leads the feature list with connected actions, each one conditional', () => {
-    const features = softwareFeatureList();
-    const connected = actionStatus.filter((row) => row.status === 'on-request');
-    expect(features).toHaveLength(actionStatus.length);
-    features.slice(0, connected.length).forEach((feature, index) => {
-      expect(feature).toContain(connected[index].action);
-      expect(feature).toContain('A pedido');
+  it('identifies the listed product and preserves the visible order and requirements', () => {
+    expect(node('SoftwareApplication')).toMatchObject({
+      sameAs: ['https://www.comparasoftware.com.ar/atende'],
+      inLanguage: 'es-AR',
     });
-    features
-      .slice(connected.length)
-      .forEach((feature) => expect(feature).not.toContain('A pedido'));
+    expect(softwareFeatureList()).toEqual(actionStatus.map(row => `${row.action} (${row.label})`));
   });
 });

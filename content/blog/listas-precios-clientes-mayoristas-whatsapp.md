@@ -8,7 +8,7 @@ salesIntro:
   - 'Armamos la integración a pedido para sacar de la rutina la búsqueda de precios y la carga repetida.'
   - 'Vos definís las condiciones; tu equipo supervisa y decide las excepciones.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'listas de precios', 'mayoristas', 'ventas B2B']
 related:
@@ -72,7 +72,7 @@ Ejemplo ilustrativo, con integración de cuentas, precios y registro de pedidos 
 >
 > Asistente: Registré el pedido 6193 para Centro: cuatro cajas de P12 con las condiciones que aceptaste.
 
-El asistente no aprueba el descuento ni cambia el crédito del cliente. Tu equipo supervisa las conversaciones y puede continuar una negociación. Para que la IA deje de responder en ese chat, marcá **Necesita humano**; contestar desde la bandeja por sí solo no la pausa.
+El asistente no aprueba el descuento ni cambia el crédito del cliente. Para negociar una condición especial desde la bandeja, tocá **Atender yo**. Si solo contestás, la IA sigue activa en ese chat.
 
 ## Tres pruebas antes de ofrecer precios automáticamente
 

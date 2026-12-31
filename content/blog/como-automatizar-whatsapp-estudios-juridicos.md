@@ -15,7 +15,7 @@ salesIntro:
   - "Registrá una nueva consulta jurídica desde WhatsApp con el motivo y el área que necesita atenderla. Para cargarla en tu sistema, Atende requiere una conexión a pedido."
   - "Sin esa conexión deja los datos reunidos en el chat. El equipo del estudio supervisa la derivación y el asesoramiento queda con el profesional."
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: servicios-profesionales
 sector: Estudios jurídicos
 tags:
@@ -88,9 +88,9 @@ Ese cierre existe si Atende está conectado al sistema de gestión del estudio: 
 
 "Me notificaron el martes, ¿llego?" La respuesta depende de la materia, del tipo de plazo y de cómo se hizo la notificación. El asistente no tiene por qué hacer esa cuenta, y en "Contexto del asistente" tiene que quedar escrito que no la hace. Anota la fecha tal como viene, evita cualquier "tranquilo, tenés tiempo" y deriva a una persona.
 
-Ahora el límite real. Derivar deja la conversación en Necesita humano y nada más: no hay llamado ni alerta a nadie del estudio. Si pasa a las 23, el chat espera hasta que alguien abra la bandeja. Por eso el asistente tiene que decir con claridad cuándo atiende el estudio y, si hay guardia para urgencias, como un familiar detenido en un estudio penal, dar ese teléfono. Si no hay guardia, que no la insinúe.
+Cuando el asistente deriva una consulta, la conversación figura como «Necesita atención». Si llega a las 23, puede quedar pendiente hasta la mañana. Dejá escrito el horario de atención del estudio y, si existe una guardia para urgencias, el teléfono al que pueden llamar.
 
-La conversación además se cierra sola 12 horas después del último mensaje de la persona, aunque esté en Necesita humano. Si vuelve a escribir, contesta otra vez el asistente. La primera revisión del día tiene que incluir Finalizadas; la [guía de atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7) explica esa rutina.
+La conversación puede cerrarse por inactividad mientras espera a una persona. Si el contacto vuelve a escribir después del cierre, el asistente puede responder otra vez. Incluí los chats finalizados en la primera revisión del día, como explica la [guía de atención fuera de horario](/blog/atencion-comercial-whatsapp-24-7).
 
 ## El conflicto de intereses se revisa antes de la entrevista
 
@@ -124,8 +124,8 @@ Si llega una cédula escaneada o un telegrama, el asistente reconoce que hay un 
 
 Quien ya es cliente pregunta otra cosa: "¿salió algo en mi expediente?". El asistente no lo sabe, y conviene que siga sin saberlo. Un número de WhatsApp no prueba quién escribe: puede ser un familiar o un socio en conflicto. Lo correcto es derivar al responsable sin confirmar siquiera que exista un expediente. Si algún día el estudio quiere informar estados por este canal, es una decisión aparte, con reglas escritas por un abogado.
 
-Probá con una consulta de un área que el estudio no toma y con una pregunta por un vencimiento. La respuesta debe derivar al profesional. Marcá el chat “Necesita humano” si vas a seguir vos. El paso a paso está en [cómo pasar de la IA a una persona](/blog/whatsapp-ia-atencion-humana).
+Probá con una consulta de un área que el estudio no toma y con una pregunta por un vencimiento. Verificá que el asistente derive el caso. Si vas a intervenir en un chat activo, tocá «Atender yo». Acá podés ver [cómo pasar de la IA a una persona](/blog/whatsapp-ia-atencion-humana).
 
-La línea del estudio se conecta con la API oficial de Meta. Si el estudio va a depender de ella, tené en cuenta que nadie puede prometer que WhatsApp no restrinja un número.
+El estudio puede vincular la línea con un código o escanear el QR desde WhatsApp. Si tiene habilitada la API oficial de Meta, también puede elegir esa vía en el panel. Ninguna modalidad garantiza que WhatsApp no restrinja un número.
 
 [WhatsApp para estudios y servicios profesionales](/casos-de-uso/servicios-profesionales) muestra este recorrido junto al de otros estudios, y [registrar interesados](/servicios/ventas-whatsapp) sigue la misma lógica que un área de ventas. La [guía para estudios contables](/blog/como-automatizar-whatsapp-estudios-contables) resuelve un problema parecido con otras reglas: ahí lo delicado son los vencimientos y la documentación.

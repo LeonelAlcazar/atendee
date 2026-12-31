@@ -12,7 +12,7 @@ summary: >-
   asistente junta los renglones y ventas confirma desde la bandeja. Sirve también
   para insumos del agro, con dosis y receta siempre a cargo de una persona.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 sector: Distribuidoras y mayoristas
 tags:
@@ -29,10 +29,10 @@ related:
 faq:
   - q: ¿Se puede automatizar la toma de pedidos por WhatsApp para distribuidores?
     a: >-
-      Sí, en dos niveles. Conectado a tu sistema de gestión, Atende identifica al
-      comercio, aplica su lista, controla mínimo y reparto y registra el pedido;
-      esa conexión la armamos a pedido. Sin conexión, responde zonas, días y
-      mínimos, junta los renglones y ventas carga y confirma.
+      Sí. Con Google Sheets conectado y permiso para anotar, Atende agrega una
+      fila por pedido. Para identificar al comercio, aplicar su lista y registrar
+      la compra en tu sistema de gestión, armamos una integración a medida. Sin
+      conexión, el asistente junta los renglones y ventas carga y confirma.
   - q: ¿Cómo aplica Atende una lista de precios distinta para cada cliente?
     a: >-
       Con la conexión, cruza el teléfono de quien escribe con tu cartera y trae la
@@ -47,9 +47,9 @@ faq:
       para no inventar un pedido.
   - q: ¿Sirve si todavía no tengo sistema de gestión?
     a: >-
-      Sí. Arrancás sin conexión: el asistente pide cada pedido con un formato fijo
-      y tu equipo lo pasa a su planilla a la hora de corte. Cuando el circuito está
-      claro, vemos qué conviene conectar y sobre qué dato.
+      Sí. Podés conectar Google Sheets desde el panel para consultar el catálogo
+      y anotar pedidos. También podés trabajar desde la bandeja compartida y
+      pasar las solicitudes a tu planilla a mano a la hora de corte.
   - q: ¿Atende sirve para vender insumos agropecuarios?
     a: >-
       Sirve para ordenar la consulta: producto, cantidad, campaña, lugar de retiro y
@@ -131,7 +131,9 @@ Al armar la conexión también se define qué pasa si algo se corta a mitad de c
 
 ## Si todavía no tenés sistema de gestión
 
-Una planilla y un cuaderno de reparto alcanzan para empezar. Arrancá sin conexión: el asistente responde zonas, días y mínimos, y pide cada pedido con este formato. Tu equipo lo pasa a su planilla a la hora de corte y le confirma al comercio.
+Si trabajás con Google Sheets, podés [descargar dos plantillas y conectar el catálogo y los pedidos](/blog/pedidos-de-whatsapp-en-google-sheets). Con permiso para anotar, Atende guarda una fila por compra. El vendedor revisa los pedidos de su zona y coordina el reparto.
+
+Si preferís arrancar sin conectar nada, pedile al asistente que reúna estos datos. Tu equipo los pasa a la planilla a la hora de corte y le confirma el pedido al comercio.
 
 ```text
 Comercio y sucursal:
@@ -143,7 +145,7 @@ Falta revisar: precio / stock / pago / reparto
 Responsable:
 ```
 
-Pegá ese formato en el contexto del asistente para que junte esos datos. Atende no completa ningún formulario: ordena la conversación, y la carga sigue siendo manual.
+Pegá ese formato en el contexto del asistente para que sepa qué preguntar. El responsable de ventas completa lo que falta revisar antes de aceptar el pedido.
 
 Cuando el circuito ande, vas a saber qué conectar primero. La referencia es nuestra demo para una concesionaria de motos, que consulta stock y precios, calcula la financiación y registra al interesado en Google Sheets. Es una demo y no un cliente, pero muestra qué tipo de conexión armamos. Acá está [qué hace falta para conectar tu stock](/integraciones) y pedir la tuya.
 
@@ -164,7 +166,7 @@ Cada espacio de Atende se vincula con un número. Si hoy cada vendedor recibe pe
 
 Antes de empezar, tené presente esto:
 
-- **Contestar no frena al asistente.** Tampoco tocar “Asignarme”. Para quedarse con un chat hay que marcarlo como Necesita humano. Mientras está en ese estado, el asistente no responde. Revisá el estado si el comercio retoma la conversación.
+- **Para intervenir, elegí «Atender yo».** Mientras el chat figura como «Necesita atención», el asistente no responde. Contestar un mensaje o tocar «Asignarme» por sí solo no lo pausa.
 - **Definí quién revisa las excepciones.** Dejá un responsable de revisar los chats que necesitan una persona antes de cada hora de corte; derivar una conversación no equivale a resolverla.
 - **Separá recepción de pedidos y avisos.** Un recordatorio de cierre necesita una regla configurada por el equipo o un envío iniciado por el sistema del negocio. El asistente no decide empezar seguimientos por su cuenta. El mensaje de aviso tampoco confirma un pedido ni un lugar en el reparto.
 

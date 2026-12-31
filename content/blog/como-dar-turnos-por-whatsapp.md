@@ -4,7 +4,7 @@ seoTitle: 'Cómo dar turnos por WhatsApp: 7 mensajes para copiar'
 description: 'Respondé «¿tenés lugar?», ofrecé dos horarios y confirmá la reserva. Copiá mensajes para dar turnos por WhatsApp, resolver cruces de agenda y cambiar la fecha.'
 summary: 'Para dar un turno por WhatsApp, averiguá qué servicio necesita la persona y cuándo puede ir. Buscá dos horarios que alcancen para ese trabajo. Cuando elija, revisá que el lugar siga libre, guardá la reserva y mandá día, hora y dirección en un solo mensaje.'
 publishedAt: '2026-12-28'
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-31'
 category: guias
 tags: ['dar turnos', 'pedidos de turnos', 'mensajes para copiar', 'agenda', 'WhatsApp']
 messageCount: 7
@@ -28,7 +28,7 @@ faq:
 
 Un «¿tenés lugar el jueves?» puede ser para un corte de media hora o para un trabajo de dos horas. Si contestás con el primer hueco que ves, tal vez tengas que retirar la oferta en el mensaje siguiente. Empezá por lo que cambia la duración del turno. Si el cliente ya te lo dijo, pasá directo a la agenda.
 
-Los textos entre corchetes son para completar antes de mandar el mensaje. Para un consultorio, limitá el intercambio a coordinar la cita. Las preguntas clínicas van a una persona del equipo.
+Elegí un mensaje y abrí **Personalizar antes de copiar** para completar los horarios o la sede. También podés copiar la plantilla y reemplazar los datos entre corchetes en WhatsApp. Para un consultorio, limitá el intercambio a coordinar la cita. Las preguntas clínicas van a una persona del equipo.
 
 ### Para saber qué turno necesita
 

@@ -12,7 +12,7 @@ summary: >-
   se construye para cada estudio; sin ella, la realiza el equipo. La evaluación
   jurídica y la aceptación del asunto quedan en manos de los abogados.
 publishedAt: '2026-11-14'
-updatedAt: '2026-11-14'
+updatedAt: '2026-12-31'
 category: servicios-profesionales
 sector: Estudios jurídicos
 tags:
@@ -97,15 +97,15 @@ Revisá también las respuestas sobre modalidad de atención y honorarios: deben
 
 ## Llevar la consulta al CRM del estudio
 
-La carga en un CRM requiere una conexión que se construye para cada estudio. Actualmente no hay un conector de CRM o agenda disponible para activar en Atende.
+La integración con el CRM del estudio se arma a pedido, si el sistema permite registrar consultas. Si tu equipo lleva las consultas en una planilla, podés [conectar Google Sheets](/blog/registrar-leads-de-whatsapp-en-google-sheets) desde el panel. Con el permiso «Consultar y anotar», el asistente puede registrar una fila con los datos administrativos acordados por el estudio.
 
-Una vez construida y habilitada esa conexión, Atende puede registrar la consulta en tu sistema y confirmar el resultado después de que el guardado se complete correctamente. Primero hay que definir dónde se carga, qué campos necesita y cómo tratar un contacto que ya existe.
+Con el CRM conectado, Atende puede registrar la consulta en tu sistema y confirmarla una vez que se haya guardado. Primero hay que definir dónde se carga, qué campos necesita y cómo tratar un contacto que ya existe.
 
-Sin esa conexión, el asistente reúne la consulta y guarda su nota; tu equipo hace la carga en el sistema que utiliza. Son dos alcances distintos que conviene acordar al preparar la recepción.
+Si el estudio usa únicamente la bandeja, el asistente guarda la nota y tu equipo carga la consulta en el sistema. Para programar una primera entrevista también podés configurar [Turnos en Atende](/servicios/turnos-whatsapp) con servicios y horarios. La reserva sólo se confirma una vez que quedó agendada.
 
 ## Organizá quién revisa y cómo continúa
 
-Definí quién revisa las consultas nuevas y en qué momentos de la jornada. Cuando haga falta que una persona continúe, usá el estado **Necesita humano**: responder desde la bandeja o asignarte la conversación por sí solo no pausa al asistente.
+Definí quién revisa las consultas nuevas y en qué momentos de la jornada. Cuando haga falta que una persona continúe, tocá **Atender yo**. El estado pasa a **Necesita atención** y se pausa el asistente en ese chat. Contestar o asignarte la conversación por sí solo no lo pausa.
 
 Para comunicaciones periódicas, tu equipo puede programar mensajes recurrentes a contactos elegidos. El asistente no decide volver a escribir por su cuenta porque una consulta quedó pendiente; cualquier rutina de contacto necesita una decisión del estudio.
 

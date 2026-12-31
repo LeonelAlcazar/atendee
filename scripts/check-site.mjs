@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
-import { createServer as createHttpServer } from 'node:http';
+import { createServer as createHttpServer, get as httpGet } from 'node:http';
 import { once } from 'node:events';
 import { loadPosts, parsePost } from '../src/lib/blog-content.ts';
 import { toSchemaDate } from '../src/lib/dates.ts';
@@ -353,7 +353,8 @@ try {
           );
         }
         assert.equal(
-          $('details').length,
+          // The template editor also uses a native disclosure.
+          $('details').not('[aria-label="Mensajes para copiar"] details').length,
           node.mainEntity.length,
           `${url}: FAQ/schema drift`,
         );
@@ -429,6 +430,17 @@ try {
     );
   }
 
+  const alias = await new Promise((resolve, reject) => {
+    httpGet(base + '/blog/bot-de-whatsapp?via=link', {
+      headers: { host: 'atende-nine.vercel.app' },
+    }, response => {
+      response.resume();
+      resolve(response);
+    }).on('error', reject);
+  });
+  assert.equal(alias.statusCode, 308, 'Old production alias must redirect permanently');
+  assert.equal(alias.headers.location, origin + '/blog/bot-de-whatsapp?via=link');
+  const downloads = new Set();
   const linkedPages = new Set(['/']);
   for (const [path, $] of documents) {
     for (const anchor of $('a[href]').toArray()) {
@@ -440,6 +452,17 @@ try {
         `${path}: internal link uses .html`,
       );
       if (target.pathname === '/blog/feed.xml') continue;
+      if (/^\/plantillas\/[a-z0-9-]+\.csv$/.test(target.pathname)) {
+        if (!downloads.has(target.pathname)) {
+          const file = await fetch(base + target.pathname, { redirect: 'manual' });
+          assert.equal(file.status, 200, href);
+          assert.match(file.headers.get('content-type') ?? '', /^text\/csv/i, href);
+          assert.match(file.headers.get('content-disposition') ?? '', /^attachment/i, href);
+          assert.equal(await file.text(), await readFile('public' + target.pathname, 'utf8'), href);
+          downloads.add(target.pathname);
+        }
+        continue;
+      }
       const destination = documents.get(target.pathname);
       assert.ok(destination, `${path}: broken internal link ${href}`);
       linkedPages.add(target.pathname);
@@ -456,6 +479,8 @@ try {
         );
     }
   }
+  for (const file of await readdir('public/plantillas'))
+    if (file.endsWith('.csv')) assert.ok(downloads.has('/plantillas/' + file), 'Unlinked template: ' + file);
   for (const path of documents.keys())
     assert.ok(linkedPages.has(path), `Orphan page: ${path}`);
 

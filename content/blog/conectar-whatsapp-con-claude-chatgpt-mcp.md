@@ -13,7 +13,7 @@ summary: >-
   nombra a ChatGPT, Codex y Claude, pero la compatibilidad con cada uno no está
   confirmada, así que probala con el tuyo.
 publishedAt: '2026-11-06'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - MCP
@@ -62,7 +62,7 @@ sources:
     checkedAt: '2026-11-06'
 ---
 
-Le pedís a tu cliente de IA que te muestre qué chats quedaron en Necesita humano esta mañana. Los lee, te resume cada uno y te propone una respuesta. La corregís, la aprobás y el mensaje queda en cola para salir por tu WhatsApp. Todo sin abrir la bandeja.
+Le pedís a tu cliente de IA que te muestre qué chats quedaron en «Necesita atención» esta mañana. Los lee, te resume cada uno y te propone una respuesta. La corregís, la aprobás y el mensaje queda en cola para salir por tu WhatsApp. Todo sin abrir la bandeja.
 
 Eso hace WhatsApp MCP en Atende. MCP es un [estándar abierto](https://modelcontextprotocol.io/docs/getting-started/intro) para conectar aplicaciones de IA con sistemas externos. Acá lo usás para darle a un cliente de IA, con tu autorización, acceso a las conversaciones de tu espacio. Está en todos los planes activos, incluido CRM.
 
@@ -74,7 +74,7 @@ Dos aclaraciones antes de seguir. Esto no le suma ninguna acción al asistente q
 | --- | --- | --- |
 | Ver contactos | Sí | Solo los que tienen una conversación en tu espacio. No es la agenda de tu teléfono |
 | Leer mensajes | Sí | Devuelve el texto de las conversaciones. Un marcador de archivo en el historial no equivale a leer el contenido de una imagen o un PDF. Para ver los adjuntos, abrí la bandeja |
-| Ver el estado de cada chat | Sí | Por ejemplo, cuáles están en Necesita humano |
+| Ver el estado de cada chat | Sí | Por ejemplo, cuáles figuran en «Necesita atención» |
 | Ver si tu WhatsApp está conectado | Sí | Solo lectura. No toca la conexión |
 | Mandar texto en un chat abierto | Sí, con tu permiso | Hasta 4.096 caracteres, 30 envíos por minuto |
 | Escribirle a alguien sin conversación | No | Solo conversaciones existentes |
@@ -108,7 +108,7 @@ Estos productos cambian seguido. Si tu cliente no conecta, contanos cuál es y e
 
 Ejemplo ilustrativo, en tu cliente de IA, con tu WhatsApp autorizado:
 
-> Vos: ¿Qué chats quedaron en Necesita humano esta mañana?
+> Vos: ¿Qué chats quedaron en «Necesita atención» esta mañana?
 >
 > Cliente de IA: Hay uno. Romina pregunta si hacen envíos a Río Cuarto.
 >
@@ -122,7 +122,7 @@ Ejemplo ilustrativo, en tu cliente de IA, con tu WhatsApp autorizado:
 
 Ese último renglón importa. El envío devuelve "queued", en cola. Atende aceptó el mensaje; todavía no sabés si le llegó. Si la respuesta es incierta, mirá la bandeja antes de pedirle que lo mande de nuevo. La conexión usa una clave por envío para no duplicar un reintento, siempre que tu cliente la reutilice.
 
-Un mensaje mandado así se comporta como si lo hubiera escrito alguien de tu equipo: no frena al asistente. Si vas a seguir vos con ese contacto, marcá la conversación como **Necesita humano** en la bandeja.
+Como ocurre con una respuesta del equipo, el envío por MCP deja activo al asistente. Si vas a seguir vos con ese contacto, abrí la conversación en la bandeja y tocá **Atender yo**.
 
 ## Antes de autorizar
 

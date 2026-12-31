@@ -12,7 +12,7 @@ summary: >-
   siniestro corta el flujo de venta y va a una persona: el asistente no toma la
   denuncia ante la aseguradora ni confirma cobertura.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: servicios-profesionales
 sector: Productores y agencias de seguros
 tags:
@@ -114,13 +114,13 @@ Apenas aparece un choque, un robo, un incendio o una rotura, se termina todo lo 
 
 No des por hecho que ese chat cuenta como denuncia ante la compañía. La [Ley de Seguros](https://www.argentina.gob.ar/normativa/nacional/39520/actualizacion) da tres días desde que se conoce el siniestro para comunicarlo al asegurador (artículo 46), y el artículo 47 prevé perder el derecho a la indemnización si no se cumple, con excepciones. Si un aviso a la agencia alcanza, y cómo aplica eso a cada póliza, lo dice el productor. Al asistente le toca una sola cosa: no escribir nunca "ya quedó denunciado".
 
-La derivación deja el chat marcado, sin llamar ni alertar a nadie. Un choque del sábado a la noche sigue ahí el lunes si nadie abrió la bandeja. Peor todavía, pasadas 12 horas desde lo último que escribió el asegurado el chat pasa a Finalizadas, aunque estuviera en Necesita humano. Si el plazo corre en días, alguien de la agencia tiene que mirar los fines de semana. Esa revisión está en [cómo organizar la atención de noche](/blog/atencion-comercial-whatsapp-24-7).
+Si el asegurado escribe el sábado a la noche y el asistente deriva, el chat figura como «Necesita atención». Para el lunes puede haberse cerrado por inactividad. Acordá quién revisa las conversaciones durante el fin de semana y cómo encontrar los reclamos entre los chats finalizados. Mirá [cómo organizar la atención de noche](/blog/atencion-comercial-whatsapp-24-7).
 
 ## Cobertura: la pregunta que siempre va al productor
 
 "¿Me cubre el granizo?" "¿Puedo prestarle el auto a mi hijo?" "¿Incluye cristales y cerraduras?" Cada respuesta depende del texto de esa póliza, de la compañía y de la fecha del hecho. El asistente no tiene la póliza de cada asegurado, y un "terceros completo cubre granizo" cargado en preguntas frecuentes se convierte en una promesa que nadie revisó.
 
-Dejale escrito que tampoco recomiende compañías ni compare planes. Puede pedir el número de póliza o la patente y dejar la consulta a quien lleva esa cuenta. Si en tu agencia trabajan varios productores, una persona elige el Responsable en la bandeja y cada uno filtra su cartera; el asistente no asigna. Y si un productor quiere seguir solo una charla, contestar no alcanza: el asistente sigue activo hasta que esa conversación pasa a Necesita humano. [El traspaso a una persona](/blog/whatsapp-ia-atencion-humana) tiene su propia guía, y [WhatsApp para servicios profesionales](/casos-de-uso/servicios-profesionales) compara este recorrido con el de estudios contables y jurídicos.
+Dejale escrito que tampoco recomiende compañías ni compare planes. Puede pedir el número de póliza o la patente y dejar la consulta a quien lleva esa cuenta. Si trabajan varios productores, asigná un responsable por conversación. Para que un productor siga el caso personalmente, puede tocar «Atender yo». Asignarse el chat por sí solo deja al asistente activo. Mirá [cómo pasar la conversación a una persona](/blog/whatsapp-ia-atencion-humana) y [cómo se organizan otros estudios profesionales](/casos-de-uso/servicios-profesionales).
 
 ## Fotos de inspección, cédula verde y DNI
 
@@ -136,4 +136,4 @@ Medí el riesgo antes de pedirlo. Un asegurado que recibe un aviso que no pidió
 
 ## Cómo queda en una agencia
 
-La secuencia es corta: el espacio de la agencia, los ramos que trabajás y lo que el asistente no contesta, la invitación a los productores, una prueba en el chat del panel, el plan y, al final, conectar la línea de la agencia con la API oficial de Meta. En esa prueba escribile un "me chocaron", a ver si corta lo comercial. Desde que conectás la línea atiende a cualquiera que escriba, asegurados de años incluidos. Y antes de conectarla, dejá cargado el teléfono de asistencia de cada compañía: es la respuesta que más va a importar un domingo.
+Creá el espacio de la agencia, cargá los ramos que trabajás y el teléfono de asistencia de cada compañía. Definí qué temas van al equipo e invitá a los productores. En el chat de prueba escribí «me chocaron» para verificar que el asistente deje lo comercial y dé el contacto correcto. Después de elegir el plan, vinculá la línea por código o QR. Si la agencia tiene habilitada la API oficial, también puede elegir «Conectar con Meta».

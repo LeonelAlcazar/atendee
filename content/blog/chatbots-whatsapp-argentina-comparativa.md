@@ -9,10 +9,10 @@ summary: >-
   terminar. Si solo respondés preguntas, puede alcanzar el agente de Meta. Para
   ordenar un equipo, Callbell o Whaticket. Para vender con embudo, Kommo o Chatsell.
   Para armar tus agentes, Botmaker o Wati. Para que el turno o el pedido queden
-  hechos sin armar nada, Chatsell, Cliengo, Vozia o Atende. Atende publica esta
+  registrados en tu sistema, compará las conexiones de Chatsell, Cliengo, Vozia y Atende. Atende publica esta
   comparativa, no es un ranking y cada grupo explica cuándo otra opción te conviene.
 publishedAt: '2026-11-06'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - comparativas
@@ -38,10 +38,12 @@ faq:
       de la estadounidense Engageware.
   - q: ¿Conviene un chatbot por QR o por la API oficial?
     a: >-
-      Depende de lo que vayas a hacer. Por la API, Meta cobra por mensaje y fuera de las
-      24 horas solo van plantillas. Por QR sumás un dispositivo vinculado al número que
-      ya usás. Atende ofrece QR o código y la API oficial en espacios habilitados.
-      Varias herramientas ofrecen además Coexistence.
+      Pedí que te expliquen qué conexión usa el proveedor. Un QR por sí solo
+      no identifica la tecnología. Con la API oficial de Meta pueden aplicarse
+      cargos por mensaje y fuera de la ventana de 24 horas se necesitan
+      plantillas aprobadas. En Atende podés vincular un dispositivo por QR o
+      código. Para la API oficial, verificá si tu espacio ofrece «Conectar con
+      Meta» y consultá por tu número.
   - q: ¿Atende aparece primero porque publica esta nota?
     a: >-
       No. Los grupos van de la necesidad más simple a la más compleja, las herramientas
@@ -166,7 +168,7 @@ Los [criterios editoriales](/blog/editorial) cuentan el resto. Los precios cambi
 | Whaticket | CRM multiagente | [QR o API](https://whaticket.com/precios) | [Desde US$ 49 por mes, mínimo 3 usuarios](https://whaticket.com/precios) |
 | Yo Facturo | Gestión y facturación, con bot aparte | No indicada | [Bot aparte, sin monto](https://yo-facturo.com/blog/bot-whatsapp-argentina-ia/) |
 | [Zenvia](/blog/mejor-alternativa-a-zenvia) | Nube de clientes con SMS, email y WhatsApp | BSP oficial | [USD 0 a USD 845 de software, más canales](https://zenvia.com/es/precios/) |
-| Atende (publica esta nota) | Asistente en tu número, con la conexión a pedido | QR o código. API oficial de Meta en espacios habilitados | Planes vigentes en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio |
+| Atende (publica esta nota) | Reserva con Turnos activo y registra pedidos en Google Sheets con permiso de escritura | QR o código para vincular el número. API oficial de Meta según disponibilidad | Planes vigentes en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio |
 
 Casi todos los precios sobre la API van sin los cargos de Meta. Si tu espacio de Atende usa la API oficial, Meta le cobra sus mensajes directamente a tu negocio. La cuenta completa está en [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp).
 
@@ -196,7 +198,7 @@ Acá conviven varias opciones, y conviene comparar lo mismo en todas: con tu sis
 - **Cliengo:** agente con acciones y plan publicado. Según su guía, conecta lo que tenga API.
 - **Vozia:** se implementa a medida sobre tu operación, según [su comparativa](https://duotach.com/blog/mejores-chatbots-whatsapp-argentina). Publica su propio costo de implementación.
 - **Yo Facturo:** si ya facturás con ellos, [su bot](https://yo-facturo.com/blog/bot-whatsapp-argentina-ia/) responde con inventario, precios y pedidos de tu gestión.
-- **Atende:** armamos a pedido la conexión con tu sistema. Vinculás tu número desde el panel.
+- **Atende** permite configurar servicios y horarios en [Turnos](/servicios/turnos-whatsapp) o [tomar pedidos con Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets). Otras integraciones se arman a pedido.
 
 Ejemplo ilustrativo con Atende, conectado a la agenda de una clínica veterinaria:
 
@@ -208,9 +210,9 @@ Ejemplo ilustrativo con Atende, conectado a la agenda de una clínica veterinari
 >
 > **Asistente:** Listo, te reservé el miércoles a las 18:00.
 
-Conectado a tu agenda, Atende reserva el turno, y esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta el pedido y tu equipo lo confirma. Lo que hoy podemos mostrar funcionando es una demo para una concesionaria de motos, con stock, financiación y registro del interesado en Google Sheets; es una demo, no un cliente.
+Con Turnos activo y el asistente conectado a WhatsApp, la clínica puede revisar la cita en la agenda de Atende. Si usa otra agenda, la conexión se arma a pedido. Sin acceso a la agenda, el asistente toma la solicitud y el equipo confirma. Lo que hoy podemos mostrar funcionando es una demo para una concesionaria de motos, con stock, financiación y registro del interesado en Google Sheets; es una demo, no un cliente.
 
-**Qué podés probar en Atende.** Usá un chat individual del número del espacio. Mandá un audio con un pedido y revisá qué hace con la transcripción disponible. Después mandá una foto de una lista para comprobar cómo la recibe el equipo y cómo pide el asistente los renglones. Si el pedido tiene que escribirse en tu sistema, consultá el alcance de esa conexión en [integraciones](/integraciones). Para elegir un ejemplo de tu actividad, entrá por [casos de uso](/casos-de-uso).
+**Qué podés probar en Atende.** El chat de prueba permite consultar una planilla conectada, sin agregar filas ni reservar turnos. Para verificar un registro real, primero confirmá la disponibilidad de la conexión para tu número. Con WhatsApp y el asistente activos, escribí desde otro número en un chat individual. Mandá un audio con un pedido y revisá qué hace con la transcripción disponible. Después mandá una foto de una lista para comprobar cómo la recibe el equipo y cómo pide el asistente los renglones. Si el pedido tiene que escribirse en tu sistema, consultá el alcance de esa conexión en [integraciones](/integraciones). Para elegir un ejemplo de tu actividad, entrá por [casos de uso](/casos-de-uso).
 
 ## Tu rubro tiene una herramienta propia
 

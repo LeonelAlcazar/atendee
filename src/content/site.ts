@@ -7,7 +7,7 @@ export const site = {
   appUrl: 'https://app.atende.com.ar',
   tagline: 'Conectado a tu agenda, Atende reserva el turno mientras vos atendés.',
   description:
-    'Atende automatiza WhatsApp para empresas y PyMEs argentinas: conectado a tus sistemas, reserva turnos, toma pedidos y cotiza, y responde mensajes de texto a cualquier hora, con tu equipo al tanto.',
+    'Atende reserva turnos por WhatsApp con tu agenda configurada y registra pedidos en Google Sheets con permiso para anotar. Tu equipo supervisa los chats desde una bandeja compartida. Hecho en Córdoba para PyMEs argentinas.',
   whatsapp: {
     number: '543512901337',
     display: '+54 351 290 1337',
@@ -17,6 +17,8 @@ export const site = {
   email: 'hola@atende.com.ar',
   location: 'Córdoba, Argentina',
   legalName: 'atende',
+  // The directory lists the software, not the company behind it.
+  softwareProfiles: ['https://www.comparasoftware.com.ar/atende'],
   // Only real, owner-confirmed public profiles. Consumed by Organization.sameAs.
   sameAs: [] as readonly string[],
 } as const;

@@ -14,7 +14,7 @@ salesIntro:
   - 'El comercio manda el audio y confirma productos, presentaciones y cantidades en el chat.'
   - 'Tu equipo supervisa el detalle y toma las consultas que necesitan revisión.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'pedidos por audio', 'distribuidores', 'notas de voz']
 related:
@@ -25,7 +25,7 @@ faq:
   - q: '¿Atende puede trabajar con un pedido enviado en una nota de voz?'
     a: 'Sí. Cuando hay transcripción disponible, el asistente usa ese texto para responder y pedir datos faltantes. Para cargar el pedido necesita además una integración a pedido con el sistema de la distribuidora.'
   - q: '¿Qué pasa si la transcripción de un código o una cantidad es incorrecta?'
-    a: 'El asistente debe pedir la aclaración y mostrar el detalle completo antes de solicitar el registro. Si no se puede resolver en el chat, el equipo revisa el audio desde la bandeja y continúa con la conversación en Necesita humano.'
+    a: 'El asistente debe pedir una aclaración y mostrar el detalle completo antes de registrar el pedido. Si hay que volver a escuchar el audio, tu equipo puede encontrar la consulta derivada en «Necesita atención» y abrir la grabación en la bandeja.'
   - q: '¿También extrae pedidos de fotos y archivos PDF?'
     a: 'No. La bandeja recibe esos adjuntos, pero el asistente no ve su contenido. Recibe una indicación del archivo y el texto que lo acompaña. Puede pedir los renglones por escrito o pasar la consulta a una persona.'
   - q: '¿Sirven los audios enviados a un grupo de clientes?'
@@ -91,6 +91,6 @@ Los mensajes de grupos quedan fuera de este circuito. Indicá a tus clientes el 
 
 Antes de ampliar el uso, revisá ejemplos ficticios o anonimizados con códigos parecidos, cantidades corregidas y envases que se venden por caja o por unidad. Compará la grabación, la transcripción, el resumen aprobado y lo que finalmente se registra. El resultado esperado es que cada diferencia quede aclarada, no que el asistente adivine.
 
-Tu equipo sigue las conversaciones en la bandeja compartida. Cuando tiene que resolver una duda, marca **Necesita humano** para que el asistente deje de contestar en ese chat. Responder o asignarse la conversación no lo pausa.
+Cuando haga falta aclarar una cantidad con el comercio, tocá **Atender yo** en la bandeja para pausar al asistente. Si solo respondés o te asignás la conversación, sigue activo.
 
 En una [demo](/demo) podemos revisar tu vocabulario de pedidos y definir la [conexión necesaria](/integraciones). La transcripción aporta el texto; el catálogo y las reglas de tu distribuidora permiten convertirlo en una compra que se pueda registrar.

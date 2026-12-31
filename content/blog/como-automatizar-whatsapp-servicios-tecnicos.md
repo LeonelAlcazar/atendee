@@ -11,7 +11,7 @@ summary: >-
   puede mirar la foto de la etiqueta en la bandeja y verificar modelo y
   repuesto antes de presupuestar.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: inmuebles-y-hogar
 rubro: ninguno
 sector: Servicios técnicos a domicilio
@@ -128,7 +128,7 @@ Lo mismo con “esperando repuesto”, una de las respuestas que más se repiten
 
 Tu gente no está mirando una pantalla. La bandeja funciona en el navegador del celu, así que un técnico puede leer, responder y dejar una nota entre una casa y otra. Lo que no hay es un llamado: cuando el asistente deriva, la conversación queda marcada y espera a que alguien la abra. Si un reclamo no puede esperar, tiene que haber una persona con esa tarea durante el día.
 
-El chat se cierra solo 12 horas después del último mensaje del cliente, así que el que vuelve a la semana por la misma heladera arranca otra vez con el asistente, que tiene en cuenta la conversación en curso y no la visita anterior. Si ese reclamo lo quiere seguir un técnico, tiene que pasar el chat a Necesita humano: mandar un mensaje desde la bandeja no lo frena.
+Si el cliente vuelve a escribir por la misma heladera y el chat ya se cerró, el asistente puede volver a responder. Para retomar el reclamo, el técnico puede revisar la orden de la visita anterior y tocar «Atender yo» en la conversación. Responder desde la bandeja deja activo al asistente.
 
 Con el envío a pedido habilitado, tu agenda le indica a Atende cuándo recordar la visita. Incluí la franja de llegada para que el cliente pueda organizarse y avisar si cambió el acceso. [Mensaje de recordatorio para una visita técnica a domicilio](/blog/recordatorio-de-turnos-para-servicio-tecnico-a-domicilio).
 

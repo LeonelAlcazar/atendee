@@ -12,7 +12,7 @@ summary: >-
   conexión se arma a pedido. Atende trabaja en WhatsApp. Si necesitás campañas, anuncios integrados
   o casos de clientes a la vista, Cliengo te conviene más.
 publishedAt: '2026-11-06'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - Cliengo
@@ -42,9 +42,9 @@ faq:
       herramienta que actúa. Pedí que te lo muestren con tu sistema.
   - q: ¿Atende se conecta a cualquier agenda?
     a: >-
-      No hay conectores genéricos. Cada conexión se arma a pedido para tu negocio, y
-      primero hay que ver qué sistema usás. Sin conexión, el asistente junta el pedido
-      y tu equipo lo confirma.
+      Podés activar Turnos en Atende y configurar servicios, profesionales y
+      horarios. Para reservar en otra agenda hace falta una conexión a pedido,
+      si tu sistema la admite. Sin acceso a la agenda, tu equipo confirma la visita.
 sources:
   - title: 'Cliengo: inicio'
     url: 'https://www.cliengo.com/'
@@ -115,11 +115,11 @@ Acá se juega casi toda la comparación. Cliengo describe [cuatro formas de agen
 
 | Criterio | Cliengo | Atende |
 | --- | --- | --- |
-| Qué conectás | Cualquier agenda con API, según su guía | Lo que uses, con una conexión hecha para tu negocio |
-| Quién la arma | Acompañamiento en español. Integraciones a medida en Corporate | Nosotros, a pedido |
-| Conexión con WhatsApp | Coexistence y API, sobre la Cloud API | QR o código. API oficial de Meta en espacios habilitados |
+| Qué conectás | Cualquier agenda con API, según su guía | [Turnos de Atende](/servicios/turnos-whatsapp) u otra agenda que permita la integración |
+| Quién la arma | Acompañamiento en español. Integraciones a medida en Corporate | Configurás Turnos desde el panel. Otra agenda se conecta a pedido |
+| Conexión con WhatsApp | Coexistence y API, sobre la Cloud API | Vinculación por QR o código. Para usar la API oficial, revisá si aparece «Conectar con Meta» y consultá por tu número |
 | Canales | Web, WhatsApp, Instagram, Messenger | Solo WhatsApp, un número por espacio |
-| Campañas | Sí | Textos recurrentes en WhatsApp por contacto o etiqueta |
+| Campañas | Sí | Mensajes recurrentes por contacto, etiqueta o planilla. Con Meta requieren una plantilla aprobada |
 | Plazos | Publica plazos | No damos plazos: depende de tu sistema |
 | Opiniones de terceros | Muestra testimonios en su sitio. Capterra nos bloqueó, así que no citamos puntajes | Todavía no tenemos reseñas públicas |
 
@@ -132,7 +132,7 @@ Atende no es la opción si:
 - Mandás campañas de WhatsApp y querés armarlas desde la misma herramienta.
 - Captás con anuncios que abren chats de WhatsApp. Su [comparación con ManyChat](https://guiawabusiness.cliengo.com/comparativas/cliengo-vs-manychat) dice que ese es su foco.
 - Tu web es un canal de ventas y querés el chat ahí también.
-- Querés empezar hoy mismo con un plan publicado y una prueba, sin esperar a que nadie arme nada.
+- Necesitás probar reservas reales en otra agenda desde el chat de prueba. En Atende ese chat permite ensayar respuestas, sin reservar turnos.
 - Necesitás ver casos de otras empresas antes de decidir.
 
 ## Cuándo mirar otra opción
@@ -155,7 +155,7 @@ Lo que hoy podemos mostrar funcionando es una demo para una concesionaria de mot
 
 ## Lo que perdés frente a Cliengo
 
-Atende concentra la atención en un número de WhatsApp por espacio. Tu equipo ve las imágenes y documentos que recibe y puede escuchar las notas de voz. Con la IA activa, el asistente usa la transcripción disponible. Desde Contactos podés programar textos recurrentes para contactos o etiquetas.
+Atende concentra la atención en un número de WhatsApp por espacio. Tu equipo ve las imágenes y documentos que recibe y puede escuchar las notas de voz. Con la IA activa, el asistente usa la transcripción disponible. Desde Contactos también podés programar envíos según un filtro de una planilla conectada, como en estos [recordatorios de pago desde Google Sheets](/blog/recordatorios-de-pago-por-whatsapp-desde-google-sheets).
 
 Si tu espacio usa la API oficial, Meta cobra [sus mensajes](https://developers.facebook.com/docs/whatsapp/pricing) directamente a tu negocio, con el medio de pago que cargás en WhatsApp Manager.
 

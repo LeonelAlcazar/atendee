@@ -8,12 +8,12 @@ summary: >-
   Quedate en Kommo si tus vendedores trabajan sobre un embudo: etapas, tareas y
   seguimiento de cada oportunidad, porque Atende no es un CRM. Hoy Kommo también
   vende reservas y agentes de IA. Mirá alternativas si te sobra el CRM y lo que
-  querés es cotizar y registrar al interesado en el WhatsApp que ya usás, sin
-  mínimos de seis meses por usuario. Atende hace eso conectado a tu sistema, con
-  la conexión armada a pedido, solo en WhatsApp. El número se conecta con la API
-  oficial de Meta.
+  querés es cotizar y registrar al interesado por WhatsApp. Atende anota la
+  consulta en Google Sheets con permiso de escritura. Para cotizar en tu sistema
+  armamos una conexión a medida. Podés vincular tu número con QR o código y,
+  en espacios habilitados, usar la API oficial de Meta.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - Kommo
@@ -38,9 +38,10 @@ faq:
       en el plan Pro. Pedí que te lo muestren con tu agenda antes de contratar.
   - q: ¿Atende reemplaza un CRM?
     a: >-
-      No. Atende tiene bandeja, etiquetas, responsable y notas, pero no embudos ni
-      campos a medida. Lo que puede hacer, conectado a tu sistema, es registrar al
-      interesado en tu CRM o planilla. Esa conexión se arma a pedido.
+      Atende tiene bandeja, etiquetas, responsable y notas. Si necesitás un
+      embudo de ventas con etapas y tareas, mantené tu CRM. Para registrar un
+      interesado en Google Sheets, conectá la planilla con permiso para anotar.
+      El registro en tu CRM requiere una integración a medida.
   - q: ¿Qué es el Plan CRM de Atende?
     a: >-
       Es un plan manual: bandeja compartida, etiquetas y notas, sin asistente ni
@@ -93,18 +94,18 @@ La página aclara que "el pago mensual no está disponible actualmente", que tod
 
 Sobre esos cargos, confirmá el dato vigente. [Meta cobra](https://developers.facebook.com/docs/whatsapp/pricing) desde el 1 de octubre de 2026 los mensajes de servicio a partir del 1.001 de cada mes, por número. Si alguna página todavía dice que esos mensajes son gratis, pedí el dato actualizado.
 
-Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio.
+Consultá los [planes vigentes de Atende](/precios) sin crear una cuenta. Las conexiones a medida se cotizan para cada negocio.
 
 ## Qué comprás en cada caso
 
 | Criterio | Kommo | Atende |
 | --- | --- | --- |
 | Centro del producto | CRM: embudo, etapas, tareas | Asistente en tu WhatsApp y bandeja compartida |
-| Registro de oportunidades | Dentro de Kommo | En tu CRM o planilla, conectado a pedido |
-| Reservas | Página, calendario y agente propios | Conectado a tu agenda, la que ya usás |
-| Quién lo configura | Tu equipo, con sus bots y agentes | Vos cargás el contexto y nosotros armamos la conexión |
+| Registro de oportunidades | Dentro de Kommo | En Google Sheets con permiso para anotar o en tu CRM con una conexión a medida |
+| Reservas | Página, calendario y agente propios | [Turnos de Atende](/servicios/turnos-whatsapp) activo con servicios y horarios configurados. Otra agenda requiere una conexión a pedido |
+| Quién lo configura | Tu equipo, con sus bots y agentes | Desde el panel definís las instrucciones del asistente, configurás Turnos y conectás planillas |
 | Canales | WhatsApp, Instagram, TikTok, Messenger y más | Solo WhatsApp, un número por espacio |
-| Conexión con WhatsApp | Flujo con cuenta de Meta | API oficial de Meta |
+| Conexión con WhatsApp | Flujo con cuenta de Meta | Vinculación por QR o código. Para usar la API oficial, consultá si tu espacio y número tienen habilitada la conexión con Meta |
 | Contrato | Mínimo 6 meses, en dólares | Planes en la [página de precios](/precios). Las condiciones se ven al pagar |
 
 ## Cuándo Kommo es mejor elección
@@ -130,7 +131,7 @@ Lo que hoy podemos mostrar funcionando es justo esto: una demo para una concesio
 >
 > **Asistente:** Listo, te anoté como interesado en la 150 negra en 12 cuotas.
 
-Conectado a tu sistema, Atende cotiza y registra al interesado, y esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta los datos y tu equipo los confirma. Tu vendedor ve toda la conversación y sigue desde la bandeja. Más en [concesionarias e inmobiliarias](/casos-de-uso/concesionarias-e-inmobiliarias) y en [qué hace falta para conectar tu CRM](/integraciones).
+Para [anotar al interesado en Google Sheets](/blog/registrar-leads-de-whatsapp-en-google-sheets), conectá la planilla con permiso para anotar. El cálculo de las cuotas y el registro en un CRM requieren una conexión a medida con tu sistema. Sin conexión, el asistente junta los datos y tu equipo hace la cotización y confirma la carga. Tu vendedor ve la conversación y sigue desde la bandeja. Más en [concesionarias e inmobiliarias](/casos-de-uso/concesionarias-e-inmobiliarias) y en [qué hace falta para conectar tu CRM](/integraciones).
 
 ## Si estás entre Kommo y Whaticket
 

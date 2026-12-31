@@ -14,7 +14,7 @@ salesIntro:
   - 'Cada comercio sabe qué quedó cargado y qué falta confirmar del reparto.'
   - 'Tu equipo supervisa la operación y decide las excepciones al horario de corte.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'distribuidores', 'reparto', 'horario de corte']
 related:
@@ -97,7 +97,7 @@ El cierre ocurre después del resultado exitoso de la herramienta. Si el cliente
 
 ## Supervisión y prueba antes de ampliar el circuito
 
-Definí quién revisa las excepciones cerca del corte y quién resuelve el reparto pendiente. La bandeja compartida permite seguir la conversación; para que continúe una persona sin respuestas del asistente, marcá **Necesita humano**. Asignarse el chat o responder desde allí no lo pausa.
+Definí quién revisa las excepciones cerca del corte y quién resuelve el reparto pendiente. En la bandeja compartida, tocá **Atender yo** para que el asistente deje de responder mientras coordinás la entrega. Si solo respondés o te asignás el chat, el asistente sigue activo.
 
 Probá un caso antes del corte, otro después, un feriado y un agregado a una compra ya preparada. Revisá tanto el mensaje al comercio como el estado escrito en tu sistema. Una regla entendida en el chat pero guardada con otra fecha sigue siendo un problema operativo.
 

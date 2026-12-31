@@ -264,24 +264,24 @@ describe('Markdown publication boundary', () => {
     expect(article).toMatchObject({
       headline: post.title,
       abstract: post.summary,
-      datePublished: '2026-09-10T09:00:00-03:00',
-      dateModified: '2026-09-10T09:00:00-03:00',
+      datePublished: '2026-09-10T00:00:00-03:00',
+      dateModified: '2026-09-10T00:00:00-03:00',
       wordCount: post.wordCount,
     });
     expect(
       graph.find((node) => node['@type'] === 'WebPage'),
-    ).toMatchObject({ dateModified: '2026-09-10T09:00:00-03:00' });
+    ).toMatchObject({ dateModified: '2026-09-10T00:00:00-03:00' });
     expect(postMetadata(post).openGraph).toMatchObject({
       type: 'article',
-      publishedTime: '2026-09-10T09:00:00-03:00',
-      modifiedTime: '2026-09-10T09:00:00-03:00',
+      publishedTime: '2026-09-10T00:00:00-03:00',
+      modifiedTime: '2026-09-10T00:00:00-03:00',
     });
     const feed = load(
       createBlogFeed([{ ...post, title: 'Atende & WhatsApp <guía>' }]),
       { xml: true },
     );
     expect(feed('item title').text()).toBe('Atende & WhatsApp <guía>');
-    expect(feed('item pubDate').text()).toBe('Thu, 10 Sep 2026 12:00:00 GMT');
+    expect(feed('item pubDate').text()).toBe('Thu, 10 Sep 2026 03:00:00 GMT');
   });
 });
 

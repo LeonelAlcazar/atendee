@@ -13,7 +13,7 @@ summary: >-
   fechas y ocupación, y recepción confirma. Es atención administrativa: una
   urgencia del huésped va siempre por teléfono a recepción.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: gastronomia-y-turismo
 sector: Hoteles y alojamientos
 tags:
@@ -102,13 +102,13 @@ El asistente puede contestar horario de desayuno, clave de wifi si la cargaste, 
 
 - **Una urgencia no entra por WhatsApp.** Dejá indicado que ante un problema de seguridad o de salud el asistente dé el teléfono de recepción y derive, sin indicaciones médicas: un huésped que se siente mal necesita una persona.
 - **Cada turno necesita un responsable.** Que la planilla de recepción diga quién revisa la bandeja, también de noche.
-- **Responder desde recepción no alcanza.** Para que el asistente se corra, pasá el chat a Necesita humano. Esa marca no dura toda la estadía: a las 12 horas del último mensaje del huésped la conversación se cierra, y si vuelve a escribir atiende el asistente.
+- **Para atender desde recepción, tocá «Atender yo».** Si solo respondés desde la bandeja, el asistente sigue activo. Después de un cierre por inactividad, revisá el estado cuando el huésped vuelva a escribir durante la estadía.
 - **Las notas internas no le llegan.** “La 204 sale tarde” en una nota ayuda a tu equipo, pero no cambia lo que contesta el asistente.
 
 El asistente contesta a cualquier hora, siempre que el servicio y la línea del hotel estén conectados, y aun así no reemplaza a un recepcionista de guardia. Si de noche no hay nadie, que el contexto lo diga: el asistente va a decir qué puede hacer y qué queda para la mañana.
 
 ## Mensajes antes de la llegada: a pedido y con cuidado
 
-Mandarle a cada huésped las instrucciones el día anterior suena simple, pero Atende no arranca conversaciones por su cuenta. Se puede armar a pedido. Antes de pedirlo, sabé que la línea va por la API oficial de Meta: pasadas 24 horas desde el último mensaje del huésped, Meta solo deja escribirle con una plantilla aprobada, y se la cobra al hotel. Un mensaje que el huésped no espera, además, suma riesgo de restricción.
+Para enviar las instrucciones el día anterior a la llegada, podemos evaluar una conexión con el sistema de reservas del hotel. Podés vincular el teléfono por QR o código. Si usás la API oficial de Meta, fuera de las 24 horas desde el último mensaje del huésped necesitás una plantilla aprobada y Meta cobra el envío. Pedile permiso al huésped antes de mandarle avisos.
 
 Hay una alternativa más simple: en la confirmación de la reserva, invitá al huésped a escribir antes de salir. Cuando lo haga, el asistente le responde cómo llegar, el horario y la cochera con lo que cargaste.

@@ -203,7 +203,7 @@ export const landing = {
       },
       {
         title: 'Prepará la primera tarea',
-        text: 'Configurá Turnos o conectá tu planilla. Para atender clientes, revisá la conexión de tu número y elegí un plan con IA.',
+        text: 'Configurá Turnos o conectá tu planilla. Elegí un plan con IA y vinculá WhatsApp con QR o código.',
       },
     ],
   },
@@ -217,6 +217,7 @@ export const landing = {
       { href: '/precios', label: 'Precios' },
       { href: '/integraciones', label: 'Integraciones' },
       { href: '/casos-de-uso/comercios-y-distribuidoras', label: 'Stock y pedidos para comercios' },
+      { href: '/blog/pedidos-de-whatsapp-en-google-sheets', label: 'Plantillas de pedidos en Google Sheets' },
       { href: '/blog/bot-de-whatsapp', label: 'Qué es un bot de WhatsApp' },
       { href: '/blog/recordatorios-de-turnos-por-whatsapp', label: 'Recordatorios de turnos' },
       { href: '/blog/mensajes-de-recordatorio-de-turnos', label: 'Mensajes para confirmar turnos' },

@@ -28,8 +28,26 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   reactStrictMode: true,
+  async headers() {
+    return [{
+      source: '/plantillas/:file.csv',
+      headers: [
+        { key: 'Content-Type', value: 'text/csv; charset=utf-8' },
+        { key: 'Content-Disposition', value: 'attachment' },
+      ],
+    }];
+  },
   async redirects() {
-    return guideRedirects;
+    // Only the old production alias. Preview deployments must stay accessible.
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host' as const, value: 'atende-nine[.]vercel[.]app' }],
+        destination: 'https://www.atende.com.ar/:path*',
+        permanent: true,
+      },
+      ...guideRedirects,
+    ];
   },
 };
 

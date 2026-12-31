@@ -8,12 +8,12 @@ summary: >-
   Antes de buscar una alternativa a WhatsApp Business, fijate si tu cuenta tiene
   el agente de IA de Meta: responde preguntas, recomienda productos y junta datos.
   Si eso te alcanza, quedate. El acceso en Argentina depende de cada cuenta. Mirá
-  otra opción si necesitás que el turno o el pedido queden registrados en tu
-  sistema, o que todo tu equipo trabaje en una bandeja. Atende hace eso conectado a
-  tu sistema, con la conexión armada a pedido, y conectás tu número con la API
-  oficial de Meta.
+  otra opción si necesitás que el turno o el pedido queden registrados mientras
+  tu equipo supervisa desde la bandeja. Atende reserva en Turnos y registra
+  pedidos en Google Sheets con permiso para anotar. Podés vincular el número
+  por QR, con código o, según disponibilidad, con la API oficial de Meta.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - WhatsApp Business
@@ -39,9 +39,9 @@ faq:
       acceso, probala con un turno real antes de contar con eso.
   - q: ¿Cuánto cuesta el agente de Meta?
     a: >-
-      Meta dice que es gratuito cada mes hasta una cantidad permitida, que no detalla
-      en lo que leímos. Meta One suma más capacidad desde USD 14,99 por mes, con precios
-      que varían por región. En la API, Meta cobra USD 2 por millón de tokens.
+      El agente en la app tiene una cantidad de uso gratis por mes. Revisá en
+      tu cuenta qué incluye y cuánto cuesta ampliar la capacidad. Los cargos
+      de la API oficial son independientes de la suscripción a Meta One.
   - q: ¿Tengo que apagar el agente de Meta para usar Atende?
     a: >-
       Te lo recomendamos. Si los dos están prendidos, el contacto puede recibir dos
@@ -112,8 +112,8 @@ Un dato más para no comprar humo: el [anuncio global](https://about.fb.com/news
 ## Lo que cuesta quedarte en Meta
 
 - **App y agente básico.** [Meta dice](https://whatsappbusiness.com/es-la/products/business-app-meta-one/) que el agente es "gratuito para usar cada mes hasta una cantidad permitida". Esa cantidad no figura en lo que leímos.
-- **Más capacidad.** [Meta One](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) ofrece planes para empresas desde USD 14,99 por mes, con "more access to Meta Business Agent on WhatsApp", y avisa que planes y precios varían por región y cuenta.
-- **Por la API.** [Meta cobra](https://developers.facebook.com/docs/whatsapp/pricing) USD 2 por millón de tokens, y calcula entre 4 y 5 centavos de dólar por mensaje. Desde el 1 de octubre de 2026 además cobra los mensajes de servicio desde el 1.001 de cada mes, por número.
+- **Más capacidad.** [Meta One](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) ofrece más acceso al agente. Los planes y precios varían según la región y la cuenta.
+- **Por la API oficial.** Revisá [las tarifas vigentes de Meta](https://developers.facebook.com/docs/whatsapp/pricing) según el tipo de mensaje que querés enviar.
 
 Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio. Para armar la cuenta completa, mirá [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp).
 
@@ -124,10 +124,10 @@ Los planes vigentes están en la [página de precios](/precios), sin crear una c
 | Contestar a mano | Sí | Sí | Sí, desde la bandeja |
 | Responder preguntas con IA | No | Sí, si tu cuenta tiene acceso | Sí, en los planes con IA |
 | Recomendar según catálogo | Mostrás el catálogo | Sí | Con lo que le cargues |
-| Reservar el turno en tu agenda | No | Con calendario de Google, si la opción te aparece. No lo confirmamos para Argentina | Conectado a tu agenda, a pedido |
-| Registrar un pedido en tu sistema | No | No aparece en lo que abrimos | Conectado a tu sistema, a pedido |
+| Reservar el turno en tu agenda | No | Con calendario de Google, si la opción te aparece. No lo confirmamos para Argentina | Con Turnos configurado en Atende o una agenda conectada a pedido |
+| Registrar un pedido en tu sistema | No | No aparece en lo que abrimos | En Google Sheets con permiso para anotar o en tu sistema con una conexión a pedido |
 | Varias personas | [Teléfono y hasta 4 dispositivos](https://faq.whatsapp.com/647349420360876) | [Hasta 10 con suscripción](https://faq.whatsapp.com/395911122612120/?cms_platform=android), si está disponible | Bandeja compartida, cada uno con su cuenta |
-| Conexión | App oficial | App oficial | API oficial de Meta |
+| Conexión | App oficial | App oficial | QR, código o API oficial de Meta si está habilitada |
 
 ## Cuándo te alcanza con Meta
 
@@ -152,13 +152,13 @@ Una peluquería con tres sillones no necesita que le contesten mejor. Necesita q
 >
 > **Asistente:** Listo, te reservé el sábado a las 9:30.
 
-Conectado a tu agenda, Atende reserva el turno mientras vos atendés, y tu equipo ve toda la conversación en la misma bandeja. Esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta el pedido y tu equipo lo confirma. Mirá [cómo se arma la conexión con tu agenda](/integraciones) y [peluquerías y estética](/casos-de-uso/peluquerias-y-estetica).
+En Atende podés configurar Turnos con los servicios y horarios del salón. Si ya usás otra agenda, revisamos [cómo conectarla a pedido](/integraciones). El asistente confirma la reserva cuando la agenda la guarda y recepción sigue la conversación en la bandeja. Sin acceso a la agenda, el asistente junta el pedido y tu equipo lo confirma. Mirá otros ejemplos para [peluquerías y estética](/casos-de-uso/peluquerias-y-estetica).
 
 Para trabajar entre varios, [WhatsApp para varios usuarios](/blog/whatsapp-varios-usuarios) explica el flujo real. Si comparás con más herramientas, la [comparativa por tipo de negocio](/blog/chatbots-whatsapp-argentina-comparativa) las agrupa por necesidad.
 
 ## Qué tenés que aceptar con Atende
 
-Frente a la app, el punto más fuerte en contra es que sumás a un tercero entre tu negocio y WhatsApp. Atende conecta tu número con la API oficial de Meta: por esa vía [Meta cobra por mensaje](https://developers.facebook.com/docs/whatsapp/pricing), directo a tu negocio, y [fuera de las 24 horas](https://whatsappbusiness.com/es-la/policy/) solo van plantillas. Tampoco podemos prometer que WhatsApp no restrinja un número.
+Atende suma un proveedor a la atención de tu negocio. Desde el panel podés vincular WhatsApp con QR o código. Esas opciones son distintas de la API oficial de Meta, que podés elegir si está habilitada para tu espacio. Por esa vía, [Meta cobra sus mensajes](https://developers.facebook.com/docs/whatsapp/pricing) directamente a tu negocio y [fuera de las 24 horas desde el último mensaje del cliente](https://whatsappbusiness.com/es-la/policy/) necesitás una plantilla aprobada. Ninguna modalidad garantiza que WhatsApp no restrinja tu número.
 
 Cada espacio atiende un número. Tu equipo recibe audios, fotos y documentos de chats individuales en la bandeja. Con el asistente activo, una transcripción puede servir para entender el modelo o el horario que pide el cliente. Probá con un pedido incompleto y comprobá qué aclara antes de avanzar.
 

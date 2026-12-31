@@ -1,22 +1,20 @@
 ---
-title: 'Cuánto cuesta automatizar WhatsApp en Argentina: la cuenta por unidad'
-seoTitle: 'Cuánto cuesta automatizar WhatsApp: costos y tarifas de Meta'
+title: 'Cuánto cuesta automatizar WhatsApp para tomar pedidos en Argentina'
+seoTitle: 'Cuánto cuesta automatizar WhatsApp en Argentina'
 description: >-
-  La cuenta por unidad para automatizar WhatsApp: suscripción, tarifas de Meta
-  desde octubre de 2026 en Argentina, implementación, conexión y tiempo del equipo.
+  Calculá el costo de tomar pedidos y dar turnos por WhatsApp. Compará planes de Atende,
+  respuestas por chat, conexión con tu sistema y cargos de la API de Meta.
 summary: >-
-  Automatizar WhatsApp se paga en cinco partes: la suscripción de la
-  herramienta, los mensajes de Meta si vas por la API oficial, la implementación,
-  la conexión con tus sistemas y el tiempo de tu equipo. Desde el 1 de octubre de
-  2026, Meta cobra en Argentina USD 0,026 por mensaje de servicio o de utilidad y
-  USD 0,0618 por mensaje de marketing, con 1.000 de servicio gratis por número y
-  por mes. Si tu espacio de Atende usa la API oficial, Meta se las cobra
-  directamente a tu negocio.
+  Para estimar el costo de automatizar WhatsApp, multiplicá los chats que vas a
+  delegar por las respuestas que necesita cada uno. Buscá un plan que cubra ese
+  consumo y sumá las horas del equipo, la configuración inicial y las conexiones
+  a medida. Si usás la API oficial de Meta, calculá los cargos de mensajería por
+  separado según el destino y la categoría.
 salesIntro:
-  - "Poné precio a una tarea concreta, como registrar un pedido de WhatsApp en tu sistema. En Atende esa conexión se arma a pedido y el equipo supervisa cada conversación."
-  - "Para comparar propuestas, separá la cantidad de respuestas que vas a usar, el trabajo de conexión y las horas que sigue poniendo tu equipo."
+  - "Calculá cuánto te costaría registrar un pedido desde WhatsApp. Con Google Sheets conectado y permiso para anotar, Atende guarda la compra y tu equipo la revisa."
+  - "Compará las respuestas del plan, las integraciones que necesitás y el tiempo de tu equipo."
 publishedAt: '2026-09-10'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-31'
 showPlanPrices: true
 category: guias
 tags:
@@ -32,30 +30,27 @@ related:
 faq:
   - q: ¿Cuánto cobra Meta por mensaje en Argentina?
     a: >-
-      Según la tarifa de lista vigente desde el 1 de octubre de 2026, USD 0,026
-      por mensaje de servicio, utilidad o autenticación entregado y USD 0,0618
-      por mensaje de marketing. Aplica en la API oficial, y tu proveedor puede
-      sumar sus propios cargos. Confirmá el valor en la página de Meta antes de
-      presupuestar.
-  - q: ¿Los mensajes de servicio de WhatsApp siguen siendo gratis?
+      En la API oficial el importe depende del país del destinatario y la
+      categoría del mensaje. Revisá la tarifa vigente para Argentina en la
+      moneda de tu cuenta y si te corresponde algún tramo sin cargo.
+  - q: ¿Una respuesta del asistente equivale a un mensaje facturado por Meta?
     a: >-
-      Ya no del todo. Desde el 1 de octubre de 2026 Meta los cobra por mensaje.
-      Cada número tiene 1.000 mensajes de servicio entregados gratis por mes, que
-      no se acumulan, y Meta cobra desde el 1.001. Lo que escribe el cliente no
-      se cobra nunca.
+      Son dos cuentas distintas. El plan de Atende cuenta las respuestas
+      del asistente. Si usás la API oficial, Meta factura según sus reglas de
+      mensajería. Un aviso programado por tu equipo puede generar un cargo
+      de Meta aunque no haya una respuesta del asistente.
   - q: ¿Si conecto WhatsApp por QR pago tarifas de Meta?
     a: >-
-      Meta publica sus tarifas por mensaje solo para WhatsApp Business Platform,
-      la API oficial. Si conectás por QR, el número sigue en la app, así que esas
-      tarifas no aplican. Es nuestra lectura de sus páginas, no una frase de Meta.
-      En Atende esas tarifas aplican si tu espacio usa la API oficial. Meta se
-      las cobra directamente a tu negocio.
+      El QR por sí solo no te dice qué conexión usa la herramienta. Preguntá si
+      los mensajes salen por la API oficial de Meta o por un dispositivo
+      vinculado a la app. En Atende, cuando usás la API oficial, Meta cobra
+      los mensajes que correspondan directamente a tu negocio.
   - q: ¿La conexión con mi agenda o mi stock viene en el plan?
     a: >-
-      No. Los planes con IA traen responder, derivar, cerrar conversaciones,
-      recordar datos y mandar fotos y videos. Reservar turnos, consultar stock o
-      registrar pedidos necesita una conexión con tu sistema, que se arma a
-      pedido para tu negocio. Pedí ese alcance por escrito.
+      Depende de dónde guardes los datos. Podés configurar Turnos en Atende o
+      conectar Google Sheets desde el panel para consultar stock. Para registrar
+      pedidos en la planilla habilitá la escritura. Si usás una agenda externa
+      o un sistema de gestión propio, pedí una cotización para esa conexión.
   - q: ¿Cuánto cuesta Atende?
     a: >-
       Consultá los precios vigentes en el catálogo de esta guía o en la página
@@ -85,7 +80,7 @@ sources:
 ---
 Para calcular cuánto cuesta registrar pedidos o reservar turnos por WhatsApp, sumá la suscripción, los mensajes que cobra Meta si usás su API oficial, la puesta en marcha, la conexión con tu sistema y las horas de tu equipo. En Atende, cada plan con IA incluye respuestas del asistente por mes. Con la API oficial, Meta le cobra sus mensajes directamente a tu negocio.
 
-Esta guía arma esa cuenta, con las tarifas de Meta para Argentina vigentes desde el 1 de octubre de 2026. Para ver qué entra en los planes de Atende, andá a [precios](/precios). Si todavía no sabés si tenés que pagar algo, empezá por [bot de WhatsApp gratis o pago](/blog/bot-de-whatsapp-gratis-o-pago).
+Para ver qué entra en los planes de Atende, andá a [precios](/precios). Si todavía no sabés si tenés que pagar algo, empezá por [bot de WhatsApp gratis o pago](/blog/bot-de-whatsapp-gratis-o-pago).
 
 ## Las cinco partes de la cuenta
 
@@ -101,50 +96,30 @@ La mayoría de las propuestas muestra una o dos de estas filas. Tu trabajo al co
 
 ## Cuánto cobra Meta por mensaje en Argentina
 
-Estas tarifas aplican si tu número está en WhatsApp Business Platform, la API oficial, ya sea directo o con un proveedor. Meta cobra por mensaje entregado, según la categoría y el país del contacto. Lo que te escribe el cliente no se cobra.
+Para hacer la cuenta con tu propio volumen, abrí el [tarifario de WhatsApp Business Platform](https://developers.facebook.com/docs/whatsapp/pricing) y elegí el país del destinatario y la moneda de facturación. Separá los mensajes de servicio de las plantillas de utilidad, autenticación y marketing. Consultá las condiciones de cada categoría, los tramos sin cargo y los descuentos que correspondan a tu cuenta.
 
-| Categoría | Para qué se usa | USD por mensaje | ARS por mensaje |
-| --- | --- | ---: | ---: |
-| Servicio | Responder dentro de la ventana de 24 horas | 0,026 | 37,6798 |
-| Utilidad | Plantillas con avisos de una operación, como una confirmación | 0,026 | 37,6798 |
-| Autenticación | Plantillas con códigos de verificación | 0,026 | 37,6798 |
-| Marketing | Plantillas de promociones | 0,0618 | 89,562 |
+| Tipo de mensaje | Ejemplo de tu negocio | Dato que necesitás |
+| --- | --- | --- |
+| Servicio | Responder una consulta de stock | Respuestas entregadas sujetas a cobro |
+| Utilidad | Recordar un turno confirmado | Avisos facturables según la categoría de la plantilla |
+| Marketing | Enviar una promoción autorizada | Plantillas promocionales entregadas |
+| Autenticación | Enviar un código de acceso | Códigos entregados por la plataforma |
 
-Son las tarifas de lista para Argentina, vigentes desde el 1 de octubre de 2026, consultadas el 6 de noviembre de 2026 en las [planillas que publica Meta](https://developers.facebook.com/docs/whatsapp/pricing). La moneda se elige al crear la cuenta de mensajería, así que mirá en cuál estás. Meta actualiza estos valores: confirmalos ahí antes de presupuestar.
+Multiplicá **mensajes facturables × tarifa de la categoría** para cada fila y sumá los subtotales en la misma moneda. Revisá el detalle de un mes en tu cuenta antes de proyectar el siguiente. Si tu proveedor incluye parte de la mensajería en el abono, descontá esa parte para no contarla dos veces.
 
-Lo que hay que saber para usar bien esa tabla:
+## Ejemplo de cálculo para un comercio
 
-- **Servicio dejó de ser gratis.** Era gratis desde noviembre de 2024. Desde el 1 de octubre de 2026 [Meta volvió a cobrarlo](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages), a la misma tarifa que utilidad y autenticación en cada mercado, sin descuentos por volumen. La [página comercial de precios](https://whatsappbusiness.com/es-la/products/platform-pricing/) de WhatsApp todavía decía lo contrario el 6 de noviembre de 2026; acá seguimos la documentación técnica y las planillas, que traen fecha y valor.
-- **Quedan 1.000 gratis.** Cada número tiene 1.000 mensajes de servicio entregados gratis por mes. No se acumulan y Meta cobra desde el 1.001.
-- **Utilidad dentro de la ventana también se paga.** Era gratis desde julio de 2025.
-- **Los anuncios abren una ventana sin cargo.** Si el contacto llega desde un anuncio que lleva a WhatsApp y le respondés, Meta no cobra servicio, utilidad, autenticación ni marketing en esa ventana, que puede durar hasta 7 días.
-- **Se cobra por mensaje, no por conversación.** Es así desde julio de 2025. Si un presupuesto te habla de “conversaciones de Meta”, está desactualizado.
-- **Sin medio de pago, se corta.** Si la cuenta no tiene uno cargado, Meta deja de entregar los mensajes de servicio cuando se termina el cupo gratis. Preguntale a tu proveedor cómo lo resuelve.
+Si delegás 300 consultas por mes y el asistente responde tres veces por consulta, necesitás unas 900 respuestas. Si en 60 de esos chats el cliente pide cambiar el talle y el asistente contesta dos veces más, agregá 120. El total estimado sube a **1.020 respuestas**. Probá ambos escenarios en la [calculadora de planes](/precios#calculadora).
 
-### Un mes de ejemplo
-
-Los volúmenes de esta tabla son inventados para mostrar la cuenta; las tarifas son las de lista de Meta para un número en Argentina.
-
-| Concepto | Cantidad | Cuenta | USD |
-| --- | ---: | --- | ---: |
-| Mensajes de servicio entregados | 3.500 | (3.500 − 1.000) × 0,026 | 65,00 |
-| Plantillas de utilidad fuera de la ventana | 400 | 400 × 0,026 | 10,40 |
-| Plantillas de marketing | 300 | 300 × 0,0618 | 18,54 |
-| **Total de Meta en el mes** | | | **93,94** |
-
-Falta lo que sume tu proveedor y los impuestos que correspondan: preguntá las dos cosas. Fijate además en un detalle que antes no pesaba: como se cobra por mensaje, un bot que contesta en tres globos cuesta el triple que uno que contesta en uno.
-
-### Si el que contesta es el agente de Meta
-
-Para quien usa [Meta Business Agent](/blog/agente-ia-whatsapp-business-meta) por la API, Meta cobra aparte: USD 2 por millón de tokens, y calcula unos 4 a 5 centavos de dólar por mensaje, según la complejidad. Ese cargo no tiene descuentos por volumen ni mensajes gratis, y sigue corriendo dentro de la ventana de los anuncios. En la app, Meta vende más capacidad del agente con [Meta One, desde USD 14,99 por mes](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/), y aclara que planes y precios varían según la región y la cuenta.
+Ahora separá los avisos de retiro que inicia tu sistema. Si se enviaron 80 plantillas de utilidad y las 80 figuran como facturables, su costo de mensajería es 80 veces la tarifa de utilidad de tu cuenta. Sumalo al costo de la atención por la API. Si el envío sale de tu sistema, también necesitás presupuestar esa conexión.
 
 ## Qué cambia en la cuenta según cómo conectes tu número
 
-En Atende podés vincular tu número con un QR o un código. La API oficial de Meta está disponible para espacios habilitados. La forma de conexión cambia qué mensajes cobra Meta.
+En la pantalla WhatsApp de Atende podés vincular un dispositivo por QR o código. Si tu espacio ofrece «Conectar con Meta», consultá si tu número puede usar la API oficial antes de presupuestar.
 
-**Por la API oficial** corren las tarifas de arriba, y fuera de la ventana de 24 horas [solo podés escribir con plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). Meta le cobra esos mensajes directo a tu negocio, con un medio de pago que cargás en WhatsApp Manager: las plantillas, como los mensajes recurrentes, y las respuestas que pasan el cupo gratis del mes.
+**Por la API oficial** se aplican las tarifas vigentes de Meta, y fuera de la ventana de 24 horas [solo podés escribir con plantillas aprobadas](https://whatsappbusiness.com/es-la/policy/). Meta le cobra esos mensajes directo a tu negocio, con un medio de pago que cargás en WhatsApp Manager: las plantillas, como los mensajes recurrentes, y las respuestas que pasan el cupo gratis del mes.
 
-**Por QR** el número sigue en la app y queda vinculado como un dispositivo más. Meta publica esas tarifas solo para la Plataforma y, [al presentar Meta One](https://whatsappbusiness.com/es-la/products/business-app-meta-one/), dijo que "la aplicación WhatsApp Business sigue siendo gratis" y que "no habrá cambios en los mensajes". Que por QR no haya ese cargo es nuestra lectura de sus páginas, no una frase de Meta.
+**Con QR o código en Atende**, el número sigue en la app y se vincula un dispositivo. Esta vía es distinta de la API oficial. Meta publica esas tarifas solo para la Plataforma y, [al presentar Meta One](https://whatsappbusiness.com/es-la/products/business-app-meta-one/), dijo que "la aplicación WhatsApp Business sigue siendo gratis" y que "no habrá cambios en los mensajes". Nuestra lectura es que esa tarifa no se aplica a los mensajes que salen únicamente por la app.
 
 Por ninguna de las dos rutas te pueden prometer que WhatsApp no va a restringir un número, y por QR mandar mensajes que el contacto no pidió suma riesgo. Si tu negocio tiene que mandar campañas o exige la API oficial, esa es la ruta, con sus tarifas.
 
@@ -152,11 +127,11 @@ Por ninguna de las dos rutas te pueden prometer que WhatsApp no va a restringir 
 
 Acá el valor depende de quién pone las horas. Pedí que la propuesta diga qué hace el proveedor y qué te queda a vos: escribir la información del negocio, cargar preguntas frecuentes, invitar al equipo, probar y corregir. Si te dicen “la implementación está incluida”, preguntá cuántas rondas de ajustes entran y qué pasa cuando cambian tus precios.
 
-En Atende esa parte la hacés vos, desde el panel, con pasos concretos: creás tu espacio, le contás qué hace tu negocio, lo probás gratis en el chat de prueba, elegís un plan y vinculás tu número. El costo es tu tiempo. Las pruebas desde otro número, con el número ya conectado, consumen respuestas.
+En Atende esa parte la hacés vos, desde el panel, con pasos concretos: creás tu espacio, le contás qué hace tu negocio, lo probás gratis en el chat de prueba, verificás la disponibilidad para tu número, elegís un plan y lo vinculás. El costo es tu tiempo. Las pruebas desde otro número, con el número ya conectado, consumen respuestas.
 
 ## La conexión: lo que separa juntar el pedido de registrarlo
 
-Esta es la parte que más varía y la que menos se explica. Se mide por sistema y por acción: leer stock es un trabajo, y escribir un pedido en tu sistema es otro. Lo que compra es esto:
+Esta es la parte que más varía y la que menos se explica. Se mide por sistema y por acción: leer stock es un trabajo, y escribir un pedido en tu sistema es otro. Con una agenda conectada, el resultado se ve en la reserva.
 
 > **Ejemplo ilustrativo, con la agenda conectada**
 >
@@ -168,7 +143,7 @@ Esta es la parte que más varía y la que menos se explica. Se mide por sistema 
 >
 > **Asistente:** Listo, te reservé el viernes a las 9:30.
 
-Conectado a tu agenda, Atende reserva el turno, y esa conexión se arma a pedido para tu negocio. Sin conexión, el asistente junta el pedido y tu equipo lo confirma, y esa diferencia se paga en horas de recepción.
+Si usás [Turnos en Atende](/servicios/turnos-whatsapp), activá la agenda y configurá los servicios y horarios para que el asistente reserve por WhatsApp. Si querés mantener una agenda externa, la conexión se cotiza a pedido. Sin acceso a la agenda, el asistente reúne la solicitud y tu equipo confirma el turno.
 
 Sea con quien sea, antes de aceptar un presupuesto de conexión preguntá:
 
@@ -195,12 +170,12 @@ Multiplicalo por lo que te cuesta una hora de esa persona y sumalo al resto. Us�
 | Suscripción | Se mide en respuestas del asistente. Una conversación usa varias. Si el cliente manda varios mensajes seguidos, se agrupan en una respuesta, y lo que escribe tu equipo no consume. Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta. |
 | Mensajes de Meta | Si tu espacio usa la API oficial, Meta se los cobra directamente a tu negocio. |
 | Implementación | Desde el panel, a cargo tuyo. |
-| Conexión | A pedido, para tu negocio. |
+| Conexión | Turnos y Google Sheets se configuran desde el panel. Las conexiones a otros sistemas se cotizan a pedido. |
 | Equipo | El mismo trabajo de revisión que con cualquier herramienta. |
 
 Si se agotan las respuestas del mes y los créditos, el asistente deja de responder. Estimá cuántas respuestas necesitás según tus consultas y la cantidad de intercambios por consulta en la [calculadora de Atende](/precios#calculadora). El Plan CRM permite trabajar desde la bandeja de forma manual.
 
-Para probar sin gastar, cada espacio tiene gratis el [chat de prueba](/blog/automatizar-whatsapp-gratis), antes de elegir un plan.
+Para probar sin gastar, cada espacio tiene gratis el [chat de prueba](/blog/automatizar-whatsapp-gratis), antes de elegir un plan. Ahí podés consultar una planilla, sin escribir filas ni reservar turnos. Otras herramientas conectadas pueden ejecutar acciones reales.
 
 ## Cómo comparar dos presupuestos
 

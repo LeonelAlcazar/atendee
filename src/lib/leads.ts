@@ -34,6 +34,7 @@ type DemoSource = {
 };
 
 const demoSources: Record<string, DemoSource> = {
+  'pedidos-planilla': { path: '/blog/pedidos-de-whatsapp-en-google-sheets', task: demoTasks[2] },
   'dar-turnos': { path: '/blog/como-dar-turnos-por-whatsapp', task: demoTasks[0] },
   recordatorios: { path: '/blog/tema/recordatorio-de-turnos', task: demoTasks[6] },
   'guia-recordatorios': { path: '/blog/recordatorios-de-turnos-por-whatsapp', task: demoTasks[6] },

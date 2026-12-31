@@ -12,7 +12,7 @@ summary: >-
   registra el pedido en la conversación, y esa conexión se arma a pedido para tu
   negocio. Si necesitás multicanal o un armador propio, Botmaker cubre esas tareas.
 publishedAt: '2026-10-28'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - Botmaker
@@ -34,11 +34,13 @@ faq:
     a: >-
       Las dos apuntan a terminar tareas en la conversación. Botmaker te da una
       plataforma para crear agentes en varios canales. Atende funciona solo en
-      WhatsApp y la conexión con tu sistema la armamos nosotros, a pedido.
+      WhatsApp. Configurás Turnos o conectás Google Sheets desde el panel.
+      Para otros sistemas armamos la conexión a pedido.
   - q: ¿Atende usa la API oficial de WhatsApp como Botmaker?
     a: >-
-      En Atende la API oficial está disponible para espacios habilitados. También
-      podés vincular tu número con QR o código. Si tu empresa exige un proveedor
+      Si tu espacio muestra «Conectar con Meta», consultá si tu número puede
+      usar la API oficial. La alternativa de vincular un dispositivo por QR o
+      código funciona por otra vía. Si tu empresa exige un proveedor
       que se presente como BSP oficial de Meta, Botmaker declara ese estatus.
   - q: ¿Puedo pasar mis agentes de Botmaker a Atende?
     a: >-
@@ -87,9 +89,9 @@ Acá no hay una herramienta que responde contra otra que actúa. Botmaker habla 
 | Criterio | Botmaker, según su sitio | Atende |
 | --- | --- | --- |
 | Qué comprás | Una plataforma para crear y coordinar agentes | Un asistente en tu número, más la conexión con tu sistema armada a pedido |
-| Quién arma el agente | Vos o tu equipo, con prompts y bloques de lógica. Hay una opción guiada con Account Manager | Vos le contás qué hace tu negocio. La conexión la armamos nosotros |
+| Quién arma el agente | Vos o tu equipo, con prompts y bloques de lógica. Hay una opción guiada con Account Manager | Le contás qué hace tu negocio y revisás las instrucciones que prepara Atende |
 | Qué puede terminar en el chat | Lo que conectes: CRM, calendario, base de datos, pagos | Conectado a tu sistema: turnos, reservas, pedidos, cotizaciones, interesados |
-| Conexión con WhatsApp | [API de WhatsApp Business](https://botmaker.com/es/canales/whatsapp/). Se presenta como BSP oficial de Meta | QR o código. API oficial de Meta en espacios habilitados |
+| Conexión con WhatsApp | [API de WhatsApp Business](https://botmaker.com/es/canales/whatsapp/). Se presenta como BSP oficial de Meta | QR o código para vincular un dispositivo. API oficial de Meta en espacios habilitados |
 | Canales | WhatsApp, Instagram, Messenger, Mercado Libre, TikTok, webchat, Slack, Teams, email y voz, entre otros | Solo WhatsApp, un número por espacio |
 | Precio | Planes públicos en dólares | Planes vigentes en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio |
 
@@ -148,13 +150,13 @@ Si buscás algo intermedio, [Cliengo](/blog/alternativas-a-cliengo) vende un age
 - No armás agentes ni lógica propia. Si cambia un proceso que pasa por tu sistema, hay que tocar la conexión.
 - Tu equipo recibe audios y adjuntos en conversaciones individuales. Ante una foto de un pedido, el asistente pide los renglones o deriva a ventas. Si el cliente los dicta, puede usar la transcripción disponible.
 - Un solo canal y un número por espacio.
-- No hay catálogo de integraciones para activar por tu cuenta: cada conexión se hace a pedido.
+- Podés configurar Turnos o [registrar pedidos en Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets) desde el panel. Para integrar un sistema de gestión propio hay que acordar el alcance.
 - Todavía no tenemos reseñas públicas en directorios de software.
 
 ## Si ya tenés agentes corriendo en Botmaker
 
 Antes de tocar nada, escribí por cada agente qué lo dispara, qué sistema consulta, qué cambia y quién aprueba las excepciones. Atende no importa agentes ni flujos de otra plataforma, así que esa lista es la base de la conexión que haya que armar.
 
-Después resolvé el número. Desde el panel podés vincularlo con QR o código. Si necesitás la API oficial de Meta, consultá si está disponible para tu espacio y qué requisitos tiene tu número. [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que un número registrado en la Cloud API no se puede usar en la app hasta darlo de baja de esa API. Preguntale a Botmaker cómo hacerlo y qué pasa con el historial antes de mover nada. Cómo pasarlo lo vemos con vos en la demo. Ese paso no lo probamos con cada proveedor. Ninguna ruta trae la promesa de que WhatsApp no restrinja el número.
+Antes de migrar el número, revisá si en WhatsApp aparece «Conectar con Meta» y consultá qué requisitos tiene tu línea. [Meta avisa](https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/migrate-existing-whatsapp-number-to-a-business-account) que un número registrado en la Cloud API no se puede usar en la app hasta darlo de baja de esa API. Preguntale a Botmaker cómo hacerlo y qué pasa con el historial antes de mover nada. Cómo pasarlo lo vemos con vos en la demo. Ese paso no lo probamos con cada proveedor. Ninguna ruta trae la promesa de que WhatsApp no restrinja el número.
 
 Para comparar, llevá a la [demo](/demo) dos casos: un proceso que hoy corre en Botmaker y otro que tu equipo todavía resuelve a mano. Si probás por tu número real de WhatsApp, cada respuesta del asistente consume saldo.

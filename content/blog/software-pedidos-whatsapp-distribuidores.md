@@ -8,7 +8,7 @@ salesIntro:
   - 'Tu equipo sigue al mando de las condiciones comerciales y las excepciones.'
 summary: 'Para elegir software de pedidos por WhatsApp para distribuidores, verificá qué resultado deja en tu sistema: una conversación, una solicitud pendiente o un pedido registrado. Pedí una prueba con presentaciones, lista por cliente, correcciones y errores de conexión. Atende ofrece el registro mediante una integración definida para tu negocio; sin ella reúne la solicitud y tu equipo la carga y confirma. Evaluá plan, integración y mantenimiento por separado.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'software de pedidos', 'distribuidores', 'integraciones']
 related:
@@ -81,7 +81,7 @@ Conectado a tu sistema de pedidos mediante una integración armada a pedido, Ate
 
 Sin esa integración, el asistente reúne los datos y tu equipo revisa, carga y confirma. Puede ser un buen primer paso si hoy las solicitudes llegan incompletas; la [plantilla mayorista](/blog/plantilla-pedidos-mayoristas-whatsapp) ayuda a ordenar ese recorrido.
 
-Tu equipo supervisa desde la bandeja compartida. Para detener al asistente en una conversación debe marcarla como **Necesita humano**; responder o asignarse el chat no alcanza. Incluí esa maniobra en la demo, porque es parte del trabajo cotidiano.
+En la demo, pedí que un vendedor abra la conversación en la bandeja compartida y toque **Atender yo**. Verificá que el asistente quede en pausa en ese chat. Si el vendedor solo contesta o se asigna la conversación, el asistente sigue activo.
 
 ## Decidí con una prueba acotada a tu operación
 

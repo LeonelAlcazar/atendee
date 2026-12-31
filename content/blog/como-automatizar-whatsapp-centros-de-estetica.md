@@ -14,7 +14,7 @@ salesIntro:
   - "Reservá la evaluación por WhatsApp mientras estás en cabina. Con una conexión a pedido a tu agenda, Atende busca un turno que respete profesional, duración y equipo."
   - "Tu equipo revisa señas y consultas que necesitan evaluación. Sin la agenda conectada, recibe la solicitud para confirmar el horario."
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: belleza-y-bienestar
 sector: Centros de estética
 tags:
@@ -90,7 +90,7 @@ Tampoco conviene hacer la ficha de salud por WhatsApp. Esos datos se toman en la
 
 Hay preguntas que suenan comerciales y tampoco le corresponden. "¿En cuántas sesiones se me va?" y "¿es para siempre?" dependen de la persona. El asistente explica cómo trabajás en general, con el texto que aprobaste, y deja el pronóstico para la evaluación. Prometer resultados por chat es la forma más rápida de tener una clienta enojada en la sesión seis.
 
-Cuando la derivación ocurre de noche, el chat queda marcado y nadie recibe un aviso. La clienta tiene que saber cuándo le van a contestar, así que escribí en el contexto el horario real de tu equipo. Y a la mañana mirá también las conversaciones finalizadas, porque una derivación de la noche anterior puede haberse cerrado sola.
+Cuando el asistente deriva una consulta a la noche, queda marcada como «Necesita atención». Escribí en el contexto el horario de tu equipo para que la clienta sepa cuándo le van a contestar. A la mañana revisá también las conversaciones finalizadas, porque el chat puede haberse cerrado por inactividad.
 
 ## Packs de sesiones: quién lleva la cuenta
 
@@ -118,4 +118,4 @@ Subí a la biblioteca fotos de la cabina y muestras de tu trabajo para compartir
 
 ## Cuando la profesional sigue la charla
 
-Una clienta que vuelve con una mancha después del láser no debería tener al asistente metiéndose en la conversación. Pasá ese chat a "Necesita humano", porque contestarle desde la bandeja no lo frena, y dejá lo que averigüe tu profesional en "Notas internas", que la clienta no ve y el asistente no lee.
+Si una clienta consulta por una mancha después del láser, tocá «Atender yo» y pasale el caso a la profesional. Responder desde la bandeja deja al asistente activo. Reservá las notas internas para la coordinación del equipo y evitá guardar información clínica en el chat.

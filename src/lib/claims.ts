@@ -66,7 +66,7 @@ export const claimRules: ClaimRule[] = [
     id: 'aval-de-meta',
     pattern:
       /\b(verificad|aprobad|certificad|autorizad|avalad|homologad)[oa]s? por (meta|whatsapp|facebook)\b/,
-    fix: 'Usar la API oficial no es un estatus. Decí "Conectás tu número con la API oficial de Meta."',
+    fix: 'Usar la API oficial no es un estatus. Decí "Vinculá WhatsApp con QR o código. La API oficial de Meta está disponible en espacios habilitados."',
   },
   {
     id: 'partner-de-meta',
@@ -94,14 +94,14 @@ export const claimRules: ClaimRule[] = [
     id: 'niega-la-api',
     pattern:
       /\batende\b.{0,40}\bno (es|usa|tiene|ofrece|pasa por|trabaja con)( la)? api\b|^\s*no (es|usa|tiene)( la)? api oficial\b|\bcomo no (es|usa|tiene)( la)? api\b|\bapi oficial\b.{0,60}\bno (conviene|es para vos|es la opcion)\b|\bno (conviene|es para vos|es la opcion)\b.{0,50}\bapi oficial\b/,
-    fix: 'Decí "Conectás tu número con la API oficial de Meta."',
+    fix: 'Decí "Vinculá WhatsApp con QR o código. La API oficial de Meta está disponible en espacios habilitados."',
   },
   {
     id: 'solo-qr',
     pattern:
       /\batende\b.{0,20}\bse conecta (solo |solamente |unicamente )?(por|con) (un )?qr\b|^\s*se conecta (solo |solamente |unicamente )?(por|con) (un )?qr\b/,
     except: /\bapi\b|\beleg|\belig/,
-    fix: 'Decí "Conectás tu número con la API oficial de Meta."',
+    fix: 'Decí "Vinculá WhatsApp con QR o código. La API oficial de Meta está disponible en espacios habilitados."',
   },
   {
     id: 'tiempo-de-instalacion',
@@ -123,7 +123,7 @@ export const claimRules: ClaimRule[] = [
   {
     id: 'conexion-incluida',
     pattern: /\b(integracion|conexion|conector)(es)?\s+(ya\s+)?incluid[oa]s?\b/,
-    fix: 'Las conexiones se arman a pedido: no vienen incluidas.',
+    fix: 'Distinguí Turnos y Google Sheets de las conexiones a medida que se arman a pedido.',
   },
   {
     id: 'producto-sin-conector',
@@ -162,20 +162,20 @@ export const claimRules: ClaimRule[] = [
     id: 'tomar-conversacion',
     pattern:
       /\btom\w* cualquier conversacion\b|\bintervenir en cualquier\b|\balguien toma el control\b/,
-    fix: 'Decí "marcá la conversación como Necesita humano".',
+    fix: 'Decí "tocá Atender yo en la conversación".',
   },
   {
     id: 'pausa-indefinida',
     pattern:
       /\bpausad[oa]s? hasta que\b|\bhasta que vos quieras\b|\bel bot se frena\b/,
-    fix: 'El asistente guarda silencio mientras el chat esté marcado como Necesita humano.',
+    fix: 'El asistente guarda silencio mientras el chat figure como Necesita atención.',
   },
   {
     id: 'responder-pausa',
     pattern:
       /\b(respond|asign)\w*\b.{0,40}\b(se pausa|pausa al|se frena|se detiene|deja de responder)\b/,
-    except: /\bnecesita humano\b|\bmodo crm\b|\bno (pausa|frena|detiene)\b/,
-    fix: 'Responder o "Asignarme" no pausa. Solo "Necesita humano".',
+    except: /\b(necesita atencion|atender yo)\b|\bmodo crm\b|\bno (pausa|frena|detiene)\b/,
+    fix: 'Responder o "Asignarme" no pausa. Tocá "Atender yo" para pausar al asistente.',
   },
   {
     // Every espacio has the test chat now (2026-11-26), so the stale claims are
@@ -215,7 +215,7 @@ export const claimRules: ClaimRule[] = [
   {
     id: 'aviso-sin-respuestas',
     pattern: /\bte avisamos antes de\b/,
-    fix: 'No hay aviso de saldo bajo.',
+    fix: 'Con el asistente activo y sin créditos extra, el panel muestra un aviso cuando quedan pocas respuestas.',
   },
   {
     id: 'memoria-total',

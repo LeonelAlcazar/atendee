@@ -12,7 +12,7 @@ summary: >-
   que registre el pedido en tu sistema, una conexión armada a pedido. Gratis del
   todo, sin IA, quedan las herramientas de WhatsApp Business.
 publishedAt: '2026-11-02'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - WhatsApp
@@ -35,10 +35,10 @@ faq:
       de precios, sin crear una cuenta.
   - q: ¿El chat de prueba les escribe a mis clientes?
     a: >-
-      No. Las respuestas quedan en el panel y no salen por WhatsApp. Si el
-      asistente tiene herramientas conectadas, como tu planilla de Google
-      Sheets, en la prueba pueden actuar sobre tus datos reales: usá datos de
-      prueba.
+      No. Las respuestas quedan en el panel. Podés consultar una planilla de
+      Google Sheets sin agregar filas ni reservar turnos de Atende. Otras
+      herramientas conectadas pueden actuar sobre tus datos reales, así que
+      conviene usar ejemplos ficticios.
   - q: ¿Cuántos mensajes puedo mandar en el chat de prueba?
     a: >-
       Tiene un límite de mensajes, que se renueva con el tiempo. Llevá
@@ -51,10 +51,10 @@ faq:
       Suscripción.
   - q: ¿El asistente puede reservar turnos o consultar stock durante la prueba?
     a: >-
-      Para registrar el pedido o reservar un turno, Atende necesita una
-      conexión con tu sistema, que se arma a pedido. Sin ella, reúne los datos y
-      tu equipo confirma. Con tu planilla de Google Sheets conectada, ya en la
-      prueba puede consultarla y, si lo permitís, anotar una fila.
+      Podés consultar el stock que figura en tu planilla de Google Sheets
+      conectada. En el chat de prueba, el asistente no agrega filas ni
+      reserva turnos en la agenda de Atende. Para probar esas acciones,
+      vinculá WhatsApp con un plan con IA y configurá la herramienta correspondiente.
 sources: []
 ---
 En el chat de prueba de Atende ves gratis a tu asistente tomando un pedido: pregunta lo que falta, junta los datos y le deja la solicitud lista a tu equipo. Cada espacio lo tiene antes de elegir un plan, sin tarjeta, y esas respuestas no salen por WhatsApp. Para que les conteste a tus clientes en tu número hace falta un plan con IA, y para que registre el pedido en tu sistema, una conexión que armamos a pedido.
@@ -78,12 +78,12 @@ Gratis del todo, sin IA, tenés las herramientas de la app de WhatsApp Business:
 
 1. **Creá tu espacio.** Entrá a [app.atende.com.ar/empezar](https://app.atende.com.ar/empezar?ref=blog-automatizar-whatsapp-gratis) y creá tu cuenta.
 2. **Contale qué hace tu negocio.** Qué vendés, horarios, zonas, condiciones y qué casos toma siempre una persona. Esa descripción es la base de lo que responde el asistente, y la ajustás cuando quieras.
-3. **Si usás Google Sheets, conectá tu planilla.** El asistente la consulta en la conversación y, si lo permitís, anota filas. Es opcional.
+3. **Si llevás el stock en Google Sheets, conectá tu planilla.** En la prueba, el asistente puede consultarla sin agregar filas.
 4. **Abrí el chat de prueba y escribile como un cliente.** Las respuestas quedan en el panel.
 5. **Corregí y repetí.** Si una respuesta no cierra, ajustá las instrucciones y probá de nuevo ese caso.
-6. **Cuando te convence, elegí un plan y conectá tu número.** Lo conectás con la API oficial de Meta, desde la pantalla WhatsApp del panel. Meta le cobra sus mensajes directo a tu negocio: las plantillas, como los mensajes recurrentes, y las respuestas que pasan un cupo gratis por mes.
+6. **Cuando te convence, elegí un plan y conectá tu número.** En WhatsApp, dentro del panel, vinculalo con QR o código. Si tu espacio tiene habilitada la opción «Conectar con Meta», también podés usar la API oficial. En ese caso, Meta cobra sus mensajes directamente a tu negocio.
 
-Desde que conectás el número, el asistente les contesta a los contactos que escriben, a cualquier hora, mientras el servicio y tu WhatsApp estén conectados. Revisá que el número siga conectado.
+Con el asistente activo y saldo de respuestas, Atende puede contestar a cualquier hora mientras el servicio y tu WhatsApp estén conectados. Si el panel detecta una desconexión, vas a ver un aviso en Chats.
 
 ## Cómo escribir las instrucciones de tu negocio
 
@@ -96,7 +96,7 @@ El asistente responde con lo que le cargás. Incluí datos vigentes, lo que hay 
 > - Si alguien reclama, pide hablar con una persona o pregunta algo que no está acá, pasá la conversación al equipo y avisá que atiende de martes a sábado de 10 a 19.
 > - Tratá a los clientes de vos y usá mensajes cortos.
 
-Las líneas que dicen “pasá la conversación al equipo” hacen un trabajo concreto: marcan el chat como “Necesita humano” y lo suman a los pendientes. Sin ellas, el pedido queda como una conversación más y a las 12 horas del último mensaje del cliente el chat se cierra solo.
+La instrucción «pasá la conversación al equipo» le indica al asistente cuándo derivar. Los chats derivados se encuentran con el filtro «Necesita atención». Incluí los chats finalizados en la revisión de la mañana, porque una consulta puede cerrarse por inactividad.
 
 Con esa configuración, una charla en el chat de prueba se ve así:
 
@@ -126,7 +126,7 @@ En la prueba ves el pedido bien tomado. Para verlo terminado hace falta conectar
 >
 > **Asistente:** Listo, registré tu pedido para retirar el sábado.
 
-Conectado a tu sistema, Atende registra el pedido. Lo mismo vale para reservar turnos, consultar stock y registrar interesados en tu CRM, con conexiones que se arman a pedido. Si anotás los pedidos en una planilla de Google Sheets, la conectás vos desde el panel y el asistente puede sumar la fila, si lo permitís. Tu equipo también puede programar mensajes recurrentes desde Contactos. Si un aviso depende de la fecha real del turno o del estado del pedido, hace falta que lo dispare tu sistema. Mirá [qué sistemas se pueden conectar](/integraciones).
+Conectado a tu sistema de pedidos, Atende registra el encargo. Si usás Google Sheets, podés [conectar la planilla y habilitar la carga de pedidos](/blog/pedidos-de-whatsapp-en-google-sheets) desde el panel. Una vez en WhatsApp, el asistente agrega la fila y confirma qué anotó. Para las citas en la agenda de Atende, tu equipo puede activar los [recordatorios de turnos](/blog/recordatorios-de-turnos-por-whatsapp). Un aviso cuando la torta esté lista requiere [una conexión a pedido con tu sistema](/integraciones).
 
 ## Pruebas que conviene hacer antes de vincular el número
 
@@ -142,12 +142,12 @@ Cuando ya tengas el número vinculado, probá también desde otro número, como 
 
 ### Cómo organizar la atención humana
 
-Para seguir vos en un chat, marcalo “Necesita humano”. Eso frena al asistente en esa conversación, hasta que la devuelvas o hasta que se cierre sola, 12 horas después del último mensaje del cliente. Después de ese cierre, un mensaje nuevo trae de vuelta al asistente. Dejá por escrito:
+Para seguir vos con una consulta, tocá «Atender yo». Podés reactivar las respuestas con «Devolver al asistente». Si el chat se cerró por inactividad y el cliente vuelve a escribir, el asistente puede contestar de nuevo. Estas cuatro preguntas te ayudan a ordenar el trabajo.
 
-- quién mira los pendientes y en qué horarios, porque derivar marca el chat pero no le avisa a nadie;
-- qué casos toma siempre una persona;
-- qué le dice el asistente al cliente mientras espera;
-- quién corrige las instrucciones cuando una respuesta sale mal.
+- ¿Quién revisa los chats que figuran como «Necesita atención» y en qué horarios?
+- ¿Qué casos toma siempre una persona?
+- ¿Qué le dice el asistente al cliente mientras espera?
+- ¿Quién corrige las instrucciones cuando una respuesta sale mal?
 
 Los detalles están en [cómo pausar el bot y tomar el chat](/blog/whatsapp-ia-atencion-humana).
 

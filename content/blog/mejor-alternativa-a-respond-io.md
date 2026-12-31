@@ -8,12 +8,12 @@ summary: >-
   Quedate en respond.io si tus clientes te llegan por WhatsApp, Instagram, email y
   teléfono, y un equipo grande tiene que seguir cada caso en un solo hilo. Mirá
   alternativas si casi todo entra por WhatsApp y lo que falta es tomar la reserva
-  sin que alguien la cargue. Atende hace eso conectado a tu sistema, con la conexión
-  armada a pedido, pero tiene un solo canal y un número por espacio, que conectás
-  con la API oficial de Meta. Si necesitás multicanal, ruteo automático
-  o llamadas en el mismo hilo, Atende no es la opción.
+  sin que alguien la cargue. Atende toma reservas al conectarse a tu sistema,
+  con una integración a pedido. El equipo supervisa desde la bandeja. Cada
+  espacio usa un número de WhatsApp que podés vincular por código, con QR o,
+  si está disponible para tu negocio, con la API oficial de Meta.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: alternativas
 tags:
   - respond.io
@@ -34,8 +34,8 @@ faq:
   - q: ¿respond.io usa la API oficial de WhatsApp?
     a: >-
       Sí. Se presenta como proveedor oficial de WhatsApp Business y soporta
-      Coexistence, para usar la API y la app en el mismo número. Atende conecta
-      tu número con la API oficial de Meta.
+      Coexistence, para usar la API y la app en el mismo número. En Atende
+      podés usar QR o código, y elegir la API oficial de Meta si está habilitada.
   - q: ¿Atende atiende Instagram o email?
     a: >-
       No. Atende trabaja solo en WhatsApp, con un número por espacio. Si esos canales
@@ -91,14 +91,14 @@ Lo que se suma a esa tabla:
 
 La columna de contactos activos es la que más mueve la cuenta. Un Growth con 1.500 contactos activos en un mes paga US$ 60 más ese mes. Una temporada alta se nota. Y la FAQ nombra a Growth, Advanced y Enterprise como los planes con agentes de IA sin costo extra: si querés esos agentes, Starter puede no ser tu plan.
 
-Por el lado de Meta, [desde el 1 de octubre de 2026](https://developers.facebook.com/docs/whatsapp/pricing) los mensajes de servicio se cobran a partir del 1.001 de cada mes, por número. El detalle por rubro está en [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp). Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta. La conexión a pedido se cotiza para cada negocio.
+Si usás la API oficial, consultá [las tarifas de Meta](https://developers.facebook.com/docs/whatsapp/pricing) para los mensajes que necesita tu equipo. Podés revisar [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp) y consultar los [planes de Atende](/precios) sin crear una cuenta. La conexión a pedido se cotiza para cada negocio.
 
 ## Multicanal frente a un canal resuelto
 
 | Criterio | respond.io | Atende |
 | --- | --- | --- |
 | Canales | WhatsApp, Instagram, TikTok, Messenger, email, VoIP | Solo WhatsApp, un número por espacio |
-| Tipo de conexión | Proveedor oficial de la API, con Coexistence | API oficial de Meta |
+| Tipo de conexión | Proveedor oficial de la API, con Coexistence | QR o código de vinculación. API oficial de Meta según disponibilidad |
 | Llamadas | Sí, en el mismo hilo | No |
 | Acciones en la conversación | Agentes con reservas y CRM, con lo que configures | Conectado a tu sistema, a pedido |
 | Quién arma | Tu equipo, desde plantillas o a medida | Vos cargás el contexto y nosotros armamos la conexión |
@@ -128,10 +128,10 @@ Un hotel chico de las sierras no siempre tiene un problema de canales. Tiene a l
 
 Conectado a tu sistema, Atende toma la reserva y consulta disponibilidad. Esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta el pedido y tu equipo lo confirma desde la bandeja, donde ve toda la conversación. Más en [restaurantes y hoteles](/casos-de-uso/restaurantes-y-hoteles) y en [cómo se conecta tu sistema de reservas](/integraciones).
 
-Fijate que la seña queda en manos del equipo: cobrar es otra conexión, y hay que definirla. Si tu caso necesita pagos en el chat de un hotel, la [comparativa por tipo de negocio](/blog/chatbots-whatsapp-argentina-comparativa) nombra opciones de ese rubro.
+La seña queda en manos del equipo. Si necesitás cobrar pagos en el chat de un hotel, la [comparativa por tipo de negocio](/blog/chatbots-whatsapp-argentina-comparativa) nombra opciones de ese rubro.
 
 ## Por qué un canal también tiene costo
 
-Elegir Atende es renunciar a Instagram y al email dentro de la misma herramienta, y eso tiene un precio: esas consultas siguen en otro lado. También renunciás al ruteo automático, porque en Atende la asignación es manual. La conexión de WhatsApp queda afuera de esa cuenta: Atende usa la API oficial de Meta.
+Con Atende, tu equipo sigue las conversaciones de Instagram y correo por separado. En WhatsApp, la asignación de responsables es manual. Para vincular el número, podés escanear un QR o usar un código desde el teléfono. Si preferís la API oficial de Meta, verificá la disponibilidad para tu negocio antes de elegir el plan.
 
 Si tus consultas suelen incluir comprobantes o grabaciones, probá ambos recorridos en WhatsApp. La foto la revisa alguien de tu equipo desde la bandeja. Para la nota de voz, el asistente activo puede responder a partir de la transcripción. Llevá un ejemplo de tu operación a la [demo](/demo).

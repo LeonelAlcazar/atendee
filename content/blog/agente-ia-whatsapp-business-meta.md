@@ -1,19 +1,17 @@
 ---
-title: '¿El agente de IA de WhatsApp Business puede reservar turnos en Argentina?'
-seoTitle: 'Meta Business Agent en WhatsApp: acceso y costo en Argentina'
+title: 'Meta Business Agent en WhatsApp Business y cómo saber si reserva turnos'
+seoTitle: 'Meta Business Agent en WhatsApp Business, acceso y turnos'
 description: >-
   Fijate si tenés el agente de IA de WhatsApp Business, dónde buscar la opción
   de reservar citas y qué incluye el acceso gratuito de Meta en Argentina.
 summary: >-
-  El agente de IA de WhatsApp Business (Meta Business Agent) contesta a tus
-  clientes dentro de la app. La prensa argentina lo dio por lanzado acá, pero la
-  ayuda de WhatsApp dice que está en algunos países para empresas seleccionadas:
-  la prueba es tu cuenta, en la pestaña Herramientas. Es gratis hasta una
-  cantidad mensual de respuestas que Meta no detalla en las páginas que leímos.
-  Se pausa o se elimina desde el celular. Si vendés por catálogo y atendés vos,
-  puede alcanzarte sin sumar otra herramienta.
+  Para saber si Meta Business Agent puede reservar turnos en tu WhatsApp Business,
+  abrí Herramientas en el celular. Si ves al agente, entrá a Tu agente de IA y
+  buscá Reservar citas. La ayuda de WhatsApp describe cómo conectar un calendario.
+  El acceso depende de la cuenta, incluso en Argentina. Antes de ofrecer horarios
+  a tus clientes, hacé una reserva de prueba y comprobá que figure en la agenda.
 publishedAt: '2026-11-06'
-updatedAt: '2026-12-29'
+updatedAt: '2026-12-31'
 category: bot-de-whatsapp
 tags:
   - agente de IA
@@ -212,9 +210,9 @@ Sin esa conexión, el asistente junta el pedido y tu equipo lo confirma. Mirá [
 
 | | Agente de Meta | Atende |
 | --- | --- | --- |
-| Dónde se usa | En la app WhatsApp Business | En el panel de Atende, con el WhatsApp de tu negocio conectado. Consultá qué opciones hay para tu número |
+| Dónde se usa | En la app WhatsApp Business | Vinculá WhatsApp con QR o código desde el panel. También podés usar la API oficial en espacios habilitados |
 | Cómo accedés | Por cuenta, con lista de espera | Creás tu [espacio](/que-es-atende), lo probás gratis y elegís un plan |
 | Acciones | Las que tu cuenta tenga habilitadas | Reservar con Turnos configurado o registrar pedidos en una planilla conectada con permiso para anotar. Otras conexiones se arman a pedido |
-| Si querés atender vos | La IA se frena en ese chat cuando respondés a mano | Pausá al asistente en la conversación que vas a tomar |
+| Si querés atender vos | La IA se frena en ese chat cuando respondés a mano | Tocá «Atender yo» para pausar al asistente en ese chat |
 
 Con Atende, una nota de voz puede servir para pedir un turno si hay una transcripción disponible. Las fotos llegan a la bandeja para que tu equipo las revise.

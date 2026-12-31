@@ -12,7 +12,7 @@ summary: >-
   el mostrador cotiza la lista. Tu equipo ve la foto de la pieza y confirma la
   compatibilidad.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: comercio
 sector: Ferreterías
 tags:
@@ -118,10 +118,10 @@ Hay consultas donde un error le sale caro al cliente y a vos. Escribilas en el c
 - “¿Este regulador sirve para mi cocina?” Lo que toque gas va a una persona, y la instalación a un gasista matriculado.
 - “¿Este taco aguanta una estufa?” Las cargas no se adivinan por chat.
 
-Cuando el asistente deriva, marca la conversación como Necesita humano y deja de responder ahí, pero a nadie le suena nada. Definí quién mira la bandeja, que funciona en el celu, en los ratos sin clientes. Si alguien del mostrador toma un chat que seguía con el asistente, tiene que marcarlo también: contestar no lo frena.
+Definí quién revisa en el celular las consultas que quedan en «Necesita atención». Si alguien del mostrador quiere hacerse cargo de una conversación en la que todavía responde el asistente, tiene que tocar «Atender yo». Mandar un mensaje por sí solo deja al asistente activo.
 
 ## Por dónde arrancar sin tocar tu sistema
 
-Empezá por lo que ya sabés de memoria: horarios, formas de pago, condiciones de envío y tu lista de equivalencias. Recién después conectá el número del local con la API oficial de Meta. Una vez conectado le contesta a todo el que escriba, así que antes probalo en el chat de prueba, con una lista real y dos palabras que sepas que confunden.
+Empezá por los horarios, las formas de pago, las condiciones de envío y tu lista de equivalencias. En el chat de prueba, ensayá un pedido con dos nombres que suelan confundirse. Cuando te sirvan las respuestas, vinculá el teléfono de la ferretería con QR o código, o usá «Conectar con Meta» si aparece en tu espacio.
 
 Cuando veas qué piden más, pedí conectar eso. Lo que hace Atende con [stock y pedidos](/servicios/ventas-whatsapp) se arma sobre lo que ya tengas, y el caso general está en [comercios y distribuidoras](/casos-de-uso/comercios-y-distribuidoras). Si le vendés a otras ferreterías o a corralones, lo tuyo se parece a la [guía para distribuidores](/blog/como-automatizar-whatsapp-distribuidoras). Si lo que más pesa son los presupuestos, seguí con [cotizaciones por WhatsApp](/blog/cotizaciones-por-whatsapp-automaticas).

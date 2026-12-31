@@ -13,7 +13,7 @@ summary: >-
   asistente junta esos datos y un asesor cotiza. Visas, pasaportes y requisitos de
   salud van siempre a una persona.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: gastronomia-y-turismo
 rubro: ninguno
 sector: Agencias de viajes
@@ -126,4 +126,4 @@ Lo personal es distinto. “¿Cuánto me falta pagar?” necesita identificar al
 
 Entre cotizar y comprar pasan días, y a las 12 horas de su último mensaje el chat se cierra. Cuando el pasajero vuelve, para el asistente es otra charla: tiene en cuenta la conversación en curso y lo que guardó como nota, así que puede repetir una pregunta. La asesora abre el historial y retoma. Lo que ella escriba en las notas internas no lo lee el asistente.
 
-Si una asesora toma un cliente, “Asignarme” la deja como responsable y el asistente sigue contestando. Para quedarse sola en ese chat tiene que pasarlo a Necesita humano.
+Si una asesora toca «Asignarme», queda como responsable y el asistente sigue contestando. Para coordinar personalmente el cambio de un vuelo, puede elegir «Atender yo» en ese chat.

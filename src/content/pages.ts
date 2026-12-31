@@ -5,14 +5,14 @@ export const pages = {
     title: 'Bot de WhatsApp para reservar turnos y tomar pedidos',
     description:
       'Atende reserva turnos y anota pedidos por WhatsApp con tu agenda o Google Sheets. Tu equipo supervisa cada chat. Probá gratis el asistente para PyMEs argentinas.',
-    updated: '2026-12-28',
+    updated: '2026-12-31',
   },
   what: {
     path: '/que-es-atende',
-    title: '¿Qué es Atende? El asistente de WhatsApp que termina la tarea',
+    title: '¿Qué es Atende y cómo se conecta a WhatsApp?',
     description:
-      'Atende reserva turnos y registra pedidos por WhatsApp con una conexión a tu sistema. Conocé qué incluye el plan, cómo se vincula tu número y cómo interviene tu equipo.',
-    updated: '2026-12-28',
+      'Reservá turnos con tu agenda y registrá pedidos en Google Sheets por WhatsApp. Conocé cómo vincular tu número con QR o código y cuándo interviene tu equipo.',
+    updated: '2026-12-31',
   },
   services: {
     path: '/servicios',
@@ -26,7 +26,7 @@ export const pages = {
     title: 'Integraciones de WhatsApp para turnos, pedidos y ventas',
     description:
       'Reservá turnos y registrá pedidos por WhatsApp. Mirá cómo configurar Turnos, conectar Google Sheets o pedir una integración con tu sistema.',
-    updated: '2026-12-28',
+    updated: '2026-12-31',
   },
   cases: {
     path: '/casos-de-uso',
@@ -40,14 +40,14 @@ export const pages = {
     title: 'Precios y planes del bot de WhatsApp con IA',
     description:
       'Consultá los planes vigentes de Atende sin registrarte. Estimá cuántas respuestas de WhatsApp necesita tu equipo y qué conexiones se cotizan aparte.',
-    updated: '2026-12-11',
+    updated: '2026-12-31',
   },
   faq: {
     path: '/preguntas-frecuentes',
-    title: 'Preguntas frecuentes de Atende: WhatsApp, Meta, planes y límites',
+    title: 'Preguntas frecuentes sobre WhatsApp, planes y conexiones',
     description:
-      'Cómo reservar con tu agenda, recibir pedidos por audio, programar mensajes y pasar un chat a una persona. Consultá los planes y las opciones para tu número.',
-    updated: '2026-12-28',
+      'Cómo reservar turnos y registrar pedidos por WhatsApp con Atende. Pasos para vincular tu número con QR o código, consultar tus créditos y atender un chat en persona.',
+    updated: '2026-12-31',
   },
   about: {
     path: '/nosotros',

@@ -4,7 +4,7 @@ seoTitle: 'Cómo quitar el agente de Meta de un chat de WhatsApp Business'
 description: 'Aprendé a sacar la IA del chat de un cliente, responder vos por un rato y comprobar si el agente sigue presente con el ícono que muestra WhatsApp.'
 summary: 'Para quitar Meta Business Agent de un chat, abrí la conversación en WhatsApp Business, tocá el nombre del contacto, entrá a Incluir tu IA y elegí Quitar tu IA. En ese chat el agente deja de responder y de aprender de tus respuestas. Si solo necesitás atender un tema puntual, tocá Responder manualmente dentro de la conversación.'
 publishedAt: '2026-11-20'
-updatedAt: '2026-12-29'
+updatedAt: '2026-12-31'
 category: guias
 tags: ['Meta Business Agent', 'WhatsApp Business', 'atención humana']
 salesIntro:
@@ -56,4 +56,4 @@ Mirá el destello en la conversación o junto a ella en la pestaña **Chats**. W
 
 **Ejemplo ilustrativo** con la agenda de una peluquería conectada a Atende. La clienta pide pasar su corte del jueves al sábado y elige las diez. Una vez que la agenda confirma el cambio, el asistente escribe «Tu corte quedó reprogramado para el sábado a las 10». La peluquera puede leer esa confirmación y pasar directamente a la consulta sobre el color.
 
-En Atende, el equipo marca la conversación como **Necesita humano** para seguirla personalmente. Mientras tenga ese estado, el asistente guarda silencio. Cuando la agenda todavía no está conectada, el asistente recoge el horario pedido y alguien del salón confirma el cambio.
+En Atende, tocá **Atender yo** para seguir personalmente la conversación. El asistente guarda silencio mientras el chat está en «Necesita atención». Si la agenda todavía no está conectada, el asistente recoge el horario pedido y alguien del salón confirma el cambio.

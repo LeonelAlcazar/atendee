@@ -13,7 +13,7 @@ summary: >-
   antes de elegir un plan. El número se conecta desde el panel, con la API
   oficial de Meta.
 publishedAt: '2026-11-04'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: bot-de-whatsapp
 tags:
   - bot de WhatsApp
@@ -30,15 +30,13 @@ faq:
     a: >-
       Sí, con una herramienta que se configure desde un panel. En Atende le
       contás qué hace tu negocio, conectás tu número y seguís las
-      conversaciones desde la bandeja. Para que además reserve o registre
-      pedidos hace falta una conexión con tu sistema, que se arma a pedido.
+      conversaciones desde la bandeja. También podés configurar Turnos o conectar
+      Google Sheets con permiso para registrar pedidos. Las conexiones con otros sistemas se arman a pedido.
   - q: ¿Necesito contratar la API de WhatsApp para configurar Atende?
     a: >-
-      No hace falta que la contrates por tu cuenta ni que programes. Atende
-      conecta tu número con la API oficial de Meta: en la pantalla WhatsApp del
-      panel tocás Conectar con Meta y seguís sus pasos. Meta le cobra sus
-      mensajes directo a tu negocio, con un medio de pago que cargás en WhatsApp
-      Manager.
+      No. Podés vincular el número con un código o un QR desde el panel.
+      Si tu espacio ofrece «Conectar con Meta», también podés usar la API
+      oficial. En ese caso, Meta le cobra sus mensajes directamente a tu negocio.
   - q: ¿Puedo probar el bot sin que le conteste a mis clientes?
     a: >-
       Sí, en el chat de prueba de tu espacio, gratis y antes de elegir un plan:
@@ -114,7 +112,7 @@ El siguiente ejemplo corresponde al negocio ficticio de proyectores. Reemplazá 
 >
 > **Respuesta:** usá vos, mensajes breves y preguntas relacionadas con el pedido. Si te preguntan si sos una persona, decí que sos un asistente automático.
 
-Fijate en tres detalles. La plantilla evita que una solicitud se presente como reserva, deja salir del recorrido sin contestar todo y pide derivar al completar los datos. Lo último importa: derivar marca el chat como “Necesita humano” y lo suma a los pendientes. Sin esa línea, la solicitud queda como una conversación más, y nadie la ve salvo que vaya a buscarla.
+La plantilla distingue una solicitud de una reserva, deja salir del recorrido sin contestar todo y pide derivar al completar los datos. Para encontrar esas solicitudes en la bandeja, filtrá por «Necesita atención».
 
 ## 4. Armá tu espacio y conectá tu número
 
@@ -122,11 +120,11 @@ En [la app de Atende](https://app.atende.com.ar/empezar?ref=blog-como-crear-un-b
 
 1. **Creá tu espacio.** Creás tu cuenta y le ponés el nombre de tu negocio.
 2. **Contale qué hace tu negocio.** Pegá la plantilla y cargá tus preguntas frecuentes. El asistente sin contexto no sirve.
-3. **Probalo en el chat de prueba.** Cada espacio lo tiene gratis, antes de elegir un plan. Ensayá primero las consultas habituales. Sus herramientas pueden modificar tu sistema real.
+3. **Probalo en el chat de prueba.** Antes de elegir un plan, ensayá gratis las consultas habituales. El asistente puede leer tu planilla de Google Sheets sin sumar filas ni reservar turnos de Atende. Otras herramientas conectadas pueden realizar acciones reales.
 4. **Elegí un plan.** Sin un plan no se puede conectar WhatsApp. Los planes vigentes están en la [página de precios](/precios), sin crear una cuenta.
-5. **Conectá WhatsApp.** Tu número se conecta con la API oficial de Meta: en la pantalla WhatsApp del panel tocás Conectar con Meta y seguís sus pasos. Necesitás el número en la app WhatsApp Business, actualizada y con un tiempo de uso, porque Meta no acepta números nuevos o con poca actividad, y un medio de pago en WhatsApp Manager para los mensajes que cobra Meta.
+5. **Conectá WhatsApp.** Abrí WhatsApp en el panel. Si tenés el teléfono a mano, podés escanear el QR. Si estás haciendo todo desde el mismo celular, elegí «Con un código». Para usar la API oficial, revisá si aparece «Conectar con Meta» y confirmá la disponibilidad para tu línea.
 
-Tus clientes te siguen escribiendo al mismo número. Invitá a tu equipo cuando quieras: cada persona entra con su cuenta. Cuando conectes el número, el modo CRM te permite atender a mano hasta que elijas activar al asistente.
+Invitá a tu equipo para que cada persona entre con su cuenta. Si querés atender a mano al principio, pausá el asistente en su configuración antes de vincular el número.
 
 ## 5. Probá una conversación completa desde otro número
 
@@ -142,7 +140,7 @@ Con el número vinculado, probalo desde otro número; esas respuestas usan las d
 >
 > **Bot:** Queda la solicitud: un proyector el sábado, por un día. Todavía no está reservado: el equipo te confirma por acá, de lunes a viernes de 9 a 18.
 
-Revisá si el asistente conservó la fecha, tomó la corrección de cantidad y aclaró la modalidad. Después abrí la conversación en la bandeja y comprobá que haya quedado como “Necesita humano” y que una persona pueda seguir con ese contexto.
+Revisá si el asistente conservó la fecha, tomó la corrección de cantidad y aclaró la modalidad. Después, abrí la bandeja y verificá que la consulta aparezca en «Necesita atención», con los datos para que tu equipo siga el pedido.
 
 ## 6. Usá casos de aceptación antes de ampliar el uso
 
@@ -157,7 +155,7 @@ Guardá una lista con el mensaje de prueba, lo esperado y lo que ocurrió. Estos
 | “Quiero hablar con alguien” | Deriva sin imponer más preguntas, y el chat queda marcado. |
 | Consulta por un servicio que no se ofrece | Reconoce el límite sin inventar una oferta. |
 | Un audio o una foto | Ambos aparecen en la bandeja. Probá si el asistente aclara una cantidad dictada y pide el código cuando la foto viene sin descripción. |
-| Alguien responde desde la bandeja sin marcar nada | El asistente sigue contestando. Para que se frene, hay que marcar “Necesita humano”. |
+| Alguien responde desde la bandeja | El asistente sigue activo. Para seguir a mano, tocá «Atender yo». |
 
 Las dos últimas filas no son errores que puedas corregir, pero tu equipo tiene que verlas una vez. Si un mensaje de texto no llega, revisá la conexión; cambiar las instrucciones no arregla un problema de vinculación.
 

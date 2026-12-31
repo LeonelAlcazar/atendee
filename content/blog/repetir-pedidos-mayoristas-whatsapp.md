@@ -14,7 +14,7 @@ salesIntro:
   - 'Tu cliente pide “lo de la semana pasada” y revisa los cambios antes de comprar.'
   - 'Tus vendedores supervisan la conversación y resuelven las excepciones.'
 publishedAt: '2026-11-16'
-updatedAt: '2026-11-16'
+updatedAt: '2026-12-31'
 category: comercio
 tags: ['WhatsApp', 'pedidos mayoristas', 'reposición', 'distribuidores']
 related:
@@ -86,7 +86,7 @@ Ese último mensaje solo corresponde después de que la herramienta confirme el 
 
 Antes de escribir en el sistema, identificá la intención y la referencia. Si el pedido ya está en preparación, aplicá la regla acordada con depósito; cuando no exista una acción conectada para modificarlo, sigue una persona. La integración también debe resolver los reintentos para [evitar pedidos duplicados](/blog/evitar-pedidos-duplicados-whatsapp).
 
-Tu equipo supervisa desde la bandeja compartida. Para seguir una excepción sin respuestas del asistente en ese chat, marca **Necesita humano**. Responder desde la bandeja o tocar “Asignarme” no lo pausa.
+Si el comercio pide cambiar una condición del pedido anterior, tu equipo puede seguir la charla desde la bandeja compartida. Para pausar al asistente, tocá **Atender yo**. Si solo respondés o elegís «Asignarme», el asistente sigue activo.
 
 ## Llevá tres casos a la demo
 

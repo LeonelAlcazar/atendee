@@ -3,18 +3,15 @@ title: 'Bot de WhatsApp gratis o pago: cómo elegir según tu uso'
 seoTitle: 'Bot de WhatsApp gratis o pago: límites, uso y costos'
 description: >-
   Elegí entre herramientas básicas, una prueba gratis y un bot de WhatsApp pago
-  según la tarea que tiene que terminar. Incluye los cargos de Meta desde octubre.
+  según la tarea que tiene que terminar. Qué podés probar sin tarjeta y cuándo te cobra Meta.
 summary: >-
-  Si solo necesitás avisar que cerraste, alcanza con las herramientas gratis de
-  WhatsApp Business. Para que un asistente con IA junte pedidos, una prueba
-  acotada te deja evaluarlo: en Atende, cada espacio prueba gratis su asistente
-  en el chat de prueba, antes de elegir un plan. Para que reserve
-  el turno o registre el pedido hace falta una conexión con tu sistema, y eso ya
-  no entra en lo gratis. Por la API oficial, además, Meta cobra desde el 1 de
-  octubre de 2026 los mensajes de servicio después de los primeros 1.000 por
-  número y por mes.
+  Para reservar turnos o registrar pedidos por WhatsApp en Atende, necesitás un
+  plan con IA, el número vinculado y Turnos configurado o una planilla conectada
+  con permiso para anotar. Antes de contratar podés probar respuestas y consultar
+  una planilla gratis en el panel. Para un saludo o un aviso de ausencia, empezá
+  por la app WhatsApp Business.
 publishedAt: '2026-11-04'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: bot-de-whatsapp
 tags:
   - bot de WhatsApp
@@ -37,12 +34,10 @@ faq:
       significa gratis en ella.
   - q: ¿Un bot gratis sale gratis si usa la API oficial?
     a: >-
-      No del todo. Aunque la herramienta no cobre, por la API Meta factura aparte:
-      en Argentina, USD 0,026 por mensaje de servicio desde el 1.001 de cada mes,
-      según la tarifa vigente desde el 1 de octubre de 2026. Pedí que cada
-      propuesta diga qué conexión usa y quién paga ese cargo. En Atende el número
-      va por la API oficial, así que ese cargo corre y Meta se lo cobra directo a
-      tu negocio.
+      Un proveedor puede ofrecer una prueba sin cargo y aun así haber costos
+      de mensajería por la API oficial. En Atende podés vincular WhatsApp por QR
+      o código. Si usás la API oficial en un espacio habilitado, Meta cobra los
+      mensajes que correspondan directamente a tu negocio.
   - q: ¿Cómo pruebo gratis el asistente de Atende?
     a: >-
       En el chat de prueba de tu espacio, antes de elegir un plan. Las
@@ -119,7 +114,7 @@ Una prueba no necesita cubrir toda tu actividad mensual para ser útil. Sí nece
 
 Cada espacio de Atende puede **probar su asistente gratis en el chat de prueba, antes de elegir un plan y sin tarjeta**. Las respuestas quedan en el panel y no salen por WhatsApp. El chat tiene un límite de mensajes, así que probá con un objetivo.
 
-En WhatsApp real, con un plan, cada respuesta del asistente usa una de las respuestas del mes. Las herramientas conectadas pueden modificar sistemas reales, también desde el chat de prueba. Para estimar el consumo de tu operación usá la [calculadora de respuestas](/precios#calculadora).
+En WhatsApp real, con un plan, cada respuesta del asistente usa una de las respuestas del mes. El chat de prueba consulta Google Sheets sin agregar filas y no reserva turnos. Otras herramientas conectadas sí pueden realizar acciones reales durante la prueba. Para estimar el consumo de tu operación usá la [calculadora de respuestas](/precios#calculadora).
 
 Lo que termina la tarea es la conexión con tu sistema:
 
@@ -133,7 +128,7 @@ Lo que termina la tarea es la conexión con tu sistema:
 >
 > **Asistente:** Listo, registré tu pedido de 20 cajas de guantes talle M para retirar el viernes.
 
-Conectado a tu sistema, Atende registra el pedido; esa conexión se arma a pedido para tu negocio. Acá está [lo que se puede conectar](/integraciones), y en la [demo](/demo) se habla cada caso.
+Para [registrar pedidos en Google Sheets](/blog/pedidos-de-whatsapp-en-google-sheets), habilitá la escritura en la planilla. Para un sistema de gestión propio, la integración se arma a pedido. Sin conexión, el asistente junta la solicitud y tu equipo confirma. Acá está [lo que se puede conectar](/integraciones), y en la [demo](/demo) se habla cada caso.
 
 Una prueba útil tiene tres grupos de casos:
 
@@ -141,7 +136,7 @@ Una prueba útil tiene tres grupos de casos:
 - **Consulta incompleta:** falta una referencia y el bot tiene que pedirla.
 - **Excepción:** el caso necesita una persona, y el chat tiene que quedar marcado para tu equipo.
 
-Guardá los resultados y dejá mensajes para volver a probar lo que corregiste. Ya con un plan, si se terminan las respuestas del mes, el asistente deja de contestar y tu equipo sigue a mano desde la bandeja.
+Guardá los resultados y dejá mensajes para volver a probar lo que corregiste. Ya con un plan, si se terminan las respuestas del mes y los créditos extra, el asistente deja de contestar y tu equipo sigue a mano desde la bandeja.
 
 ## Contá respuestas, no solo conversaciones
 
@@ -154,28 +149,18 @@ Este ejemplo es un cálculo ilustrativo, no consumo medido ni una tarifa de Aten
 | Consultas mensuales que atendería el asistente | 400 |
 | Promedio supuesto de respuestas por consulta | 3 |
 | Respuestas para esas consultas | 1.200 |
-| Respuestas reservadas para pruebas | 60 |
+| Respuestas de prueba en el número real de WhatsApp | 60 |
 | Uso estimado del mes | 1.260 respuestas |
 
 Si el promedio fuera seis, las consultas consumirían 2.400 respuestas antes de sumar las pruebas. Por eso conviene medir conversaciones reales y distinguir preguntas breves de consultas largas.
 
-La cuenta orientativa es: **consultas atendidas por el bot × respuestas promedio + respuestas de prueba**. No intentes ahorrar sacando preguntas necesarias, ni confundas una respuesta corta con una consulta resuelta.
+La cuenta orientativa es: **consultas atendidas por el bot × respuestas promedio + pruebas en el número real**. Dejá afuera las pruebas en el panel de Atende, que no consumen respuestas del plan.
 
 ## El costo de la API es distinto del costo del bot
 
-Si una propuesta usa WhatsApp Business Platform, la API oficial, hay un cargo más que no depende del proveedor: el de Meta. Y cambió hace poco.
+Si el proveedor usa WhatsApp Business Platform, pedile que separe su abono de los cargos de Meta. Para saber qué mensajes pueden tener costo, revisá el país del destinatario y la categoría del mensaje en las [tarifas de la plataforma](https://developers.facebook.com/docs/whatsapp/pricing).
 
-**Desde el 1 de octubre de 2026 [Meta volvió a cobrar los mensajes de servicio](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages)**, que eran gratis desde noviembre de 2024. También cobra los mensajes de utilidad enviados dentro de la ventana de atención, que eran gratis desde julio de 2025. Si leíste que lo que respondés dentro de las 24 horas no se paga, esa regla ya no corre, aunque la [página comercial de precios](https://whatsappbusiness.com/es-la/products/platform-pricing/) de WhatsApp todavía lo decía el 6 de noviembre de 2026. Nos guiamos por la documentación técnica y las planillas de tarifas, que traen fecha y valor.
-
-Lo que sigue sin cargo, según [la página de precios de Meta](https://developers.facebook.com/docs/whatsapp/pricing):
-
-- Los primeros 1.000 mensajes de servicio entregados por mes en cada número. No se acumulan, y Meta cobra desde el 1.001.
-- Los mensajes dentro de la ventana que abre un anuncio que lleva a WhatsApp, que puede durar hasta 7 días.
-- Lo que te escribe el cliente.
-
-Para Argentina, la tarifa de lista vigente desde el 1 de octubre de 2026 es USD 0,026 por mensaje de servicio entregado. La cuenta completa, con ejemplo y por categoría, está en [cuánto cuesta automatizar WhatsApp](/blog/cuanto-cuesta-automatizar-whatsapp).
-
-En Atende, esos cargos corren: conectás tu número con la API oficial de Meta, y Meta se los cobra directo a tu negocio. Si otra propuesta vincula el número por QR, Meta publica esas tarifas solo para la API, no para un número que sigue en la app, así que según nuestra lectura ese cargo no corre. Por ninguna ruta te pueden prometer que WhatsApp no va a restringir el número. Pedí que cada propuesta diga qué conexión usa y quién factura cada concepto, y no supongas que una suscripción cubre los cargos de terceros.
+En Atende podés [vincular el número con QR o código](/preguntas-frecuentes#numero) como dispositivo vinculado. En los espacios habilitados hay otra opción, **Conectar con Meta**. Esta última usa la API oficial y Meta le factura al negocio los mensajes que correspondan. WhatsApp puede restringir un número en cualquiera de las modalidades. Para comparar dos propuestas, usá la [guía de costos de automatización](/blog/cuanto-cuesta-automatizar-whatsapp).
 
 ## Cuándo tiene sentido pasar a un plan pago
 

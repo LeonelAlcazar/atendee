@@ -12,7 +12,7 @@ summary: >-
   Para una filtración de noche hace falta un número de guardia, porque Atende no
   llama a nadie.
 publishedAt: '2026-09-10'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: inmuebles-y-hogar
 sector: Administraciones de consorcios
 rubro: servicios-profesionales
@@ -50,7 +50,7 @@ Lo que no hace nunca es llamar al plomero, despertar al encargado ni resolver qu
 
 ## La filtración de las once de la noche
 
-Una derivación deja el chat en Necesita humano y nada más. No suena ningún teléfono. Si tu guardia depende de que alguien abra la bandeja, a la noche no hay guardia.
+Una derivación marca el chat como «Necesita atención». Para una urgencia, dejá también el teléfono de guardia y aclarale al vecino en qué horario lo atienden.
 
 Por eso una urgencia se resuelve con un número de teléfono dentro de la respuesta. Escribí en el Contexto del asistente qué cuenta como urgencia en tus edificios (agua que corre, olor a gas, alguien encerrado en el ascensor, corte general de luz) y qué número tiene que dar en esos casos. Que lo dé primero y después pida los datos. No le pidas que mida la gravedad: que aplique tu lista y, ante la duda, dé el número igual.
 
@@ -111,7 +111,7 @@ La bandeja compartida no sabe de edificios hasta que vos se lo decís. Armá una
 
 Las etiquetas las pone tu equipo: el asistente no las asigna solo.
 
-Si un vecino viene con un conflicto que no querés dejar en manos del asistente, marcá el chat como Necesita humano: mandarle un mensaje desde la bandeja no lo frena.
+Si un vecino plantea un conflicto que querés seguir personalmente, tocá «Atender yo». Con solo mandarle un mensaje desde la bandeja, el asistente sigue activo.
 
 ## Lo que decide el administrador
 

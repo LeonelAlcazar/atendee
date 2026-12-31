@@ -8,12 +8,11 @@ summary: >-
   Sí, se puede usar WhatsApp con varios usuarios en un mismo número. La app
   permite vincular hasta cuatro dispositivos, y WhatsApp Business llega a diez
   según tu suscripción, con chats asignados. Una bandeja compartida como Atende
-  suma responsable, etiquetas y notas internas, y conectás tu número con la API
-  oficial de Meta. Por esa vía corren las tarifas de Meta.
-  En Atende, asignarte un chat no frena al asistente: para eso marcás Necesita
-  humano. Es un número por espacio y no hay permisos por rol.
+  permite asignar un responsable, etiquetar chats y dejar notas internas.
+  Para pausar al asistente en un chat, tocá «Atender yo». Cada persona
+  entra con su propia cuenta y el equipo trabaja con un número por espacio.
 publishedAt: '2026-11-06'
-updatedAt: '2026-11-18'
+updatedAt: '2026-12-31'
 category: guias
 tags:
   - whatsapp multiusuario
@@ -34,15 +33,14 @@ faq:
       disponible para tu cuenta.
   - q: ¿Cuántas personas pueden usar Atende en un mismo número?
     a: >-
-      Cada persona entra con su propia cuenta, y podés invitar hasta 20 emails
-      por vez desde Equipo. Hay un número de WhatsApp por espacio y no hay
-      permisos por rol: todos los miembros ven y pueden cambiar lo mismo.
+      Cada integrante usa su propia cuenta en el espacio del negocio. Un
+      administrador puede invitar personas desde Equipo. La cantidad de usuarios
+      del panel es distinta del límite de dispositivos vinculados de WhatsApp.
   - q: ¿Asignarme un chat en Atende frena al asistente?
     a: >-
-      No. Responder, asignarte o poner una etiqueta no lo frena. Para seguir vos,
-      marcá la conversación como Necesita humano en Estado de la conversación. El
-      chat se cierra 12 horas después del último mensaje del contacto, y un
-      mensaje nuevo trae de vuelta al asistente.
+      No. Asignarte el chat organiza el trabajo. Para pausar al asistente en
+      esa conversación, tocá «Atender yo». Si querés que un contacto sea
+      atendido siempre por tu equipo, marcá «Pasar siempre a una persona».
   - q: ¿Mi equipo ve audios y fotos en la bandeja de Atende?
     a: >-
       Sí. En los chats individuales tu equipo puede abrir fotos, videos,
@@ -80,7 +78,7 @@ Se puede llegar a eso por cuatro caminos, y no todos los negocios necesitan el m
 | --- | --- | --- | --- |
 | [Dispositivos vinculados](https://faq.whatsapp.com/378279804439436) | Cuatro dispositivos más el teléfono principal | Todos ven lo mismo | Se cierran si no usás el teléfono por más de 14 días. No crean ni ven listas de difusión |
 | [Varios agentes en WhatsApp Business](https://faq.whatsapp.com/395911122612120) | Cuatro, o 10 según tu suscripción a Meta Verified o Meta One | "Asignar chat" y filtro "Asignados a ti" | "Es posible que la versión premium de esta función no esté disponible para ti" |
-| Bandeja compartida con asistente, como Atende | Cada persona con su cuenta | Responsable, etiquetas, notas internas, estados y archivos recibidos | El número va por la API oficial, así que pagás las [tarifas de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing): Meta se las cobra directo a tu negocio |
+| Bandeja compartida con asistente, como Atende | Cada persona con su cuenta | Responsable, etiquetas, notas internas, estados y archivos recibidos | Vinculás un dispositivo con QR o código. Si usás «Conectar con Meta», consultá antes por tu número y contemplá las [tarifas de la API oficial](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) |
 | Bandeja de otro proveedor sobre la API oficial | Según el proveedor | Según el proveedor | Pagás al proveedor y a [Meta por mensaje](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Conectás el número a la Plataforma |
 
 Un dato de la [ayuda de WhatsApp](https://faq.whatsapp.com/291930066973116) que conviene tener a mano: si activás el agente de IA de Meta, se desconectan todos los dispositivos vinculados. Después podés volver a vincular la mayoría.
@@ -93,11 +91,11 @@ Si eso te suena, lo que te hace falta es marcar de quién es cada chat. Más tel
 
 ## Cómo trabaja un equipo en Atende
 
-1. **Invitás a tu gente.** En **Equipo**, **Invitar personas**, hasta 20 emails por vez. Cada persona entra con su propia cuenta, también desde el celular.
-2. **El asistente atiende lo que entra.** Responde los mensajes de texto con lo que le contaste de tu negocio. Conectado a tu sistema, registra el pedido o reserva el turno en el mismo chat; esa conexión se arma a pedido para tu negocio. Sin conexión, el asistente junta el pedido y tu equipo lo confirma.
-3. **Alguien toma lo que hace falta.** En la **Bandeja**, el contador "pendientes de respuesta" suma los chats en **Necesita humano** y en **Esperando agente**. Tocás **Asignarme** y quedás como **Responsable**, o elegís a otra persona.
-4. **Dejás el contexto.** Las etiquetas se comparten en todo el espacio y cada chat puede llevar hasta 20. Las **Notas internas** "solo las ve tu equipo" y no se envían al cliente.
-5. **Filtrás por lo que te toca.** Por estado, etiqueta o responsable. El buscador encuentra por contacto o teléfono, no por el texto de los mensajes.
+1. **Invitás a tu gente.** Un administrador abre **Equipo** y elige **Invitar personas**. Cada integrante entra con su propia cuenta, también desde el celular.
+2. **Configurás qué tareas puede hacer el asistente.** Con [Turnos configurado](/servicios/turnos-whatsapp) reserva citas. Con Google Sheets conectado y permiso de escritura puede [registrar pedidos](/blog/pedidos-de-whatsapp-en-google-sheets). Otros sistemas se conectan a pedido. Sin esa conexión, tu equipo confirma la solicitud.
+3. **Repartís los chats.** En **Responsable**, tocá **Asignarme** o elegí a otra persona o equipo. Para tomar la conversación y pausar al asistente, usá **Atender yo**.
+4. **Dejás el contexto.** Las etiquetas se comparten con el equipo. Las notas internas sirven para explicar qué se resolvió y qué falta sin mandarle otro mensaje al cliente.
+5. **Revisás los pendientes.** Filtrá por estado, etiqueta o responsable. Mirá primero las conversaciones que necesitan atención humana.
 
 Ejemplo ilustrativo, con el stock conectado:
 
@@ -113,7 +111,7 @@ Ejemplo ilustrativo, con el stock conectado:
 >
 > Asistente: Eso lo ve administración. Ya les dejé marcado este chat.
 
-El pedido quedó hecho sin que nadie tocara el teléfono. La factura queda para una persona: el chat aparece marcado en la bandeja, alguien de administración toca **Asignarme** y escribe el CUIT en las notas. Marcado significa eso, marcado: nada suena ni le avisa a nadie en particular. Alguien tiene que mirar los pendientes.
+El pedido ya quedó registrado en el sistema conectado. La factura sigue pendiente. El asistente derivó el chat, que ahora figura como **Necesita atención**. Alguien de administración lo toma, revisa lo que ya pidió Sergio y coordina la factura sin volver a pedir la lista de productos.
 
 ## Asignarme no frena al asistente
 
@@ -125,26 +123,27 @@ Este error es fácil de cometer, y lo aclaramos porque nadie lo espera. Tocás *
 | Respondés desde el teléfono | Sí |
 | Tocás Asignarme o cambiás el Responsable | Sí |
 | Ponés una etiqueta o una nota interna | Sí |
-| Marcás **Necesita humano** | No, en ese chat |
-| Pasás a **Modo CRM** | No, en todo el espacio |
+| Tocás **Atender yo** | No, en ese chat |
+| Marcás **Pasar siempre a una persona** | No, para ese contacto mientras mantengas la opción |
+| Pausás el asistente en el panel | No, en todo el espacio |
 
-Para seguir vos: opciones de la conversación, **Estado de la conversación**, **Necesita humano**. Cuando termines, elegí **En conversación** y vuelve el asistente.
+Cuando termines de atender, elegí **Devolver al asistente** si querés que retome el chat. Si hay un mensaje pendiente y aparece **Devolver y responder**, podés pedir que lo conteste.
 
-Tené en cuenta el reloj. Las conversaciones se cierran solas 12 horas después del último mensaje del contacto, incluso si estaban en **Necesita humano**. Tus respuestas no reinician esas 12 horas. Si el contacto vuelve a escribir después, el chat se reabre y el asistente contesta. Para una negociación que dura varios días, conviene revisar el estado o pasar a **Modo CRM** si tu equipo prefiere contestar todo a mano por un tiempo.
+Un chat puede cerrarse por inactividad, incluso si figura como **Necesita atención**. Para el cierre cuenta el último mensaje, también si lo envió tu equipo. Si el contacto vuelve a escribir después del cierre, el asistente puede responder otra vez. Para una negociación que lleva varios días, revisá si te conviene marcar **Pasar siempre a una persona**.
 
-## Lo que Atende todavía no tiene
+## Qué revisar antes de sumar al equipo
 
-- **No hay permisos por rol.** Todos los miembros ven las mismas conversaciones y pueden cambiar lo mismo. La única diferencia es quién invita. Si necesitás que un vendedor vea solo sus chats, hoy no se puede. Tampoco hay una pantalla para dar de baja a alguien del equipo: si pasa, escribinos.
-- **Más de un número por espacio.** Es un número por espacio. Dos sucursales con dos números son dos espacios.
-- **Autor de la respuesta.** Cuando alguien responde desde la bandeja, el mensaje muestra su nombre si está disponible, o “Equipo”. Para repartir los pendientes, usá el responsable del chat.
-- **Audios y archivos del contacto.** El equipo los abre desde la bandeja. Para una nota de voz, el asistente activo puede usar la transcripción disponible. Para una foto, el detalle de la imagen lo revisa una persona.
-- **Avisos de derivación.** Cuando el asistente deriva, marca el chat. [No llama ni le escribe a nadie](/preguntas-frecuentes).
+- **Acceso a los chats.** Un administrador puede invitar a más personas. Asignar un responsable indica quién se ocupa del caso. Si necesitás que cada vendedor vea únicamente sus propios chats, verificá ese requisito antes de contratar.
+- **Número de WhatsApp.** Cada espacio usa un número. Para dos sucursales con números distintos, necesitás dos espacios. Consultá qué opciones de conexión tiene tu cuenta.
+- **Responsable y operador directo.** Elegí un responsable para repartir el trabajo del día. Configurá un operador directo si querés que una persona o equipo reciba las consultas de ese contacto cuando necesite atención.
+- **Audios y archivos.** El equipo los abre desde la bandeja. Para una nota de voz, el asistente activo puede usar la transcripción disponible. Para una foto, el detalle de la imagen lo revisa una persona.
+- **Avisos de mensajes.** Revisá las opciones de notificaciones y sonido en cada dispositivo. Definí también quién revisa los chats pendientes.
 
 ## Qué opción te conviene según tu equipo
 
 - **Dos personas y pocas consultas:** dispositivos vinculados. Es gratis y ya lo tenés.
 - **Tres o cuatro personas sin asistente:** probá varios agentes en WhatsApp Business, si te aparece en tu cuenta, o una bandeja manual. En Atende, el Plan CRM funciona sin asistente, con bandeja, etiquetas y notas.
-- **Un equipo que además quiere terminar tareas en el chat:** una bandeja con asistente conectada a tu sistema, que es lo que hace Atende. En [qué es Atende](/que-es-atende) tenés el panorama, y en [conexiones a pedido](/integraciones) qué se arma para cada negocio.
+- **Un equipo que además quiere terminar tareas en el chat:** una bandeja con asistente conectada a tu sistema, que es lo que hace Atende. En [qué es Atende](/que-es-atende) tenés el panorama, y en [integraciones](/integraciones) podés ver qué se configura en el panel y qué se arma para cada negocio.
 - **Un equipo grande, con supervisores y permisos por persona:** una bandeja que tenga esos permisos probablemente te sirva mejor. Atende hoy no cubre eso.
 
 Si tu duda es cómo repartir el trabajo entre el asistente y las personas, seguí con [atención humana e IA](/blog/whatsapp-ia-atencion-humana).

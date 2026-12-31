@@ -79,6 +79,14 @@ describe('qualified sales inquiry', () => {
 });
 
 describe('demo source context', () => {
+  it('keeps the order task when coming from the Google Sheets templates', () => {
+    const path = '/blog/pedidos-de-whatsapp-en-google-sheets';
+    const url = new URL(demoHrefForPath(path, 'comercios-y-distribuidoras'), 'https://www.atende.com.ar');
+    expect(getDemoContext(url.searchParams)).toEqual({
+      source: 'pedidos-planilla', path, task: 'Consultar stock y registrar pedidos',
+    });
+  });
+
   it('preserves legacy links and task presets for every published rubro', () => {
     for (const rubro of rubros) {
       const url = new URL(buildDemoLink(rubro.slug), 'https://www.atende.com.ar');

@@ -5,15 +5,13 @@ description: >-
   Un agente de IA para WhatsApp reserva, cotiza o registra pedidos si tiene
   herramientas conectadas. La tabla: qué necesita cada acción y su estado en Atende.
 summary: >-
-  Un agente de IA para WhatsApp hace la tarea adentro de la conversación:
-  reserva el turno, registra el pedido, calcula las cuotas. Lo que lo separa de
-  un chatbot son las herramientas, y cada herramienta necesita un sistema
-  conectado del otro lado. Sin agenda conectada no hay reserva, por más bien que
-  escriba. En Atende, responder, derivar y enviar fotos y videos está incluido
-  en los planes con IA; las acciones sobre tu sistema se arman a pedido para tu
-  negocio. Sin conexión, el asistente junta el pedido y tu equipo lo confirma.
+  Un agente de IA para WhatsApp reserva turnos o registra pedidos desde el
+  chat cuando tiene acceso a la agenda o a la planilla del negocio. En Atende
+  podés configurar Turnos o conectar Google Sheets con permiso de escritura
+  desde el panel. Otras integraciones se arman a pedido. Tu equipo supervisa
+  la conversación y confirma el pedido cuando falta la conexión.
 publishedAt: '2026-11-06'
-updatedAt: '2026-11-26'
+updatedAt: '2026-12-31'
 category: bot-de-whatsapp
 tags:
   - agente de IA
@@ -36,9 +34,9 @@ faq:
   - q: ¿Un agente de IA puede reservar turnos sin conectar la agenda?
     a: >-
       No. Puede tomar el pedido y dejarlo listo para tu equipo, pero una reserva
-      existe cuando la agenda la confirma. En Atende, esa conexión se arma a
-      pedido para tu negocio. Sin ella, el asistente junta los datos y tu equipo
-      confirma el turno.
+      existe cuando la agenda la confirma. En Atende podés activar Turnos y
+      configurar servicios, profesionales y horarios. Si tu negocio trabaja
+      con otra agenda, la conexión se arma a pedido cuando el sistema lo permite.
   - q: ¿Qué incluye Atende sin ninguna conexión?
     a: >-
       En los planes con IA responde mensajes de texto a cualquier hora, mientras
@@ -49,9 +47,8 @@ faq:
     a: >-
       El asistente está armado para no confirmar una acción sin un resultado
       exitoso. Si la conexión no carga, la conversación sigue sin esa
-      herramienta, y hoy el panel no te avisa. Por eso conviene revisar lo que
-      entra. Para probarla, usá el chat de prueba o escribile desde otro
-      número, que usa respuestas de tu plan.
+      herramienta. Antes de volver a cargar el pedido, revisá si ya quedó
+      registrado en tu sistema. Si sigue pendiente, el equipo puede intervenir.
 sources:
   - title: 'Model Context Protocol: qué es MCP'
     url: 'https://modelcontextprotocol.io/docs/getting-started/intro'
@@ -82,7 +79,7 @@ Ejemplo ilustrativo, con la agenda conectada:
 >
 > Asistente: Listo, te reservé el jueves a las 15:00 para color.
 
-El modelo de lenguaje puede ser el mismo en las dos conversaciones. Lo que cambió es que en la segunda pudo leer los huecos libres y escribir el turno. Conectado a tu agenda, Atende reserva el turno mientras vos atendés; esa conexión se arma a pedido para tu negocio. Sin ella, el asistente junta el pedido y tu equipo lo confirma, como en la primera escena.
+El modelo de lenguaje puede ser el mismo en las dos conversaciones. Lo que cambió es que en la segunda pudo leer los huecos libres y escribir el turno. Con [Turnos configurado en Atende](/servicios/turnos-whatsapp), el asistente reserva mientras vos atendés. Si la peluquería usa otra agenda, la conexión se arma a pedido. Sin acceso al calendario, el equipo confirma el horario.
 
 ## Qué pasa por dentro cuando el agente actúa
 
@@ -102,14 +99,17 @@ El paso 5 es el que separa un agente serio de uno que inventa. Atende está arma
 | Derivar a una persona y cerrar la conversación | Nada externo. Las reglas de cuándo derivar van en el contexto del asistente | Incluido en los planes con IA |
 | Enviar fotos y videos de tu biblioteca | Nada externo. Subís los archivos a tu biblioteca | Incluido en los planes con IA |
 | Recordar datos del contacto y del negocio | Nada externo. Guarda notas breves para sus próximas respuestas | Incluido en los planes con IA |
-| Reservar, reprogramar o cancelar turnos | Una agenda que deje leer horarios libres y escribir, mover o cancelar turnos | A pedido, conectado a tu agenda |
+| Reservar, reprogramar o cancelar turnos | Turnos activo con servicios y horarios configurados | El asistente gestiona la cita en WhatsApp. Otra agenda requiere una conexión a pedido |
 | Tomar reservas y consultar disponibilidad | Tu sistema de reservas, con cupos por fecha, sector o habitación | A pedido, conectado a tu sistema |
-| Registrar pedidos y consultar stock o precios | Stock y precios al día en un sistema o planilla, y un lugar donde cargar el pedido | A pedido, conectado a tu sistema |
+| Consultar precios y stock o [registrar pedidos](/blog/pedidos-de-whatsapp-en-google-sheets) | Google Sheets con datos al día y permiso para anotar pedidos | Desde el panel. Otro sistema de gestión se conecta a pedido |
 | Cotizar y calcular financiación | Lista de precios, planes de cuotas y costos que el cálculo pueda leer | A pedido, conectado a tu sistema |
-| Registrar interesados en tu CRM o planilla | Un CRM o planilla con los campos definidos y permiso para escribir | A pedido, conectado a tu sistema |
-| Mandar un aviso | Una regla por contacto o etiqueta para el envío periódico. Un evento en tu sistema para un pedido listo | Los textos recurrentes se programan en Contactos. El envío desde tu sistema se arma a pedido |
+| Registrar interesados | Planilla conectada con permiso para anotar o un CRM con acceso de escritura | Conectás Google Sheets desde el panel. La integración con un CRM se arma a pedido |
+| Enviar un recordatorio de turno | Turnos con avisos activos para citas confirmadas con teléfono | Configurás los avisos en Contactos. Con la API oficial, Meta debe aprobar la plantilla |
+| Programar un mensaje recurrente | Una regla por contacto, etiqueta o filtro de una planilla conectada | Desde Contactos. Para avisar que un pedido está listo, el envío lo inicia tu sistema con una conexión a pedido |
 
-"A cualquier hora" vale mientras el servicio y tu WhatsApp estén conectados. "A pedido" significa que cada conexión se arma para un negocio: hoy no hay un conector genérico que prendas desde el panel. No te damos un armador de flujos: armamos la conexión con tu sistema. El detalle está en [cómo pedir una conexión](/integraciones), y los [recordatorios](/blog/recordatorios-de-turnos-por-whatsapp) tienen su propia nota porque suman un riesgo que las demás filas no tienen.
+El asistente responde a cualquier hora mientras el servicio y tu WhatsApp estén conectados. Podés consultar [qué integraciones se configuran en el panel](/integraciones) y [cómo programar un recordatorio de turno](/blog/recordatorios-de-turnos-por-whatsapp).
+
+El chat de prueba sirve para consultar planillas. Para guardar una fila o reservar un turno, probá por WhatsApp con el asistente activo y comprobá el resultado en la planilla o en la agenda. Otras herramientas conectadas pueden ejecutar acciones reales en el chat de prueba.
 
 Como prueba concreta tenemos una demo real para una concesionaria de motos: consulta stock y precios, calcula financiación y [registra el interesado en Google Sheets](/blog/registrar-leads-de-whatsapp-en-google-sheets). Es una demo, no un cliente.
 
@@ -128,9 +128,9 @@ Antes de armar una conexión, conviene tener respuesta para esto:
 Los casos raros definen si vas a confiar en el agente:
 
 - **La herramienta da error.** El asistente no debería confirmar nada. Avisa que no pudo y deriva si hace falta.
-- **La conexión no carga.** La conversación sigue sin esa herramienta. Hoy el panel no te avisa, así que revisá lo que entra, sobre todo la primera semana.
+- **La conexión no carga.** La conversación sigue sin esa herramienta. Revisá si el registro se completó antes de repetirlo.
 - **El contacto manda un audio.** Con el asistente activo, puede contestar a partir de la transcripción de la nota de voz. Si el contacto manda una foto en el mismo chat, tu equipo la abre en la bandeja y el asistente recibe el texto que la acompaña. Los grupos quedan fuera.
-- **Hay que seguir a mano.** Marcá la conversación como **Necesita humano** y el asistente deja de responder en ese chat. Responder o asignarte no lo frena. Te lo contamos en detalle en [atender entre varios](/blog/whatsapp-varios-usuarios).
+- **Hay que seguir a mano.** Tocá **Atender yo** para pausar al asistente en ese chat. El estado pasa a **Necesita atención**. Responder o asignarte no lo frena. Te lo contamos en detalle en [atender entre varios](/blog/whatsapp-varios-usuarios).
 
 Tu equipo ve toda la conversación en la bandeja, con lo que el asistente le dijo al contacto. Lo que todavía no muestra es qué herramienta usó en cada paso: lo tenemos planeado.
 
@@ -140,7 +140,7 @@ Tu equipo ve toda la conversación en la bandeja, con lo que el asistente le dij
 2. ¿Me mostrás una reserva o un pedido terminado en un sistema real, sin un paso manual en el medio?
 3. ¿Qué le dice el asistente al cliente si la acción falla?
 4. ¿Quién arma la conexión, quién la mantiene y qué pasa si cambio de sistema?
-5. ¿Cómo se conecta a WhatsApp? En Atende conectás tu número con la API oficial de Meta, desde el panel.
+5. ¿Cómo se conecta a WhatsApp? En Atende podés vincular tu número por QR o código. Para usar la API oficial, revisá si aparece «Conectar con Meta» y consultá la disponibilidad para tu número.
 
 ## Cuándo te alcanza con un chatbot
 
