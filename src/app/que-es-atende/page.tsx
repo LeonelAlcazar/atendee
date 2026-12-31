@@ -112,16 +112,16 @@ export default function QueEsAtendePage() {
             {/* The card keeps ink text; only the caption takes the white. */}
             <ChatMockup
               className="relative mx-auto [&>div]:text-ink"
-              caption="Con la agenda conectada"
+              caption="Con el catálogo y Google Sheets conectados"
               messages={[
-                { from: 'them', text: 'Quiero un turno para corte el jueves a la tarde' },
-                { from: 'us', text: 'Tengo jueves 16:00 o 17:30. ¿Cuál te queda mejor?' },
-                { from: 'them', text: 'A las 16' },
-                { from: 'us', text: 'Listo, te reservé el jueves a las 16:00.' },
+                { from: 'them', text: '¿Les queda la 150 en negro?' },
+                { from: 'us', text: 'Sí, hay stock. ¿Querés que te contacte alguien de ventas?' },
+                { from: 'them', text: 'Sí, soy Julia. Me interesa comprarla en 12 cuotas.' },
+                { from: 'us', text: 'Listo, Julia. Le dejé a ventas tu consulta por la 150 negra en 12 cuotas.' },
               ]}
               result={{
-                label: 'Turno reservado',
-                detail: 'El horario quedó ocupado en la agenda conectada.',
+                label: 'Consulta registrada',
+                detail: 'El equipo de ventas ya tiene el detalle en Google Sheets.',
               }}
             />
           </div>
@@ -138,10 +138,10 @@ export default function QueEsAtendePage() {
       <section className="pb-16 md:pb-24">
         <div className={`${container} grid gap-4 lg:grid-cols-2 lg:gap-5`}>
           <div className={sheet}>
-            <h2 className="text-balance text-title">Qué hace con un plan con IA</h2>
+            <h2 className="text-balance text-title">Cómo atiende a tus clientes</h2>
             <p className="mt-3 leading-relaxed text-muted">
-              Sin conectar nada más, responde a cualquier hora, mientras el
-              servicio y tu WhatsApp estén conectados.
+              Con un plan con IA, Atende sigue las instrucciones de tu negocio.
+              Puede atender a cualquier hora mientras el servicio y tu WhatsApp estén conectados.
             </p>
             <CheckList items={included} tone="forest" />
             <div className="mt-8 border-t border-line pt-7">
@@ -152,18 +152,18 @@ export default function QueEsAtendePage() {
             </div>
           </div>
           <div className={sheet}>
-            <h2 className="text-balance text-title">Qué termina con una conexión</h2>
+            <h2 className="text-balance text-title">Qué hace en tus sistemas</h2>
             <p className="mt-3 leading-relaxed text-muted">{positioning}</p>
             <CheckList items={connected} tone="coral" />
             <div className="mt-8 border-t border-line pt-7">
               <p className="font-semibold leading-relaxed tracking-[-0.01em]">
-                Sin conexión, el asistente junta el pedido y tu equipo lo
-                confirma.
+                Si usás otro sistema, revisamos con vos qué tareas permite
+                hacer y qué integración necesitás.
               </p>
               <p className="mt-2 leading-relaxed text-muted">
-                Hoy funciona una demo para una concesionaria de motos: consulta
-                stock y precios, calcula financiación y registra al interesado en
-                Google Sheets. Es una demo, no un cliente.{' '}
+                En la demo de una concesionaria de motos, Atende consulta stock
+                y precios, calcula la financiación y registra al interesado en
+                Google Sheets.{' '}
                 <Link href="/integraciones#demo" className={textLink}>
                   Ver cómo se registra el interesado
                 </Link>
@@ -218,8 +218,9 @@ export default function QueEsAtendePage() {
             <h2 className="text-balance text-title">Cómo se empieza</h2>
             <ol className="mt-5 flex flex-col">
               {[
-                'Le contás qué hace tu negocio.',
+                'Le contás cómo atendés y qué tareas querés delegar.',
                 'Creás tu espacio y Atende arma tu asistente.',
+                'Si usás Google Sheets, elegís qué planillas puede consultar o completar.',
                 'Lo probás gratis en el chat de prueba.',
                 'Verificás si podés vincular tu número y elegís un plan.',
                 'Vinculás tu número desde la pantalla WhatsApp.',

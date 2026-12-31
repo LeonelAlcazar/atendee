@@ -1,16 +1,17 @@
 // One action, conversation and confirmed result per example.
 export const landing = {
   hero: {
-    titleLead: 'Tu WhatsApp',
-    titleRest: 'Vos seguís trabajando.',
+    titleLead: 'Tu empleado de',
+    titleRole: 'atención al público',
+    titleRest: 'con IA por WhatsApp.',
     actionDurationMs: 9000,
     pause: 'Pausar los ejemplos',
     play: 'Reproducir los ejemplos',
     description:
-      'Conectá tu agenda o Google Sheets. El asistente de IA de Atende reserva turnos y anota pedidos. Tu equipo supervisa cada chat.',
+      'Atende conversa con tus clientes y hace tareas que hoy resolvés en la computadora. Conectado a tus sistemas, consulta stock, cotiza y anota interesados. Vos definís los permisos y tu equipo supervisa.',
     start: {
       label: 'Contanos de tu negocio',
-      placeholder: 'Ej. Doy turnos en mi peluquería',
+      placeholder: 'Ej. Cotizo motos en cuotas',
       submit: 'Armar mi asistente',
       note: 'Probá las respuestas gratis, sin conectar tu número.',
       demoLink: 'Pedí una demo',
@@ -18,8 +19,35 @@ export const landing = {
     },
     scenes: [
       {
+        tab: 'Ventas',
+        source: 'concesionarias-e-inmobiliarias',
+        contact: 'Martín',
+        time: '08:12',
+        messages: [
+          '¿Tienen la 110 en rojo?',
+          'Sí, hay stock. ¿Te interesa de contado o en cuotas?',
+          'En 12 cuotas. ¿Me anotás para que me llamen?',
+          'Listo, anoté que te llamen por la 110 roja en 12 cuotas.',
+        ],
+        connection: 'Conectado a tu planilla de ventas',
+        done: { label: 'Consulta registrada', detail: '110 roja · 12 cuotas' },
+      },
+      {
+        tab: 'Soporte',
+        source: 'atencion-automatica-whatsapp',
+        contact: 'Paula',
+        time: '15:32',
+        messages: [
+          'Me llegó la lámpara sin el cable',
+          '¿Me pasás el número de compra para que lo revise el equipo?',
+          'Es la 1254',
+          'Anoté que falta el cable en la compra 1254. Te paso con el equipo.',
+        ],
+        connection: 'Con la bandeja compartida de Atende',
+        done: { label: 'Chat derivado', detail: 'Compra 1254 · Falta el cable' },
+      },
+      {
         tab: 'Turnos',
-        action: 'reserva el turno.',
         source: 'turnos-whatsapp',
         contact: 'Lucía',
         time: '23:47',
@@ -31,36 +59,6 @@ export const landing = {
         ],
         connection: 'Conectado a tu agenda',
         done: { label: 'Turno reservado', detail: 'Jueves 16:00 · Corte de pelo' },
-      },
-      {
-        tab: 'Pedidos',
-        action: 'toma el pedido.',
-        source: 'ventas-whatsapp',
-        contact: 'Martín',
-        time: '08:12',
-        messages: [
-          '¿Te quedan remeras negras en talle M?',
-          'Sí, hay stock. ¿Cuántas querés?',
-          'Dos, paso mañana',
-          'Listo, anoté dos remeras negras talle M para retirar mañana.',
-        ],
-        connection: 'Conectado a tu planilla de pedidos',
-        done: { label: 'Pedido registrado', detail: '2 remeras · Retiro en el local' },
-      },
-      {
-        tab: 'Reservas',
-        action: 'reserva la mesa.',
-        source: 'restaurantes-y-hoteles',
-        contact: 'Paula',
-        time: '15:32',
-        messages: [
-          '¿Hay mesa para cuatro el viernes a las 21?',
-          'Sí, ¿preferís adentro o en el patio?',
-          'En el patio, a nombre de Paula',
-          'Listo, Paula. Te reservé una mesa en el patio a las 21.',
-        ],
-        connection: 'Conectado a tu sistema de reservas',
-        done: { label: 'Mesa reservada', detail: 'Viernes 21:00 · 4 personas' },
       },
     ],
   },
@@ -129,14 +127,14 @@ export const landing = {
     linkPrefix: 'Ver',
   },
   extras: {
-    titleLead: 'Del audio al pedido.',
-    titleRest: 'Del pedido al aviso de retiro.',
+    titleLead: 'También responde audios',
+    titleRest: 'y envía avisos de tu negocio.',
     recurring: {
       title: 'Recordatorios y seguimientos',
       text: 'Elegís el mensaje, los contactos y la frecuencia. Si usás la API oficial, Meta tiene que aprobar la plantilla.',
       rule: 'Cada mes · día 1 · 10:00',
       audience: 'Etiqueta: Clientes',
-      sample: 'Hola Sofi, ¿te reservo el turno de este mes?',
+      sample: 'Hola Sofi, ¿me mandás los comprobantes del mes pasado?',
     },
     ready: {
       title: 'Avisos de pedido listo',
@@ -202,8 +200,8 @@ export const landing = {
         text: 'Probá gratis con una pregunta que recibís a diario. Ajustá la respuesta en el panel antes de elegir un plan.',
       },
       {
-        title: 'Prepará la primera tarea',
-        text: 'Configurá Turnos o conectá tu planilla. Elegí un plan con IA y vinculá WhatsApp con QR o código.',
+        title: 'Elegí qué tareas delegar',
+        text: 'Conectá tus herramientas y definí qué puede consultar o registrar. Con un plan con IA, vinculá tu WhatsApp por QR o código.',
       },
     ],
   },
@@ -211,9 +209,12 @@ export const landing = {
   links: {
     title: 'Más sobre Atende',
     items: [
+      { href: '/servicios/atencion-automatica-whatsapp', label: 'Atención automática' },
+      { href: '/blog/agente-de-ia-para-whatsapp', label: 'Qué puede hacer un agente de IA' },
+      { href: '/blog/cotizaciones-por-whatsapp-automaticas', label: 'Cómo cotizar por WhatsApp' },
+      { href: '/blog/whatsapp-ia-atencion-humana', label: 'Cómo combinar IA y atención humana' },
       { href: '/servicios/turnos-whatsapp', label: 'Sistema de turnos por WhatsApp' },
       { href: '/servicios/ventas-whatsapp', label: 'Toma de pedidos por WhatsApp' },
-      { href: '/servicios/atencion-automatica-whatsapp', label: 'Atención automática' },
       { href: '/precios', label: 'Precios' },
       { href: '/integraciones', label: 'Integraciones' },
       { href: '/casos-de-uso/comercios-y-distribuidoras', label: 'Stock y pedidos para comercios' },

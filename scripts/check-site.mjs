@@ -743,13 +743,14 @@ try {
     assert.equal(request.headers['x-tenant-id'], undefined);
   }
 
-  // The home starts the funnel: an H1 that names the action, one field and
+  // The home starts the funnel: an H1 that identifies the product, one field and
   // one button. A plain GET form, so it works without JavaScript (contract C1).
   assert.equal(
     normalize(home('h1').text()),
-    'Tu WhatsApp reserva el turno. Vos seguís trabajando.',
-    'Home H1 static reading names the action',
+    'Tu empleado de atención al público con IA por WhatsApp.',
+    'Home H1 describes the role independently of the selected example',
   );
+  assert.equal(home('footer a[rel="me"]').attr('href'), 'https://www.linkedin.com/company/atende-argentina/');
   const heroForm = home('main form[data-consent-avoid]');
   assert.equal(heroForm.length, 1, 'Home hero form');
   assert.equal(heroForm.next('[data-consent-slot]').length, 1, 'Home cookie notice follows all hero actions');
@@ -766,7 +767,7 @@ try {
   assert.equal(heroForm.find('input[name="ref"]').attr('value'), 'home-hero');
   const negocioField = heroForm.find('textarea[name="negocio"]');
   assert.equal(negocioField.attr('maxlength'), '600');
-  assert.ok(negocioField.attr('placeholder')?.includes('turnos'), 'Hero shows a concrete business prompt');
+  assert.ok(negocioField.attr('placeholder')?.includes('Cotizo'), 'Hero shows a concrete business prompt');
   assert.equal(negocioField.attr('required'), undefined, 'Signup works without describing a business');
   for (const { slug } of rubros)
     assert.equal(home(`[data-cta="showcase-${slug}-demo"]`).attr('href'), buildDemoLink(slug));

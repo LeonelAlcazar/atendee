@@ -1,14 +1,19 @@
-# Atende · Turnos y pedidos por WhatsApp para PyMEs argentinas
+# Atende · Tu empleado de atención al público con IA por WhatsApp
 
-[Atende](https://www.atende.com.ar/) reserva turnos con la agenda configurada y registra pedidos en Google Sheets con permiso para anotar. Tu equipo supervisa las conversaciones desde la bandeja compartida. Vinculá tu WhatsApp con QR o código. Consultá la disponibilidad de la API oficial para tu número.
+[Atende](https://www.atende.com.ar/) conversa con tus clientes por WhatsApp y hace las tareas que harías en la computadora del negocio. Vos le enseñás cómo atender, conectás las herramientas que usás y definís qué puede consultar o guardar. Tu equipo supervisa las conversaciones y puede intervenir desde la bandeja compartida.
 
+En la [demo de una concesionaria](https://www.atende.com.ar/integraciones#demo), Atende consulta stock, calcula las cuotas y registra al interesado en la planilla de ventas. Cuando Google Sheets guarda la fila, le confirma al cliente que su consulta quedó registrada.
+
+Vinculá tu WhatsApp con QR o código. En los espacios habilitados también podés usar la API oficial. Consultá la disponibilidad para tu número.
+
+- [Qué tareas podés delegar](https://www.atende.com.ar/que-es-atende) y [cómo conectar tus sistemas](https://www.atende.com.ar/integraciones).
 - [Cómo dar turnos por WhatsApp](https://www.atende.com.ar/blog/como-dar-turnos-por-whatsapp). Si la agenda guarda el horario elegido, el cliente recibe «Listo, te reservé el jueves a las 16».
 - [Dos plantillas para registrar pedidos en Google Sheets](https://www.atende.com.ar/blog/pedidos-de-whatsapp-en-google-sheets). Probá con el catálogo y una hoja de pedidos de ejemplo.
 - [Preguntas frecuentes](https://www.atende.com.ar/preguntas-frecuentes) y [planes vigentes](https://www.atende.com.ar/precios).
 
 ## Website development
 
-Marketing site and Markdown blog for Atende, the WhatsApp automation product for Argentine businesses. Connected to a business's agenda or systems, Atende books, quotes and records orders in the conversation, with the team supervising from a shared inbox.
+Marketing site and Markdown blog for Atende, an AI customer service employee for Argentine businesses. Atende talks to customers on WhatsApp and performs tasks through the tools and permissions the business provides. The team supervises conversations from a shared inbox.
 
 The public site lives at `https://www.atende.com.ar`. Account entry and guided onboarding live at `https://app.atende.com.ar`.
 

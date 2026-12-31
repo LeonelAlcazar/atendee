@@ -41,13 +41,15 @@ describe('llms.txt', () => {
           /^- \[[^\]]+\]\(https:\/\/www\.atende\.com\.ar\/[^)\s]*\)(: .+)?$/,
         );
   });
-  it('leads with the action, conditional on the connection', () => {
+  it('defines the customer service role and the tools a business can authorize', () => {
     const summary = text.split('\n')[2];
     expect(summary).toBe(`> ${definition}`);
     expect(summary).toContain('hecho en Córdoba');
-    expect(summary).toContain('Conectado a tu agenda');
+    expect(summary).toContain('empleado de atención al público con IA');
+    expect(summary).toContain('computadora');
+    expect(summary).toContain('herramientas que conectás');
     expect(summary).toContain('a pedido');
-    expect(summary).toContain('tu equipo confirma');
+    expect(summary).toContain('supervisión de tu equipo');
   });
   it('publishes the full status table and the real limits', () => {
     for (const row of actionStatus)

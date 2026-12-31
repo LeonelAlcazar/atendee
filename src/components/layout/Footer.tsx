@@ -111,6 +111,11 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href={site.linkedIn} rel="me" className={linkClass}>
+                  Atende en LinkedIn
+                </a>
+              </li>
+              <li>
                 <a href={site.appUrl} className={linkClass}>
                   Entrar a la app
                 </a>

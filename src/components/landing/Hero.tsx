@@ -54,19 +54,10 @@ export function Hero() {
         onFocus={() => setEditing(true)}
         onBlur={() => setEditing(false)}
       >
-        <h1 className="text-display [font-size:min(13cqw,5.25rem)]">
+        <h1 className="text-display [font-size:min(11.25cqw,4.125rem)]">
           <span className="block">{hero.titleLead}</span>{' '}
-          <span className="sr-only">{hero.scenes[chosen ? active : 0].action}</span>{' '}
-          <span aria-hidden="true" data-advanced={active !== 0} className="grid text-forest">
-            {hero.scenes.map(({ action }, index) => (
-              <span
-                key={action}
-                data-action={action}
-                className={`col-start-1 row-start-1 before:content-[attr(data-action)] ${index === active ? 'hero-action' : 'invisible'}`}
-              />
-            ))}
-          </span>{' '}
-          <span className="mt-2 block text-[0.76em] text-faint">{hero.titleRest}</span>
+          <span className="block text-forest">{hero.titleRole}</span>{' '}
+          <span className="mt-2 block text-[0.85em] text-faint">{hero.titleRest}</span>
         </h1>
         <p className="mx-auto mt-5 max-w-lg text-pretty text-lead text-muted lg:ml-0 lg:mt-6">
           {hero.description}

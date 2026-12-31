@@ -56,11 +56,11 @@ export default function PreguntasFrecuentesPage() {
             eyebrow="Preguntas frecuentes"
             title={
               <>
-                <span className="block">Lo que preguntan antes de que Atende</span>{' '}
-                <span className="block text-faint">reserve su primer turno.</span>
+                <span className="block">¿Cómo trabaja Atende</span>{' '}
+                <span className="block text-faint">en tu negocio?</span>
               </>
             }
-            sub="Conectado a tu sistema, Atende reserva turnos y registra pedidos por WhatsApp. Acá están las respuestas operativas: cómo conectás tu número, qué mensajes entiende, cómo frenás al asistente y qué no hace."
+            sub="Conocé qué tareas de atención al público podés delegar, cómo conectás WhatsApp y tus herramientas, y cuándo se hace cargo una persona de tu equipo."
           />
           {/* On phones the topics scroll sideways in one row, like the rubro
               tabs on the home; from md up they wrap. */}

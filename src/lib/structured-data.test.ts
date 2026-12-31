@@ -101,8 +101,10 @@ describe('site entities', () => {
     for (const key of ['legalName', 'taxID', 'foundingDate', 'aggregateRating'])
       expect(organization).not.toHaveProperty(key);
   });
-  it('publishes sameAs only when the catalog has real profiles', () => {
-    expect(node('Organization')).not.toHaveProperty('sameAs');
+  it('links the organization to Atende Argentina on LinkedIn', () => {
+    expect(node('Organization')).toHaveProperty('sameAs', [
+      'https://www.linkedin.com/company/atende-argentina/',
+    ]);
   });
   it('names the site consistently and sells no offer', () => {
     expect(node('WebSite')).toMatchObject({

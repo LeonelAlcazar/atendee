@@ -40,11 +40,11 @@ export default function ServiciosPage() {
             level="h1"
             title={
               <>
-                <span className="block">Reservá turnos, tomá pedidos y</span>{' '}
-                <span className="block text-faint">resolvé consultas por WhatsApp.</span>
+                <span className="block">¿Qué tareas de atención al público</span>{' '}
+                <span className="block text-faint">podés delegar en Atende?</span>
               </>
             }
-            sub="Configurá Turnos o conectá una planilla de Google Sheets desde tu espacio. Si usás otro sistema, vemos cómo conectarlo. Tu equipo supervisa desde la bandeja."
+            sub="Desde una consulta de precios hasta un reclamo, Atende atiende por WhatsApp y trabaja en los sistemas que conectás. Tu equipo define los permisos y supervisa cada chat."
           />
           <nav aria-label="Tareas" className="mt-10 md:mt-14">
             <ul className="grid gap-3 md:gap-4 lg:grid-cols-3">

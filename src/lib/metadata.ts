@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { site } from '@/content/site';
 
 const socialImageAlt =
-  'Atende: bot de WhatsApp que reserva, cotiza y toma pedidos, conectado a tu agenda o a tu sistema';
+  'Atende, tu empleado de atención al público con IA por WhatsApp';
 
 type PageMetadata = {
   title: string;

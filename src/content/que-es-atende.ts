@@ -4,7 +4,7 @@ import { site } from './site';
 // The one definition, word for word everywhere: this page, the FAQ, llms.txt,
 // /nosotros, the footer and off-site profiles.
 export const definition =
-  'Atende es un asistente de WhatsApp para PyMEs argentinas, hecho en Córdoba. Conectado a tu agenda o a tu sistema, reserva turnos y registra pedidos en el chat. Tu equipo supervisa desde una bandeja compartida. Podés configurar Turnos o conectar Google Sheets desde el panel. Otras conexiones se arman a pedido. Sin conexión, el asistente toma la solicitud y tu equipo confirma.';
+  'Atende es un empleado de atención al público con IA por WhatsApp, hecho en Córdoba para PyMEs argentinas. Conversa con tus clientes y hace las tareas que harías en la computadora, como consultar stock, cotizar o registrar una consulta. Usa las herramientas que conectás, con tu permiso y bajo la supervisión de tu equipo. Armamos integraciones a pedido.';
 
 // First sentence of the definition, for tight spaces such as the footer.
 export const shortDefinition = definition.slice(0, definition.indexOf('.') + 1);
@@ -15,18 +15,22 @@ const namesakes = [
 ];
 const namesakeList = new Intl.ListFormat('es-AR', { type: 'disjunction' }).format(namesakes);
 export const namesakeAnswer =
-  `Atende (atende.com.ar) automatiza WhatsApp para PyMEs argentinas desde Córdoba. Es un producto distinto de ${namesakeList}.`;
+  `Atende (atende.com.ar) es el empleado de atención al público con IA por WhatsApp desarrollado en Córdoba, Argentina. Es un producto distinto de ${namesakeList}.`;
 
 export const whatsappConnection =
   'En WhatsApp, dentro del panel de Atende, vinculá tu número con QR o código. En ambos casos, Atende figura como dispositivo vinculado. En los espacios habilitados también podés elegir «Conectar con Meta» para usar la API oficial. Consultanos por la disponibilidad para tu número.';
 
 export const positioning =
-  'El asistente confirma al cliente lo que quedó guardado en tu agenda, planilla o sistema. Tu equipo puede revisar el resultado.';
+  'Vos elegís qué herramientas conectar y qué puede hacer Atende en cada una. Cuando tiene que guardar algo, espera la confirmación del sistema antes de avisarle al cliente.';
 
 export const facts: { label: string; text: string }[] = [
   {
-    label: 'Qué es',
-    text: 'Un asistente con IA para el WhatsApp de tu negocio, más una bandeja compartida para tu equipo.',
+    label: 'Qué podés delegar',
+    text: 'Desde averiguar qué necesita un cliente hasta consultar tu catálogo y registrar la consulta en una planilla conectada.',
+  },
+  {
+    label: 'Cómo le enseñás',
+    text: 'Le contás cómo atendés, qué datos tiene que pedir y cuándo debe pasarle la conversación a una persona. Tu equipo puede intervenir desde la bandeja compartida.',
   },
   {
     label: 'Para quién',
@@ -67,12 +71,12 @@ export const inbox =
   'Todo tu equipo trabaja sobre las mismas conversaciones. Asignás la consulta a un equipo o a una persona, ponés etiquetas y dejás notas que tu cliente no ve. Buscás por contacto o teléfono y filtrás por estado, etiqueta o responsable.';
 
 export const connected: string[] = [
+  'Consulta precios y stock en las planillas de Google Sheets que conectás desde el panel.',
+  'Anota una consulta o un pedido en una fila nueva si le das permiso para escribir en esa planilla.',
+  'Cotiza y calcula cuotas con las condiciones de financiación de tu sistema conectado.',
+  'Registra al interesado en tu CRM mediante una integración a pedido.',
   'Reserva, reprograma o cancela turnos con la agenda de tu espacio configurada o con una agenda conectada.',
-  'Toma reservas y consulta disponibilidad.',
-  'Consulta stock y precios, y registra pedidos.',
-  'Cotiza y calcula financiación.',
-  'Registra interesados en tu CRM.',
-  'Consulta tu planilla de Google Sheets y, si lo permitís, anota filas en ella. Esa conexión la hacés vos desde el panel.',
+  'Consulta disponibilidad y toma reservas con una integración a tu sistema de reservas.',
   'Envía un aviso de retiro cuando tu sistema informa que el pedido está listo, con una integración a pedido.',
 ];
 
@@ -90,6 +94,21 @@ export const notDone: string[] = [
 
 export const audiences: { slug: string; name: string; action: string }[] = [
   {
+    slug: 'servicios-profesionales',
+    name: 'Servicios profesionales',
+    action: 'Identificar qué servicio necesita el cliente y registrar la consulta',
+  },
+  {
+    slug: 'concesionarias-e-inmobiliarias',
+    name: 'Concesionarias e inmobiliarias',
+    action: 'Cotizar, calcular financiación, registrar al interesado y agendar la visita',
+  },
+  {
+    slug: 'comercios-y-distribuidoras',
+    name: 'Comercios y distribuidoras',
+    action: 'Consultar stock y registrar el pedido',
+  },
+  {
     slug: 'clinicas-y-consultorios',
     name: 'Clínicas, consultorios y veterinarias',
     action: 'Reservar o reprogramar el turno',
@@ -104,33 +123,18 @@ export const audiences: { slug: string; name: string; action: string }[] = [
     name: 'Restaurantes y hoteles',
     action: 'Tomar la reserva',
   },
-  {
-    slug: 'comercios-y-distribuidoras',
-    name: 'Comercios y distribuidoras',
-    action: 'Consultar stock y registrar el pedido',
-  },
-  {
-    slug: 'concesionarias-e-inmobiliarias',
-    name: 'Concesionarias e inmobiliarias',
-    action: 'Cotizar, calcular financiación, registrar al interesado y agendar la visita',
-  },
-  {
-    slug: 'servicios-profesionales',
-    name: 'Servicios profesionales',
-    action: 'Calificar la consulta y registrarla',
-  },
 ];
 
 export const nextLinks: { href: string; title: string; text: string }[] = [
   {
     href: '/servicios',
     title: 'Soluciones',
-    text: 'Turnos y reservas, pedidos y ventas, atención al cliente.',
+    text: 'Atención al cliente, ventas, pedidos y reservas.',
   },
   {
     href: '/integraciones',
     title: 'Integraciones',
-    text: 'Cómo configurar Turnos, conectar Google Sheets o pedir una integración.',
+    text: 'Cómo conectar Google Sheets, configurar Turnos o pedir una integración con tu sistema.',
   },
   {
     href: '/casos-de-uso',

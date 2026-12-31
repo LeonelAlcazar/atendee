@@ -7,6 +7,10 @@ export type FaqItem = {
 // lives in /preguntas-frecuentes.
 export const faq: FaqItem[] = [
   {
+    q: '¿Qué tareas de atención al público puedo delegar en Atende?',
+    a: 'Pensá en lo que hacés en la computadora mientras hablás con un cliente. Si consultás una planilla de precios y anotás a los interesados, podés conectar Google Sheets y darle permiso para registrar cada consulta. Si usás otro sistema, revisamos qué permite y armamos la integración a pedido. Tu equipo supervisa la conversación y puede intervenir.',
+  },
+  {
     q: '¿Qué puedo probar gratis?',
     a: 'Creá tu espacio y escribile al asistente como si fueras un cliente. Podés ajustar sus respuestas antes de elegir un plan o conectar WhatsApp. En el chat de prueba puede consultar tu planilla, pero no agrega filas ni reserva turnos.',
   },

@@ -37,7 +37,7 @@ export default function NosotrosPage() {
             title={
               <>
                 <span className="block">Hacemos Atende en Córdoba</span>{' '}
-                <span className="block text-faint">para que reserves turnos y tomes pedidos por WhatsApp.</span>
+                <span className="block text-faint">para que puedas delegar la atención por WhatsApp.</span>
               </>
             }
             sub={definition}
@@ -51,6 +51,10 @@ export default function NosotrosPage() {
           <FactRows
             className="mt-8 md:mt-12"
             rows={[
+              {
+                label: 'Partimos de una consulta real',
+                text: 'Cuando te escribe un cliente, ¿qué abrís en la computadora? ¿Dónde buscás la información? ¿Qué dejás anotado? Con esos pasos definimos qué puede hacer Atende por vos y cuándo tiene que intervenir tu equipo.',
+              },
               {
                 label: 'Publicamos qué funciona hoy',
                 text: (
@@ -68,24 +72,24 @@ export default function NosotrosPage() {
                 label: 'Conectamos tu sistema',
                 text: (
                   <>
-                    Si usás otro sistema, armamos a pedido la{' '}
+                    Revisamos qué permite tu sistema y qué permisos necesita Atende.
+                    Si es posible, armamos a pedido la{' '}
                     <Link href="/integraciones" className={link}>
                       conexión con tu sistema
                     </Link>
-                    . Sin conexión, el asistente junta el pedido y
-                    tu equipo lo confirma.
+                    . Vos decidís qué tareas delegar y supervisás los chats desde la bandeja.
                   </>
                 ),
               },
               {
                 label: 'Mostramos la tarea completa',
-                text: 'En la demo de motos, Atende consulta el stock, calcula las cuotas y registra al interesado en una planilla de Google Sheets.',
+                text: 'En la demo de una concesionaria, Atende consulta el stock, calcula las cuotas y registra al interesado en Google Sheets. Cuando la planilla guarda la fila, le confirma al cliente que su consulta quedó registrada.',
               },
               {
                 label: 'Decimos los límites',
                 text: (
                   <>
-                    Para tomar un pedido por audio, el asistente usa su transcripción.
+                    Para responder una nota de voz, Atende usa la transcripción disponible.
                     Las fotos las revisa una persona. Podés consultar los detalles en{' '}
                     <Link href="/que-es-atende" className={link}>
                       qué es Atende

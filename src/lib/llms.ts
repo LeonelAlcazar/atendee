@@ -38,9 +38,10 @@ export function createLlmsTxt(posts: BlogPost[]) {
     `# ${site.name}`,
     // The one definition, word for word on every surface.
     `> ${definition}`,
+    `El negocio define cómo atender, qué información consultar, qué se puede guardar y cuándo derivar a una persona. Atende trabaja mediante integraciones autorizadas. Cada tarea depende de lo que permita el sistema conectado. El equipo supervisa e interviene desde la bandeja compartida.`,
+    `En una demostración para una concesionaria de motos, Atende consulta stock y precios, calcula la financiación y registra al interesado en Google Sheets. Cuando la planilla guarda la fila, Atende le confirma al cliente que su consulta quedó registrada. Es una demo, no un cliente.`,
     `Estado de hoy:`,
     actionStatus.map((row) => `- ${row.action}: ${row.label}.`).join('\n'),
-    `Demo real: para una concesionaria de motos consulta stock y precios, calcula financiación y registra al interesado en Google Sheets. Es una demo, no un cliente.`,
     `Conexión: ${whatsappConnection} Si usás la API oficial, Meta le cobra sus mensajes directamente a tu negocio.`,
     [
       `Límites:`,
@@ -53,13 +54,13 @@ export function createLlmsTxt(posts: BlogPost[]) {
     `Contacto: ${site.email}, ${site.whatsapp.display}. ${site.location}.`,
     section('Producto', [
       pageLink(pages.what),
+      pageLink(pages.integrations),
       pageLink(pages.services),
       ...servicios.map((service) => ({
         name: service.title,
         path: `/servicios/${service.slug}`,
         notes: service.short,
       })),
-      pageLink(pages.integrations),
       pageLink(pages.pricing),
       pageLink(pages.faq),
       pageLink(pages.about),

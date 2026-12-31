@@ -363,7 +363,7 @@ export default async function PostPage({ params }: Props) {
                     {accounting ? 'Programá el pedido de comprobantes' : rubro?.cta.title ?? '¿Qué querés automatizar por WhatsApp?'}
                   </h2>
                   <p className="mt-4 leading-relaxed text-white/75">
-                    {accounting ? 'Conectá Google Sheets para pedir solo lo que falta. Tu estudio revisa los archivos y supervisa las respuestas.' : rubro?.cta.text ?? 'Conectado a tu agenda o a tu sistema, Atende reserva turnos y registra pedidos. En la demo vemos qué hace falta conectar y cuándo interviene tu equipo.'}
+                    {accounting ? 'Conectá Google Sheets para pedir solo lo que falta. Tu estudio revisa los archivos y supervisa las respuestas.' : rubro?.cta.text ?? 'Atende es tu empleado de atención al público con IA por WhatsApp. En la demo vemos qué tareas podés delegar, qué sistemas hay que conectar y cuándo interviene tu equipo.'}
                   </p>
                   <Button
                     href={demoHref}

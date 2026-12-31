@@ -50,11 +50,11 @@ export default function IntegracionesPage() {
               eyebrow="Integraciones"
               title={
                 <>
-                  <span className="block">Reservá turnos y registrá pedidos</span>{' '}
-                  <span className="block text-faint">en tu sistema desde WhatsApp.</span>
+                  <span className="block">Conectá Atende con las herramientas</span>{' '}
+                  <span className="block text-faint">que usás para atender.</span>
                 </>
               }
-              sub="Configurá Turnos en tu espacio o conectá una planilla de Google Sheets para registrar pedidos. Tu equipo sigue el chat desde la bandeja."
+              sub="¿Qué abrís en la computadora cuando te escribe un cliente? Si buscás precios en una planilla o registrás consultas en otro sistema, vemos cómo conectar cada paso con WhatsApp. Vos elegís qué puede leer y guardar Atende."
             />
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Button

@@ -38,11 +38,11 @@ export default function CasosDeUsoPage() {
             level="h1"
             title={
               <>
-                <span className="block">Reservá, cotizá o registrá pedidos</span>{' '}
-                <span className="block text-faint">según tu rubro.</span>
+                <span className="block">Atención al público por WhatsApp</span>{' '}
+                <span className="block text-faint">en cada rubro.</span>
               </>
             }
-            sub="Elegí tu rubro y mirá cómo Atende confirma un turno en la agenda o registra un pedido en tu sistema conectado. Tu equipo sigue cada caso desde la bandeja."
+            sub="Cada negocio trabaja distinto. Elegí tu rubro y mirá qué hace Atende cuando un cliente escribe por WhatsApp, qué sistemas necesitás conectar y cuándo interviene tu equipo."
           />
         </div>
       </section>

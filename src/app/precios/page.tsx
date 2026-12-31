@@ -140,7 +140,7 @@ function Availability({ value }: { value: string }) {
 }
 
 const fallbackSub =
-  'Para reservar turnos o registrar pedidos por WhatsApp, elegí un plan con IA y configurá la agenda o conectá tu planilla. Las integraciones a medida se cotizan aparte.';
+  'Para delegar la atención por WhatsApp, elegí un plan con IA y conectá las herramientas que usás en tu negocio. Las integraciones a medida se cotizan aparte.';
 
 export default async function PricingPage() {
   const catalog = await getCatalog();
@@ -152,7 +152,7 @@ export default async function PricingPage() {
       <section className={`${container} grid items-end gap-6 pb-8 pt-6 md:pb-12 md:pt-10 lg:grid-cols-[1fr_auto] lg:gap-12`}>
         <SectionHeader
           level="h1"
-          title="Precios para tomar pedidos y reservar turnos por WhatsApp"
+          title="Precios para atender por WhatsApp con IA"
           sub={opening ?? fallbackSub}
         />
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:flex-col">

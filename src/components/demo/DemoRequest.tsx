@@ -43,7 +43,7 @@ export function DemoRequest() {
     ? 'Cotizá la conexión con tu sistema.'
     : reminder
       ? 'Recordá los turnos del día siguiente por WhatsApp.'
-      : campaign?.demoTitle ?? titles[task] ?? 'Reservá turnos o tomá pedidos por WhatsApp.';
+      : campaign?.demoTitle ?? titles[task] ?? '¿Qué hacés en la computadora cuando te escribe un cliente?';
   // Two industries can share a task. Keep the exact one the visitor picked.
   const exampleSlug =
     choice?.slug ??
